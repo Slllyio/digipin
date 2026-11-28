@@ -1,7 +1,73 @@
 {
-  "generated_at_iso": "2026-11-28T13:25:54Z",
+  "generated_at_iso": "2026-11-28T21:11:04Z",
   "count": 100,
   "records": [
+    {
+      "id": "1795893713075007",
+      "headline": "Light to Moderate Rain with light thunderstorm is likely to occur at isolated places over Coimbatore, Dindigul, Kallakurichi, Namakkal, Salem, Tenkasi, Theni, The Nilgiris, Tirunelveli, Tiruppur in next 3 hours.",
+      "description": "",
+      "area": "",
+      "published_utc": "Sat, 28 Nov 2026 19:21:56 GMT",
+      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795893713075007",
+      "severity": "Moderate",
+      "category": "Met-Storm",
+      "tags": []
+    },
+    {
+      "id": "1795891294039006",
+      "headline": "അടുത്ത 3 മണിക്കൂറിൽ എറണാകുളം,തൃശൂർ ജില്ലകളിൽ ഒറ്റപ്പെട്ടയിടങ്ങളിൽ ഇടിമിന്നലോട് കൂടിയ ഇടത്തരം മഴയ്ക്കും 50 kmph വരെ വേഗതയിൽ ശക്തമായ കാറ്റിനും സാധ്യത. 29.11.2026; 12.10 am; IMD -KSDMA",
+      "description": "",
+      "area": "",
+      "published_utc": "Sat, 28 Nov 2026 18:44:47 GMT",
+      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795891294039006",
+      "severity": "Minor",
+      "category": "Other",
+      "tags": []
+    },
+    {
+      "id": "1795882895151007",
+      "headline": "Light to Moderate Rain with Thunderstorm and Lightning  is very likely to occur at isolated places over Coimbatore, Dharmapuri, Dindigul, Erode, Kallakurichi, Salem, Tenkasi, Theni, Tiruppur, Tiruvannamalai in next 3 hours.",
+      "description": "",
+      "area": "",
+      "published_utc": "Sat, 28 Nov 2026 16:21:37 GMT",
+      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795882895151007",
+      "severity": "Moderate",
+      "category": "Met-Storm",
+      "tags": []
+    },
+    {
+      "id": "1795877166613006",
+      "headline": "അടുത്ത 3 മണിക്കൂറിൽ എറണാകുളം ജില്ലയിൽ ഒറ്റപ്പെട്ടയിടങ്ങളിൽ ഇടിമിന്നലോട് കൂടിയ ഇടത്തരം മഴയ്ക്കും 50 kmph വരെ വേഗതയിൽ ശക്തമായ കാറ്റിനും സാധ്യത. 28.11.2026; 08.20 pm; IMD -KSDMA",
+      "description": "",
+      "area": "",
+      "published_utc": "Sat, 28 Nov 2026 14:53:40 GMT",
+      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795877166613006",
+      "severity": "Minor",
+      "category": "Other",
+      "tags": []
+    },
+    {
+      "id": "1795876386607033",
+      "headline": "Light to Moderate Rainfall   is likely to occur at isolated places of  Sattari ,Bicholim and Tiswadi talukas of North Goa district of Goa state in next one to three hours.",
+      "description": "",
+      "area": "",
+      "published_utc": "Sat, 28 Nov 2026 14:33:08 GMT",
+      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795876386607033",
+      "severity": "Moderate",
+      "category": "Met-Storm",
+      "tags": []
+    },
+    {
+      "id": "1795873596919007",
+      "headline": "Light to Moderate Rain with light Thunderstorm and lightning is likely to occur at isolated places over Dindigul, Pudukkottai, Sivaganga, Tenkasi, Theni, Thiruvarur, Virudhunagar in next 3 hours.",
+      "description": "",
+      "area": "",
+      "published_utc": "Sat, 28 Nov 2026 13:46:39 GMT",
+      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795873596919007",
+      "severity": "Moderate",
+      "category": "Met-Storm",
+      "tags": []
+    },
     {
       "id": "1795863912062041",
       "headline": "Moderate Rain is likely to occur at isolated places over CMB, CDL, Karur, MDR, Mayiladuthurai, NGP, PDKT, RMD, SLM, SVG, Tenkasi, TNJ, Theni, TRV, TTC, TRP, TPT, TRP, Tiruvannamalai, VLR, VRD, KKL, PDC in next 3 hours.",
@@ -1032,72 +1098,6 @@
       "area": "",
       "published_utc": "Wed, 25 Nov 2026 09:56:31 GMT",
       "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795600549253008",
-      "severity": "Minor",
-      "category": "Other",
-      "tags": []
-    },
-    {
-      "id": "1795600441552008",
-      "headline": "మీ ప్రాంతంలో పిడుగులు పడే అవకాశం ఉంది.ఉరుములు మెరుపులతో కూడిన వర్షం పడేప్పుడు చెట్లు,టవర్స్,పోల్స్,పొలాలు,బహిరంగ ప్రదేశాల్లో ఉండరాదు.సురక్షితమైన భవనాల్లో ఆశ్రయం పొందండి-ఆంధ్రప్రదేశ్ ప్రభుత్వం.",
-      "description": "",
-      "area": "",
-      "published_utc": "Wed, 25 Nov 2026 09:54:46 GMT",
-      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795600441552008",
-      "severity": "Minor",
-      "category": "Other",
-      "tags": []
-    },
-    {
-      "id": "1795599959016008",
-      "headline": "మీ ప్రాంతంలో పిడుగులు పడే అవకాశం ఉంది.ఉరుములు మెరుపులతో కూడిన వర్షం పడేప్పుడు చెట్లు,టవర్స్,పోల్స్,పొలాలు,బహిరంగ ప్రదేశాల్లో ఉండరాదు.సురక్షితమైన భవనాల్లో ఆశ్రయం పొందండి-ఆంధ్రప్రదేశ్ ప్రభుత్వం.",
-      "description": "",
-      "area": "",
-      "published_utc": "Wed, 25 Nov 2026 09:47:00 GMT",
-      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795599959016008",
-      "severity": "Minor",
-      "category": "Other",
-      "tags": []
-    },
-    {
-      "id": "1795599444047008",
-      "headline": "మీ ప్రాంతంలో పిడుగులు పడే అవకాశం ఉంది.ఉరుములు మెరుపులతో కూడిన వర్షం పడేప్పుడు చెట్లు,టవర్స్,పోల్స్,పొలాలు,బహిరంగ ప్రదేశాల్లో ఉండరాదు.సురక్షితమైన భవనాల్లో ఆశ్రయం పొందండి-ఆంధ్రప్రదేశ్ ప్రభుత్వం.",
-      "description": "",
-      "area": "",
-      "published_utc": "Wed, 25 Nov 2026 09:37:58 GMT",
-      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795599444047008",
-      "severity": "Minor",
-      "category": "Other",
-      "tags": []
-    },
-    {
-      "id": "1795599241686008",
-      "headline": "మీ ప్రాంతంలో పిడుగులు పడే అవకాశం ఉంది.ఉరుములు మెరుపులతో కూడిన వర్షం పడేప్పుడు చెట్లు,టవర్స్,పోల్స్,పొలాలు,బహిరంగ ప్రదేశాల్లో ఉండరాదు.సురక్షితమైన భవనాల్లో ఆశ్రయం పొందండి-ఆంధ్రప్రదేశ్ ప్రభుత్వం.",
-      "description": "",
-      "area": "",
-      "published_utc": "Wed, 25 Nov 2026 09:34:35 GMT",
-      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795599241686008",
-      "severity": "Minor",
-      "category": "Other",
-      "tags": []
-    },
-    {
-      "id": "1795598984667006",
-      "headline": "അടുത്ത 3 മണിക്കൂറിൽ ആലപ്പുഴ,കോട്ടയം,എറണാകുളം ജില്ലകളിൽ ഒറ്റപ്പെട്ടയിടങ്ങളിൽ ഇടിമിന്നലോട് കൂടിയ ഇടത്തരം മഴയ്ക്കും 50 kmph വരെ വേഗതയിൽ ശക്തമായ കാറ്റിനും സാധ്യത. 25.11.2026; 02.50 pm; IMD -KSDMA",
-      "description": "",
-      "area": "",
-      "published_utc": "Wed, 25 Nov 2026 09:33:34 GMT",
-      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795598984667006",
-      "severity": "Minor",
-      "category": "Other",
-      "tags": []
-    },
-    {
-      "id": "1795599124032008",
-      "headline": "మీ ప్రాంతంలో పిడుగులు పడే అవకాశం ఉంది.ఉరుములు మెరుపులతో కూడిన వర్షం పడేప్పుడు చెట్లు,టవర్స్,పోల్స్,పొలాలు,బహిరంగ ప్రదేశాల్లో ఉండరాదు.సురక్షితమైన భవనాల్లో ఆశ్రయం పొందండి-ఆంధ్రప్రదేశ్ ప్రభుత్వం.",
-      "description": "",
-      "area": "",
-      "published_utc": "Wed, 25 Nov 2026 09:32:42 GMT",
-      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795599124032008",
       "severity": "Minor",
       "category": "Other",
       "tags": []

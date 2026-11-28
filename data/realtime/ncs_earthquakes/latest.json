@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-11-28T13:25:53Z",
+  "generated_at_iso": "2026-11-28T21:11:14Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-11-28 23:49:12|37.298,78.782",
+      "magnitude": 4.0,
+      "origin_time": "2026-11-28 23:49:12",
+      "latitude": 37.298,
+      "longitude": 78.782,
+      "depth_km": 100.0,
+      "region": "China",
+      "location": "366km NNE of Leh, Laddakh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-11-28 23:42:50|27.324,88.533",
+      "magnitude": 3.0,
+      "origin_time": "2026-11-28 23:42:50",
+      "latitude": 27.324,
+      "longitude": 88.533,
+      "depth_km": 5.0,
+      "region": "Gangtok, Sikkim",
+      "location": "7km WSW of Gangtok, Sikkim, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-11-28 22:46:53|12.343,93.733",
+      "magnitude": 4.3,
+      "origin_time": "2026-11-28 22:46:53",
+      "latitude": 12.343,
+      "longitude": 93.733,
+      "depth_km": 10.0,
+      "region": "Andaman Sea",
+      "location": "130km SE of Diglipur, Andaman and Nicobar island, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-11-28 06:25:44|34.522,70.636",
       "magnitude": 3.8,
@@ -1617,39 +1650,6 @@
       "depth_km": 10.0,
       "region": "Siaha, Mizoram",
       "location": "114km S of Thenzawl, Mizoram, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-12 04:30:29|27.671,87.987",
-      "magnitude": 4.9,
-      "origin_time": "2026-11-12 04:30:29",
-      "latitude": 27.671,
-      "longitude": 87.987,
-      "depth_km": 23.0,
-      "region": "Nepal",
-      "location": "40km NW of Yuksom, Sikkim, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-12 03:47:26|24.571,93.405",
-      "magnitude": 2.5,
-      "origin_time": "2026-11-12 03:47:26",
-      "latitude": 24.571,
-      "longitude": 93.405,
-      "depth_km": 17.0,
-      "region": "Churachandpur, Manipur",
-      "location": "36km W of Bishnupur, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-12 03:39:11|23.530,94.247",
-      "magnitude": 3.5,
-      "origin_time": "2026-11-12 03:39:11",
-      "latitude": 23.53,
-      "longitude": 94.247,
-      "depth_km": 116.0,
-      "region": "Myanmar",
-      "location": "94km E of Champhai, Mizoram, India",
       "review_status": "Reviewed"
     }
   ]
