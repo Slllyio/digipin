@@ -1,7 +1,18 @@
 {
-  "generated_at_iso": "2026-11-29T02:04:35Z",
+  "generated_at_iso": "2026-11-29T10:21:49Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-11-29 05:37:14|32.552,76.324",
+      "magnitude": 2.5,
+      "origin_time": "2026-11-29 05:37:14",
+      "latitude": 32.552,
+      "longitude": 76.324,
+      "depth_km": 5.0,
+      "region": "Chamba, Himachal Pradesh",
+      "location": "37km N of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-11-29 04:31:39|37.353,72.214",
       "magnitude": 4.3,
@@ -1639,17 +1650,6 @@
       "depth_km": 10.0,
       "region": "Noney, Manipur",
       "location": "32km WNW of Bishnupur, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-12 15:36:52|17.509,73.362",
-      "magnitude": 2.5,
-      "origin_time": "2026-11-12 15:36:52",
-      "latitude": 17.509,
-      "longitude": 73.362,
-      "depth_km": 5.0,
-      "region": "Ratnagiri, Maharashtra",
-      "location": "124km SSW of Pune, Maharashtra, India",
       "review_status": "Reviewed"
     }
   ]
