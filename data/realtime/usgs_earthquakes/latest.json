@@ -1,7 +1,79 @@
 {
-  "generated_at_iso": "2026-11-28T21:10:59Z",
-  "count": 17,
+  "generated_at_iso": "2026-11-29T02:04:34Z",
+  "count": 19,
   "records": [
+    {
+      "id": "us6000ue8i",
+      "magnitude": 5.4,
+      "origin_time_utc": "2026-11-29T01:30:50.463000+00:00",
+      "latitude": 2.734,
+      "longitude": 126.851,
+      "depth_km": 35.0,
+      "place": "170 km NW of Tobelo, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i",
+      "tsunami": 0,
+      "significance": 449
+    },
+    {
+      "id": "us6000ue8e",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-11-29T01:04:20.606000+00:00",
+      "latitude": 2.8097,
+      "longitude": 126.9891,
+      "depth_km": 35.0,
+      "place": "164 km NW of Tobelo, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8e",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us6000ue7w",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-11-28T23:31:36.279000+00:00",
+      "latitude": -13.8795,
+      "longitude": 169.4471,
+      "depth_km": 10.0,
+      "place": "204 km E of Sola, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue7w",
+      "tsunami": 0,
+      "significance": 354
+    },
+    {
+      "id": "us6000ue77",
+      "magnitude": 5.1,
+      "origin_time_utc": "2026-11-28T21:14:25.196000+00:00",
+      "latitude": 2.7907,
+      "longitude": 126.6526,
+      "depth_km": 31.172,
+      "place": "191 km NW of Tobelo, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue77",
+      "tsunami": 0,
+      "significance": 400
+    },
+    {
+      "id": "us6000ue76",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-11-28T21:12:46.768000+00:00",
+      "latitude": 2.8818,
+      "longitude": 126.934,
+      "depth_km": 35.716,
+      "place": "174 km NW of Tobelo, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue76",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us6000ue72",
+      "magnitude": 5.2,
+      "origin_time_utc": "2026-11-28T21:03:26.866000+00:00",
+      "latitude": 2.8645,
+      "longitude": 126.9632,
+      "depth_km": 33.526,
+      "place": "171 km NW of Tobelo, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue72",
+      "tsunami": 0,
+      "significance": 416
+    },
     {
       "id": "us6000ue6v",
       "magnitude": 4.5,
@@ -29,14 +101,14 @@
     {
       "id": "ci41581512",
       "magnitude": 4.5,
-      "origin_time_utc": "2026-11-28T19:41:21.230000+00:00",
-      "latitude": 33.861,
-      "longitude": -118.46716,
-      "depth_km": 12.17,
-      "place": "6 km WSW of Manhattan Beach, CA",
+      "origin_time_utc": "2026-11-28T19:41:21.010000+00:00",
+      "latitude": 33.852,
+      "longitude": -118.47033,
+      "depth_km": 12.75,
+      "place": "7 km WSW of Manhattan Beach, CA",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
       "tsunami": 1,
-      "significance": 792
+      "significance": 872
     },
     {
       "id": "us6000ue69",
@@ -157,54 +229,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h",
       "tsunami": 0,
       "significance": 416
-    },
-    {
-      "id": "us6000ue1d",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-11-28T01:36:46.461000+00:00",
-      "latitude": 2.2665,
-      "longitude": 125.9667,
-      "depth_km": 55.237,
-      "place": "130 km NE of Bitung, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1d",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us6000ue1b",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-11-28T01:17:42.722000+00:00",
-      "latitude": 22.2546,
-      "longitude": 101.7463,
-      "depth_km": 10.0,
-      "place": "73 km NNW of Phôngsali, Laos",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b",
-      "tsunami": 0,
-      "significance": 401
-    },
-    {
-      "id": "us6000ue1a",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-11-28T01:08:45.950000+00:00",
-      "latitude": -36.0927,
-      "longitude": 178.3785,
-      "depth_km": 10.0,
-      "place": "167 km N of Hicks Bay, New Zealand",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1a",
-      "tsunami": 0,
-      "significance": 354
-    },
-    {
-      "id": "us6000ue0a",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-11-27T21:47:28.211000+00:00",
-      "latitude": 31.1518,
-      "longitude": 140.3307,
-      "depth_km": 10.0,
-      "place": "Izu Islands, Japan region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue0a",
-      "tsunami": 0,
-      "significance": 312
     }
   ]
 }
