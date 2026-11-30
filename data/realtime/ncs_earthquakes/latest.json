@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-11-29T18:48:45Z",
+  "generated_at_iso": "2026-11-30T01:06:00Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-11-30 02:33:33|37.109,71.925",
+      "magnitude": 3.8,
+      "origin_time": "2026-11-30 02:33:33",
+      "latitude": 37.109,
+      "longitude": 71.925,
+      "depth_km": 175.0,
+      "region": "Tajikistan",
+      "location": "121km E of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-11-30 01:56:32|36.523,70.129",
+      "magnitude": 4.0,
+      "origin_time": "2026-11-30 01:56:32",
+      "latitude": 36.523,
+      "longitude": 70.129,
+      "depth_km": 224.0,
+      "region": "Afghanistan",
+      "location": "74km SSW of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-11-29 23:59:38|23.622,91.948",
+      "magnitude": 3.5,
+      "origin_time": "2026-11-29 23:59:38",
+      "latitude": 23.622,
+      "longitude": 91.948,
+      "depth_km": 22.0,
+      "region": "Dhalai, Tripura",
+      "location": "32km ENE of Amarpur, Tripura, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-11-29 05:37:14|32.552,76.324",
       "magnitude": 2.5,
@@ -1617,39 +1650,6 @@
       "depth_km": 16.0,
       "region": "Kishtwar, Jammu and Kashmir",
       "location": "82km ENE of Katra, Jammu and Kashmir, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-13 00:27:02|30.024,80.294",
-      "magnitude": 4.2,
-      "origin_time": "2026-11-13 00:27:02",
-      "latitude": 30.024,
-      "longitude": 80.294,
-      "depth_km": 5.0,
-      "region": "Pithoragarh, Uttarakhand",
-      "location": "49km N of Pithoragarh, Uttarakhand, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-12 19:08:25|13.097,93.379",
-      "magnitude": 3.7,
-      "origin_time": "2026-11-12 19:08:25",
-      "latitude": 13.097,
-      "longitude": 93.379,
-      "depth_km": 10.0,
-      "region": "Andaman Sea",
-      "location": "46km ESE of Diglipur, Andaman and Nicobar island, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-12 17:16:38|24.703,93.453",
-      "magnitude": 3.0,
-      "origin_time": "2026-11-12 17:16:38",
-      "latitude": 24.703,
-      "longitude": 93.453,
-      "depth_km": 10.0,
-      "region": "Noney, Manipur",
-      "location": "32km WNW of Bishnupur, Manipur, India",
       "review_status": "Reviewed"
     }
   ]

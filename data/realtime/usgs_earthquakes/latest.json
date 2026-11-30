@@ -1,7 +1,43 @@
 {
-  "generated_at_iso": "2026-11-29T18:48:41Z",
-  "count": 18,
+  "generated_at_iso": "2026-11-30T01:05:57Z",
+  "count": 12,
   "records": [
+    {
+      "id": "us6000ued7",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-11-29T21:48:19.654000+00:00",
+      "latitude": -7.7016,
+      "longitude": -13.484,
+      "depth_km": 10.0,
+      "place": "105 km ENE of Georgetown, Saint Helena",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued7",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us6000uecw",
+      "magnitude": 5.2,
+      "origin_time_utc": "2026-11-29T20:29:07.811000+00:00",
+      "latitude": -12.8423,
+      "longitude": 166.345,
+      "depth_km": 10.0,
+      "place": "173 km NW of Sola, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw",
+      "tsunami": 0,
+      "significance": 416
+    },
+    {
+      "id": "us6000ueci",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-11-29T19:32:42.642000+00:00",
+      "latitude": 7.5906,
+      "longitude": -80.3943,
+      "depth_km": 10.0,
+      "place": "5 km SSW of Bayano, Panama",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueci",
+      "tsunami": 0,
+      "significance": 326
+    },
     {
       "id": "us6000uec7",
       "magnitude": 4.5,
@@ -109,114 +145,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i",
       "tsunami": 0,
       "significance": 449
-    },
-    {
-      "id": "us6000ue8e",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-11-29T01:04:20.606000+00:00",
-      "latitude": 2.8097,
-      "longitude": 126.9891,
-      "depth_km": 35.0,
-      "place": "164 km NW of Tobelo, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8e",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us6000ue7w",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-11-28T23:31:36.279000+00:00",
-      "latitude": -13.8795,
-      "longitude": 169.4471,
-      "depth_km": 10.0,
-      "place": "204 km E of Sola, Vanuatu",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue7w",
-      "tsunami": 0,
-      "significance": 354
-    },
-    {
-      "id": "us6000ue77",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-11-28T21:14:25.196000+00:00",
-      "latitude": 2.7907,
-      "longitude": 126.6526,
-      "depth_km": 31.172,
-      "place": "191 km NW of Tobelo, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue77",
-      "tsunami": 0,
-      "significance": 400
-    },
-    {
-      "id": "us6000ue76",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-11-28T21:12:46.768000+00:00",
-      "latitude": 2.8818,
-      "longitude": 126.934,
-      "depth_km": 35.716,
-      "place": "174 km NW of Tobelo, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue76",
-      "tsunami": 0,
-      "significance": 385
-    },
-    {
-      "id": "us6000ue72",
-      "magnitude": 5.2,
-      "origin_time_utc": "2026-11-28T21:03:26.866000+00:00",
-      "latitude": 2.8645,
-      "longitude": 126.9632,
-      "depth_km": 33.526,
-      "place": "171 km NW of Tobelo, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue72",
-      "tsunami": 0,
-      "significance": 416
-    },
-    {
-      "id": "us6000ue6v",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-11-28T20:20:34.457000+00:00",
-      "latitude": -3.6774,
-      "longitude": 128.2728,
-      "depth_km": 90.597,
-      "place": "10 km ENE of Ambon, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue6v",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us6000ue6n",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-11-28T20:13:33.040000+00:00",
-      "latitude": 59.632,
-      "longitude": -129.1415,
-      "depth_km": 10.0,
-      "place": "53 km SSW of Watson Lake, Canada",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue6n",
-      "tsunami": 0,
-      "significance": 400
-    },
-    {
-      "id": "ci41581512",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-11-28T19:41:21.010000+00:00",
-      "latitude": 33.852,
-      "longitude": -118.47033,
-      "depth_km": 12.75,
-      "place": "7 km WSW of Manhattan Beach, CA",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
-      "tsunami": 1,
-      "significance": 872
-    },
-    {
-      "id": "us6000ue69",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-11-28T19:25:35.317000+00:00",
-      "latitude": 26.2373,
-      "longitude": 143.6868,
-      "depth_km": 10.0,
-      "place": "Bonin Islands, Japan region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue69",
-      "tsunami": 0,
-      "significance": 312
     }
   ]
 }
