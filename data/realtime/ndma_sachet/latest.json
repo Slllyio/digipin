@@ -1,7 +1,95 @@
 {
-  "generated_at_iso": "2026-11-30T23:07:00Z",
+  "generated_at_iso": "2026-12-01T11:47:52Z",
   "count": 100,
   "records": [
+    {
+      "id": "1796112671385007",
+      "headline": "Light to Moderate Rain with light Thunderstorm and lightning is likely to occur at isolated places over Chengalpattu, Chennai, Kancheepuram, Thiruvallur in next 3 hours.",
+      "description": "",
+      "area": "",
+      "published_utc": "Tue, 01 Dec 2026 08:11:14 GMT",
+      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796112671385007",
+      "severity": "Moderate",
+      "category": "Met-Storm",
+      "tags": []
+    },
+    {
+      "id": "1796107515452036",
+      "headline": "ਫਤਿਹਗੜ੍ਹ ਸਾਹਿਬ, ਹੁਸ਼ਿਆਰਪੁਰ, ਜਲੰਧਰ, ਕਪੂਰਥਲਾ, ਲੁਧਿਆਣਾ, ਪਠਾਨਕੋਟ, ਪਟਿਆਲਾ, ਰੂਪਨਗਰ ਅਤੇ ਐਸ.ਬੀ.ਐਸ. ਨਗਰ ਦੇ  ਇਲਾਕਿਆਂ ਵਿੱਚ ਸੰਘਣੀ ਧੁੰਦ ਪੈਣ ਦੀ ਸੰਭਾਵਨਾ ਹੈ। ਕਿਸੇ ਵੀ ਐਮਰਜੈਂਸੀ ਦੀ ਸਥਿਤੀ ਵਿੱਚ 112 'ਤੇ ਕਾਲ ਕਰੋ।",
+      "description": "",
+      "area": "",
+      "published_utc": "Tue, 01 Dec 2026 06:52:25 GMT",
+      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796107515452036",
+      "severity": "Minor",
+      "category": "Other",
+      "tags": []
+    },
+    {
+      "id": "1796107514979036",
+      "headline": "ਅੰਮ੍ਰਿਤਸਰ, ਫਰੀਦਕੋਟ, ਫਿਰੋਜ਼ਪੁਰ, ਗੁਰਦਾਸਪੁਰ ਅਤੇ ਤਰਨ ਤਾਰਨ ਦੇ ਇਲਾਕਿਆਂ ਵਿੱਚ ਰਾਤ ਜਾਂ ਸਵੇਰ ਦੇ ਸਮੇਂ ਬਹੁਤ ਸੰਘਣੀ ਧੁੰਦ ਪੈਣ ਦੀ ਸੰਭਾਵਨਾ ਹੈ। ਕਿਸੇ ਵੀ ਐਮਰਜੈਂਸੀ ਦੀ ਸਥਿਤੀ ਵਿੱਚ 112 'ਤੇ ਕਾਲ ਕਰੋ। ਪੰਜਾਬ ਐਸ.ਡੀ.ਐਮ.ਏ.",
+      "description": "",
+      "area": "",
+      "published_utc": "Tue, 01 Dec 2026 06:48:39 GMT",
+      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796107514979036",
+      "severity": "Minor",
+      "category": "Other",
+      "tags": []
+    },
+    {
+      "id": "1796107517096024",
+      "headline": "Dense Fog is likely to occur at isolated places over Ambala, Kaithal, Karnal, Kurukshetra, Panchkula, Yamunanagar during night/morning hours .",
+      "description": "",
+      "area": "",
+      "published_utc": "Tue, 01 Dec 2026 06:47:21 GMT",
+      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796107517096024",
+      "severity": "Minor",
+      "category": "Other",
+      "tags": []
+    },
+    {
+      "id": "1796107228123038",
+      "headline": "Squally weather with strong surface wind 40-50 Kmph gusting to 60 kmph very likely along and off  Andaman and Nicobar coast. Sea conditions are very likely to be  rough. Fishermen are advised not to venture into the Andaman sea till 02-12-2026.",
+      "description": "",
+      "area": "",
+      "published_utc": "Tue, 01 Dec 2026 06:45:00 GMT",
+      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796107228123038",
+      "severity": "Minor",
+      "category": "Other",
+      "tags": []
+    },
+    {
+      "id": "1796107077609038",
+      "headline": "Heavy  rain (07-11 cm) accompanied with thunderstorm and lightning are very likely to occur at one or two places over Nicobar  Islands in the next 24 hours. People are advised to stay at safe places.",
+      "description": "",
+      "area": "",
+      "published_utc": "Tue, 01 Dec 2026 06:42:18 GMT",
+      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796107077609038",
+      "severity": "Severe",
+      "category": "Met-Storm",
+      "tags": []
+    },
+    {
+      "id": "1796085430849036",
+      "headline": "Dense Fog is very likely to occur at a few places over Fatehgarh Sahib, Hoshiarpur, Jalandhar, Kapurthala, Ludhiana, Pathankot, Patiala, Rupnagar, SBS Nagar, Tarn Taran in next 24 hours. If any emergency call 112. Punjab SDMA",
+      "description": "",
+      "area": "",
+      "published_utc": "Tue, 01 Dec 2026 00:43:12 GMT",
+      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796085430849036",
+      "severity": "Minor",
+      "category": "Other",
+      "tags": []
+    },
+    {
+      "id": "1796085432555036",
+      "headline": "ਅਗਲੇ 24 ਘੰਟਿਆਂ ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ, ਗੁਰਦਾਸਪੁਰ ਵਿੱਚ ਦੂਰ-ਦੁਰਾਡੇ ਥਾਵਾਂ 'ਤੇ ਬਹੁਤ ਸੰਘਣੀ ਧੁੰਦ ਪੈਣ ਦੀ ਸੰਭਾਵਨਾ ਹੈ। ਜੇਕਰ ਕੋਈ ਐਮਰਜੈਂਸੀ ਹੋਵੇ ਤਾਂ 112 'ਤੇ ਕਾਲ ਕਰੋ। ਪੰਜਾਬ ਐਸ.ਡੀ.ਐਮ.ਏ",
+      "description": "",
+      "area": "",
+      "published_utc": "Tue, 01 Dec 2026 00:40:03 GMT",
+      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1796085432555036",
+      "severity": "Minor",
+      "category": "Other",
+      "tags": []
+    },
     {
       "id": "1796023892419038",
       "headline": "Heavy  rain (07-11 cm) accompanied with thunderstorm and lightning are very likely to occur at one or two places over Nicobar  Islands in the next 24 hours. People are advised to stay at safe places.",
@@ -1010,94 +1098,6 @@
       "area": "",
       "published_utc": "Wed, 25 Nov 2026 10:58:33 GMT",
       "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795604259271008",
-      "severity": "Minor",
-      "category": "Other",
-      "tags": []
-    },
-    {
-      "id": "1795603696474008",
-      "headline": "మీ ప్రాంతంలో పిడుగులు పడే అవకాశం ఉంది.ఉరుములు మెరుపులతో కూడిన వర్షం పడేప్పుడు చెట్లు,టవర్స్,పోల్స్,పొలాలు,బహిరంగ ప్రదేశాల్లో ఉండరాదు.సురక్షితమైన భవనాల్లో ఆశ్రయం పొందండి-ఆంధ్రప్రదేశ్ ప్రభుత్వం.",
-      "description": "",
-      "area": "",
-      "published_utc": "Wed, 25 Nov 2026 10:48:51 GMT",
-      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795603696474008",
-      "severity": "Minor",
-      "category": "Other",
-      "tags": []
-    },
-    {
-      "id": "1795603223487008",
-      "headline": "మీ ప్రాంతంలో పిడుగులు పడే అవకాశం ఉంది.ఉరుములు మెరుపులతో కూడిన వర్షం పడేప్పుడు చెట్లు,టవర్స్,పోల్స్,పొలాలు,బహిరంగ ప్రదేశాల్లో ఉండరాదు.సురక్షితమైన భవనాల్లో ఆశ్రయం పొందండి-ఆంధ్రప్రదేశ్ ప్రభుత్వం.",
-      "description": "",
-      "area": "",
-      "published_utc": "Wed, 25 Nov 2026 10:41:02 GMT",
-      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795603223487008",
-      "severity": "Minor",
-      "category": "Other",
-      "tags": []
-    },
-    {
-      "id": "1795602693439008",
-      "headline": "మీ ప్రాంతంలో పిడుగులు పడే అవకాశం ఉంది.ఉరుములు మెరుపులతో కూడిన వర్షం పడేప్పుడు చెట్లు,టవర్స్,పోల్స్,పొలాలు,బహిరంగ ప్రదేశాల్లో ఉండరాదు.సురక్షితమైన భవనాల్లో ఆశ్రయం పొందండి-ఆంధ్రప్రదేశ్ ప్రభుత్వం.",
-      "description": "",
-      "area": "",
-      "published_utc": "Wed, 25 Nov 2026 10:32:07 GMT",
-      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795602693439008",
-      "severity": "Minor",
-      "category": "Other",
-      "tags": []
-    },
-    {
-      "id": "1795602523602008",
-      "headline": "మీ ప్రాంతంలో పిడుగులు పడే అవకాశం ఉంది.ఉరుములు మెరుపులతో కూడిన వర్షం పడేప్పుడు చెట్లు,టవర్స్,పోల్స్,పొలాలు,బహిరంగ ప్రదేశాల్లో ఉండరాదు.సురక్షితమైన భవనాల్లో ఆశ్రయం పొందండి-ఆంధ్రప్రదేశ్ ప్రభుత్వం.",
-      "description": "",
-      "area": "",
-      "published_utc": "Wed, 25 Nov 2026 10:29:20 GMT",
-      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795602523602008",
-      "severity": "Minor",
-      "category": "Other",
-      "tags": []
-    },
-    {
-      "id": "1795602410248008",
-      "headline": "మీ ప్రాంతంలో పిడుగులు పడే అవకాశం ఉంది.ఉరుములు మెరుపులతో కూడిన వర్షం పడేప్పుడు చెట్లు,టవర్స్,పోల్స్,పొలాలు,బహిరంగ ప్రదేశాల్లో ఉండరాదు.సురక్షితమైన భవనాల్లో ఆశ్రయం పొందండి-ఆంధ్రప్రదేశ్ ప్రభుత్వం.",
-      "description": "",
-      "area": "",
-      "published_utc": "Wed, 25 Nov 2026 10:27:29 GMT",
-      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795602410248008",
-      "severity": "Minor",
-      "category": "Other",
-      "tags": []
-    },
-    {
-      "id": "1795601725453008",
-      "headline": "మీ ప్రాంతంలో పిడుగులు పడే అవకాశం ఉంది.ఉరుములు మెరుపులతో కూడిన వర్షం పడేప్పుడు చెట్లు,టవర్స్,పోల్స్,పొలాలు,బహిరంగ ప్రదేశాల్లో ఉండరాదు.సురక్షితమైన భవనాల్లో ఆశ్రయం పొందండి-ఆంధ్రప్రదేశ్ ప్రభుత్వం.",
-      "description": "",
-      "area": "",
-      "published_utc": "Wed, 25 Nov 2026 10:16:00 GMT",
-      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795601725453008",
-      "severity": "Minor",
-      "category": "Other",
-      "tags": []
-    },
-    {
-      "id": "1795601634498008",
-      "headline": "మీ ప్రాంతంలో పిడుగులు పడే అవకాశం ఉంది.ఉరుములు మెరుపులతో కూడిన వర్షం పడేప్పుడు చెట్లు,టవర్స్,పోల్స్,పొలాలు,బహిరంగ ప్రదేశాల్లో ఉండరాదు.సురక్షితమైన భవనాల్లో ఆశ్రయం పొందండి-ఆంధ్రప్రదేశ్ ప్రభుత్వం.",
-      "description": "",
-      "area": "",
-      "published_utc": "Wed, 25 Nov 2026 10:14:29 GMT",
-      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795601634498008",
-      "severity": "Minor",
-      "category": "Other",
-      "tags": []
-    },
-    {
-      "id": "1795601520801008",
-      "headline": "మీ ప్రాంతంలో పిడుగులు పడే అవకాశం ఉంది.ఉరుములు మెరుపులతో కూడిన వర్షం పడేప్పుడు చెట్లు,టవర్స్,పోల్స్,పొలాలు,బహిరంగ ప్రదేశాల్లో ఉండరాదు.సురక్షితమైన భవనాల్లో ఆశ్రయం పొందండి-ఆంధ్రప్రదేశ్ ప్రభుత్వం.",
-      "description": "",
-      "area": "",
-      "published_utc": "Wed, 25 Nov 2026 10:12:50 GMT",
-      "cap_xml_url": "https://sachet.ndma.gov.in/cap_public_website/FetchXMLFile?identifier=1795601520801008",
       "severity": "Minor",
       "category": "Other",
       "tags": []

@@ -1,7 +1,29 @@
 {
-  "generated_at_iso": "2026-11-30T23:06:53Z",
+  "generated_at_iso": "2026-12-01T11:47:56Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-01 12:23:35|33.364,93.647",
+      "magnitude": 4.2,
+      "origin_time": "2026-12-01 12:23:35",
+      "latitude": 33.364,
+      "longitude": 93.647,
+      "depth_km": 26.0,
+      "region": "China",
+      "location": "601km NNW of Pangin, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-01 10:00:39|36.420,70.432",
+      "magnitude": 4.1,
+      "origin_time": "2026-12-01 10:00:39",
+      "latitude": 36.42,
+      "longitude": 70.432,
+      "depth_km": 151.0,
+      "region": "Afghanistan",
+      "location": "76km S of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-01 03:47:42|38.386,73.002",
       "magnitude": 4.3,
@@ -1628,28 +1650,6 @@
       "depth_km": 20.0,
       "region": "Upper Siang, Arunachal Pradesh",
       "location": "86km NNW of Pangin, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-14 14:43:05|25.749,91.273",
-      "magnitude": 4.0,
-      "origin_time": "2026-11-14 14:43:05",
-      "latitude": 25.749,
-      "longitude": 91.273,
-      "depth_km": 10.0,
-      "region": "Kamrup, Assam",
-      "location": "57km WSW of Nongpoh, Meghalaya, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-14 13:36:01|38.847,70.322",
-      "magnitude": 4.1,
-      "origin_time": "2026-11-14 13:36:01",
-      "latitude": 38.847,
-      "longitude": 70.322,
-      "depth_km": 12.0,
-      "region": "Tajikistan",
-      "location": "137km ENE of Dushanbe, Tajikistan",
       "review_status": "Reviewed"
     }
   ]
