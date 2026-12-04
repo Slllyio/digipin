@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-04T16:59:13Z",
-  "count": 8,
+  "generated_at_iso": "2026-12-04T23:45:58Z",
+  "count": 7,
   "records": [
+    {
+      "id": "us6000ufsm",
+      "magnitude": 6.4,
+      "origin_time_utc": "2026-12-04T22:15:57.478000+00:00",
+      "latitude": -21.9251,
+      "longitude": -179.5892,
+      "depth_km": 575.302,
+      "place": "Fiji region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
+      "tsunami": 0,
+      "significance": 630
+    },
+    {
+      "id": "us6000ufpy",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-04T18:30:30.971000+00:00",
+      "latitude": -43.8307,
+      "longitude": 41.571,
+      "depth_km": 10.0,
+      "place": "Prince Edward Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy",
+      "tsunami": 0,
+      "significance": 385
+    },
     {
       "id": "us6000uflx",
       "magnitude": 5.3,
@@ -61,42 +85,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufj9",
       "tsunami": 0,
       "significance": 354
-    },
-    {
-      "id": "us6000ufg9",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-03T21:37:55.568000+00:00",
-      "latitude": 51.6909,
-      "longitude": 176.7539,
-      "depth_km": 10.0,
-      "place": "275 km ESE of Attu Station, Alaska",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufg9",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us6000ufem",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-03T19:25:14.899000+00:00",
-      "latitude": -8.4302,
-      "longitude": 158.9999,
-      "depth_km": 95.74,
-      "place": "72 km WSW of Buala, Solomon Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufem",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us6000ufdw",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-03T17:42:52.208000+00:00",
-      "latitude": 7.4212,
-      "longitude": -80.5021,
-      "depth_km": 10.0,
-      "place": "7 km WNW of Tonosí, Panama",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw",
-      "tsunami": 0,
-      "significance": 393
     }
   ]
 }

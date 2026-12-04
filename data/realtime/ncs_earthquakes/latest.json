@@ -1,7 +1,51 @@
 {
-  "generated_at_iso": "2026-12-04T16:59:17Z",
+  "generated_at_iso": "2026-12-04T23:46:00Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-05 04:26:08|27.927,87.688",
+      "magnitude": 3.4,
+      "origin_time": "2026-12-05 04:26:08",
+      "latitude": 27.927,
+      "longitude": 87.688,
+      "depth_km": 5.0,
+      "region": "Tibet",
+      "location": "81km NW of Yuksom, Sikkim, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-05 02:08:43|36.108,71.013",
+      "magnitude": 3.3,
+      "origin_time": "2026-12-05 02:08:43",
+      "latitude": 36.108,
+      "longitude": 71.013,
+      "depth_km": 10.0,
+      "region": "Afghanistan",
+      "location": "117km SSE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-04 23:51:07|23.846,93.006",
+      "magnitude": 3.3,
+      "origin_time": "2026-12-04 23:51:07",
+      "latitude": 23.846,
+      "longitude": 93.006,
+      "depth_km": 94.0,
+      "region": "Myanmar",
+      "location": "21km WSW of Ngopa, Mizoram, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-04 21:54:43|24.170,93.836",
+      "magnitude": 2.9,
+      "origin_time": "2026-12-04 21:54:43",
+      "latitude": 24.17,
+      "longitude": 93.836,
+      "depth_km": 56.0,
+      "region": "Chandel, Manipur",
+      "location": "37km S of Moirang, Manipur, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-04 20:04:51|26.091,96.172",
       "magnitude": 3.9,
@@ -1606,50 +1650,6 @@
       "depth_km": 15.0,
       "region": "Tibet",
       "location": "82km NNW of Yuksom, Sikkim, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-18 03:07:32|36.011,71.620",
-      "magnitude": 3.9,
-      "origin_time": "2026-11-18 03:07:32",
-      "latitude": 36.011,
-      "longitude": 71.62,
-      "depth_km": 30.0,
-      "region": "Pakistan",
-      "location": "154km SE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-17 22:14:13|24.493,94.561",
-      "magnitude": 3.2,
-      "origin_time": "2026-11-17 22:14:13",
-      "latitude": 24.493,
-      "longitude": 94.561,
-      "depth_km": 102.0,
-      "region": "Myanmar",
-      "location": "49km S of Ukhrul, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-17 21:44:46|31.299,77.151",
-      "magnitude": 2.0,
-      "origin_time": "2026-11-17 21:44:46",
-      "latitude": 31.299,
-      "longitude": 77.151,
-      "depth_km": 5.0,
-      "region": "Mandi, Himachal Pradesh",
-      "location": "21km N of Shimla, Himachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-17 20:29:10|37.266,72.131",
-      "magnitude": 4.6,
-      "origin_time": "2026-11-17 20:29:10",
-      "latitude": 37.266,
-      "longitude": 72.131,
-      "depth_km": 93.0,
-      "region": "Tajikistan",
-      "location": "141km E of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]
