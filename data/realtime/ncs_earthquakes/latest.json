@@ -1,7 +1,18 @@
 {
-  "generated_at_iso": "2026-12-03T12:34:55Z",
+  "generated_at_iso": "2026-12-04T08:09:42Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-04 01:08:46|27.615,92.620",
+      "magnitude": 2.5,
+      "origin_time": "2026-12-04 01:08:46",
+      "latitude": 27.615,
+      "longitude": 92.62,
+      "depth_km": 10.0,
+      "region": "Bichom, Arunachal Pradesh",
+      "location": "73km E of Tawang, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-03 16:17:42|25.776,92.306",
       "magnitude": 2.8,
@@ -1639,17 +1650,6 @@
       "depth_km": 5.0,
       "region": "Chandrapur, Maharashtra",
       "location": "142km S of Nagpur, Maharashtra, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-16 03:07:20|36.431,70.884",
-      "magnitude": 5.1,
-      "origin_time": "2026-11-16 03:07:20",
-      "latitude": 36.431,
-      "longitude": 70.884,
-      "depth_km": 179.0,
-      "region": "Afghanistan",
-      "location": "80km SSE of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]

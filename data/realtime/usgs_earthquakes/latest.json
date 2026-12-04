@@ -1,7 +1,91 @@
 {
-  "generated_at_iso": "2026-12-03T12:34:49Z",
-  "count": 17,
+  "generated_at_iso": "2026-12-04T08:09:39Z",
+  "count": 12,
   "records": [
+    {
+      "id": "us6000ufjc",
+      "magnitude": 5.4,
+      "origin_time_utc": "2026-12-04T03:23:21.690000+00:00",
+      "latitude": 52.7821,
+      "longitude": -166.6302,
+      "depth_km": 17.493,
+      "place": "121 km S of Unalaska, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc",
+      "tsunami": 0,
+      "significance": 449
+    },
+    {
+      "id": "us6000ufj9",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-04T02:44:21.653000+00:00",
+      "latitude": -15.4047,
+      "longitude": -172.8242,
+      "depth_km": 10.0,
+      "place": "120 km ENE of Hihifo, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufj9",
+      "tsunami": 0,
+      "significance": 354
+    },
+    {
+      "id": "us6000ufg9",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-03T21:37:55.568000+00:00",
+      "latitude": 51.6909,
+      "longitude": 176.7539,
+      "depth_km": 10.0,
+      "place": "275 km ESE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufg9",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us6000ufem",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-03T19:25:14.899000+00:00",
+      "latitude": -8.4302,
+      "longitude": 158.9999,
+      "depth_km": 95.74,
+      "place": "72 km WSW of Buala, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufem",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us6000ufdw",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-03T17:42:52.208000+00:00",
+      "latitude": 7.4212,
+      "longitude": -80.5021,
+      "depth_km": 10.0,
+      "place": "7 km WNW of Tonosí, Panama",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw",
+      "tsunami": 0,
+      "significance": 393
+    },
+    {
+      "id": "us6000ufbh",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-03T16:03:11.090000+00:00",
+      "latitude": -17.2074,
+      "longitude": -171.0645,
+      "depth_km": 10.0,
+      "place": "Tonga region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufbh",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us6000ufb4",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-03T14:15:06.366000+00:00",
+      "latitude": 45.655,
+      "longitude": -27.7795,
+      "depth_km": 10.0,
+      "place": "northern Mid-Atlantic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufb4",
+      "tsunami": 0,
+      "significance": 340
+    },
     {
       "id": "us6000ufap",
       "magnitude": 5.4,
@@ -12,7 +96,7 @@
       "place": "21 km ESE of Tosya, Turkey",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap",
       "tsunami": 0,
-      "significance": 449
+      "significance": 454
     },
     {
       "id": "us6000ufaj",
@@ -61,150 +145,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa2",
       "tsunami": 0,
       "significance": 369
-    },
-    {
-      "id": "us6000uf91",
-      "magnitude": 5.6,
-      "origin_time_utc": "2026-12-03T02:57:05.510000+00:00",
-      "latitude": -35.7254,
-      "longitude": -102.7044,
-      "depth_km": 10.0,
-      "place": "southeast of Easter Island",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91",
-      "tsunami": 0,
-      "significance": 482
-    },
-    {
-      "id": "us6000uf8t",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-03T02:21:26.119000+00:00",
-      "latitude": -20.6352,
-      "longitude": 149.3496,
-      "depth_km": 10.0,
-      "place": "48 km NNE of Eimeo, Australia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8t",
-      "tsunami": 0,
-      "significance": 381
-    },
-    {
-      "id": "us6000uf7v",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-02T23:47:31.948000+00:00",
-      "latitude": -32.9918,
-      "longitude": -179.7805,
-      "depth_km": 105.948,
-      "place": "south of the Kermadec Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf7v",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us6000uf6s",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-02T21:47:41.917000+00:00",
-      "latitude": 51.4456,
-      "longitude": -179.9988,
-      "depth_km": 9.366,
-      "place": "237 km WSW of Adak, Alaska",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf6s",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us6000uf62",
-      "magnitude": 5.4,
-      "origin_time_utc": "2026-12-02T20:07:10.219000+00:00",
-      "latitude": 2.9808,
-      "longitude": 126.8108,
-      "depth_km": 10.0,
-      "place": "192 km NW of Tobelo, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf62",
-      "tsunami": 0,
-      "significance": 449
-    },
-    {
-      "id": "us6000uf5f",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-12-02T19:05:44.330000+00:00",
-      "latitude": -22.7181,
-      "longitude": -175.6087,
-      "depth_km": 35.0,
-      "place": "166 km SSW of ‘Ohonua, Tonga",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf5f",
-      "tsunami": 0,
-      "significance": 400
-    },
-    {
-      "id": "us6000uf4y",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-12-02T18:20:21.809000+00:00",
-      "latitude": -32.2998,
-      "longitude": -13.9397,
-      "depth_km": 10.0,
-      "place": "southern Mid-Atlantic Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4y",
-      "tsunami": 0,
-      "significance": 400
-    },
-    {
-      "id": "us6000uf4v",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-02T17:45:12.082000+00:00",
-      "latitude": 8.6766,
-      "longitude": -77.7057,
-      "depth_km": 10.0,
-      "place": "30 km S of Mulatupo, Panama",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4v",
-      "tsunami": 0,
-      "significance": 386
-    },
-    {
-      "id": "us6000uf4e",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-12-02T16:51:04.571000+00:00",
-      "latitude": -36.3028,
-      "longitude": -97.5884,
-      "depth_km": 10.0,
-      "place": "West Chile Rise",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4e",
-      "tsunami": 0,
-      "significance": 400
-    },
-    {
-      "id": "us6000uf3p",
-      "magnitude": 5.2,
-      "origin_time_utc": "2026-12-02T15:59:37.071000+00:00",
-      "latitude": 2.9102,
-      "longitude": 127.0155,
-      "depth_km": 35.0,
-      "place": "171 km NW of Tobelo, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf3p",
-      "tsunami": 0,
-      "significance": 416
-    },
-    {
-      "id": "aka2026xvywrc",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-02T15:46:03.432000+00:00",
-      "latitude": 62.367,
-      "longitude": -148.29,
-      "depth_km": 51.7,
-      "place": "64 km N of Chickaloon, Alaska",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvywrc",
-      "tsunami": 0,
-      "significance": 469
-    },
-    {
-      "id": "us6000uf1n",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-02T13:17:48.163000+00:00",
-      "latitude": -0.6007,
-      "longitude": 99.9295,
-      "depth_km": 111.281,
-      "place": "21 km W of Pariaman, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n",
-      "tsunami": 0,
-      "significance": 385
     }
   ]
 }
