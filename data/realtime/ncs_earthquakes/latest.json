@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-12-04T08:09:42Z",
+  "generated_at_iso": "2026-12-04T16:59:17Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-04 20:04:51|26.091,96.172",
+      "magnitude": 3.9,
+      "origin_time": "2026-12-04 20:04:51",
+      "latitude": 26.091,
+      "longitude": 96.172,
+      "depth_km": 85.0,
+      "region": "Myanmar",
+      "location": "167km E of Mokokchung, Nagaland, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-04 18:27:01|39.566,74.119",
+      "magnitude": 4.1,
+      "origin_time": "2026-12-04 18:27:01",
+      "latitude": 39.566,
+      "longitude": 74.119,
+      "depth_km": 15.0,
+      "region": "Xinjiang",
+      "location": "369km S of Bishkek, Kyrgyzstan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-04 17:40:57|36.194,66.921",
+      "magnitude": 4.2,
+      "origin_time": "2026-12-04 17:40:57",
+      "latitude": 36.194,
+      "longitude": 66.921,
+      "depth_km": 112.0,
+      "region": "Afghanistan",
+      "location": "276km NW of Kabul , Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-04 01:08:46|27.615,92.620",
       "magnitude": 2.5,
@@ -1617,39 +1650,6 @@
       "depth_km": 93.0,
       "region": "Tajikistan",
       "location": "141km E of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-17 11:16:47|30.139,92.358",
-      "magnitude": 3.8,
-      "origin_time": "2026-11-17 11:16:47",
-      "latitude": 30.139,
-      "longitude": 92.358,
-      "depth_km": 10.0,
-      "region": "Tibet",
-      "location": "288km N of Tawang, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-16 17:30:39|19.834,79.443",
-      "magnitude": 2.8,
-      "origin_time": "2026-11-16 17:30:39",
-      "latitude": 19.834,
-      "longitude": 79.443,
-      "depth_km": 10.0,
-      "region": "Chandrapur, Maharashtra",
-      "location": "150km SSE of Nagpur, Maharashtra, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-16 16:14:18|19.874,79.235",
-      "magnitude": 3.2,
-      "origin_time": "2026-11-16 16:14:18",
-      "latitude": 19.874,
-      "longitude": 79.235,
-      "depth_km": 5.0,
-      "region": "Chandrapur, Maharashtra",
-      "location": "142km S of Nagpur, Maharashtra, India",
       "review_status": "Reviewed"
     }
   ]

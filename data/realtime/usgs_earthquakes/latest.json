@@ -1,7 +1,43 @@
 {
-  "generated_at_iso": "2026-12-04T08:09:39Z",
-  "count": 12,
+  "generated_at_iso": "2026-12-04T16:59:13Z",
+  "count": 8,
   "records": [
+    {
+      "id": "us6000uflx",
+      "magnitude": 5.3,
+      "origin_time_utc": "2026-12-04T12:47:24.141000+00:00",
+      "latitude": -10.5212,
+      "longitude": 164.7775,
+      "depth_km": 10.0,
+      "place": "113 km WNW of Lata, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx",
+      "tsunami": 0,
+      "significance": 432
+    },
+    {
+      "id": "us6000ufli",
+      "magnitude": 5.1,
+      "origin_time_utc": "2026-12-04T11:07:07.348000+00:00",
+      "latitude": -54.2123,
+      "longitude": 144.0112,
+      "depth_km": 10.0,
+      "place": "west of Macquarie Island",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli",
+      "tsunami": 0,
+      "significance": 400
+    },
+    {
+      "id": "us6000ufl5",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-04T09:18:08.230000+00:00",
+      "latitude": -59.6402,
+      "longitude": -23.9314,
+      "depth_km": 10.0,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5",
+      "tsunami": 0,
+      "significance": 369
+    },
     {
       "id": "us6000ufjc",
       "magnitude": 5.4,
@@ -61,90 +97,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw",
       "tsunami": 0,
       "significance": 393
-    },
-    {
-      "id": "us6000ufbh",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-03T16:03:11.090000+00:00",
-      "latitude": -17.2074,
-      "longitude": -171.0645,
-      "depth_km": 10.0,
-      "place": "Tonga region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufbh",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us6000ufb4",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-03T14:15:06.366000+00:00",
-      "latitude": 45.655,
-      "longitude": -27.7795,
-      "depth_km": 10.0,
-      "place": "northern Mid-Atlantic Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufb4",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us6000ufap",
-      "magnitude": 5.4,
-      "origin_time_utc": "2026-12-03T12:01:41.826000+00:00",
-      "latitude": 40.9149,
-      "longitude": 34.2592,
-      "depth_km": 10.0,
-      "place": "21 km ESE of Tosya, Turkey",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap",
-      "tsunami": 0,
-      "significance": 454
-    },
-    {
-      "id": "us6000ufaj",
-      "magnitude": 5.3,
-      "origin_time_utc": "2026-12-03T11:32:08.646000+00:00",
-      "latitude": -8.3127,
-      "longitude": 121.4202,
-      "depth_km": 10.0,
-      "place": "64 km NNW of Ende, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj",
-      "tsunami": 0,
-      "significance": 432
-    },
-    {
-      "id": "us6000ufaf",
-      "magnitude": 5.7,
-      "origin_time_utc": "2026-12-03T10:59:48.966000+00:00",
-      "latitude": 51.1625,
-      "longitude": 179.7645,
-      "depth_km": 17.966,
-      "place": "262 km WSW of Adak, Alaska",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaf",
-      "tsunami": 1,
-      "significance": 500
-    },
-    {
-      "id": "us6000ufa4",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-03T09:41:12.195000+00:00",
-      "latitude": 14.1947,
-      "longitude": -93.6753,
-      "depth_km": 10.0,
-      "place": "147 km WSW of Puerto Madero, Mexico",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa4",
-      "tsunami": 0,
-      "significance": 354
-    },
-    {
-      "id": "us6000ufa2",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-03T08:54:42.853000+00:00",
-      "latitude": 21.374,
-      "longitude": 145.3169,
-      "depth_km": 63.345,
-      "place": "Mariana Islands region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa2",
-      "tsunami": 0,
-      "significance": 369
     }
   ]
 }
