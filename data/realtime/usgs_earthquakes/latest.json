@@ -1,7 +1,91 @@
 {
-  "generated_at_iso": "2026-12-05T06:04:46Z",
-  "count": 8,
+  "generated_at_iso": "2026-12-05T15:36:28Z",
+  "count": 12,
   "records": [
+    {
+      "id": "us6000ufxa",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-05T13:56:00.099000+00:00",
+      "latitude": 50.8727,
+      "longitude": 157.6904,
+      "depth_km": 62.69,
+      "place": "108 km SE of Ozernovskiy, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us6000ufx5",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-05T12:46:55.631000+00:00",
+      "latitude": -21.605,
+      "longitude": -70.0729,
+      "depth_km": 69.558,
+      "place": "55 km NNE of Tocopilla, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us6000ufwu",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-05T10:40:51.235000+00:00",
+      "latitude": 15.863,
+      "longitude": -94.8575,
+      "depth_km": 50.215,
+      "place": "40 km SSE of San Mateo del Mar, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwu",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us6000ufwp",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-05T09:17:40.229000+00:00",
+      "latitude": -58.0161,
+      "longitude": -26.1258,
+      "depth_km": 116.002,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwp",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us6000ufwi",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-05T09:12:04.372000+00:00",
+      "latitude": -1.7153,
+      "longitude": -78.172,
+      "depth_km": 151.378,
+      "place": "23 km W of Palora, Ecuador",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us6000ufw1",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-05T07:12:36.496000+00:00",
+      "latitude": 49.4939,
+      "longitude": 156.1021,
+      "depth_km": 35.0,
+      "place": "131 km S of Severo-Kuril’sk, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufw1",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us6000ufvn",
+      "magnitude": 6.1,
+      "origin_time_utc": "2026-12-05T05:49:35.412000+00:00",
+      "latitude": -56.0877,
+      "longitude": -124.3657,
+      "depth_km": 10.0,
+      "place": "southern East Pacific Rise",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
+      "tsunami": 0,
+      "significance": 572
+    },
     {
       "id": "us6000ufuz",
       "magnitude": 4.9,
@@ -41,10 +125,10 @@
     {
       "id": "us6000ufsm",
       "magnitude": 6.4,
-      "origin_time_utc": "2026-12-04T22:15:57.478000+00:00",
-      "latitude": -21.9251,
-      "longitude": -179.5892,
-      "depth_km": 575.302,
+      "origin_time_utc": "2026-12-04T22:15:57.515000+00:00",
+      "latitude": -21.8333,
+      "longitude": -179.6413,
+      "depth_km": 571.0,
       "place": "Fiji region",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
       "tsunami": 0,
@@ -61,42 +145,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy",
       "tsunami": 0,
       "significance": 385
-    },
-    {
-      "id": "us6000uflx",
-      "magnitude": 5.3,
-      "origin_time_utc": "2026-12-04T12:47:24.141000+00:00",
-      "latitude": -10.5212,
-      "longitude": 164.7775,
-      "depth_km": 10.0,
-      "place": "113 km WNW of Lata, Solomon Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx",
-      "tsunami": 0,
-      "significance": 432
-    },
-    {
-      "id": "us6000ufli",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-12-04T11:07:07.348000+00:00",
-      "latitude": -54.2123,
-      "longitude": 144.0112,
-      "depth_km": 10.0,
-      "place": "west of Macquarie Island",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli",
-      "tsunami": 0,
-      "significance": 400
-    },
-    {
-      "id": "us6000ufl5",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-04T09:18:08.230000+00:00",
-      "latitude": -59.6402,
-      "longitude": -23.9314,
-      "depth_km": 10.0,
-      "place": "South Sandwich Islands region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5",
-      "tsunami": 0,
-      "significance": 369
     }
   ]
 }
