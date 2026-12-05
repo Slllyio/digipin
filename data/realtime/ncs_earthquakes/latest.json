@@ -1,7 +1,29 @@
 {
-  "generated_at_iso": "2026-12-04T23:46:00Z",
+  "generated_at_iso": "2026-12-05T06:04:50Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-05 07:31:34|30.164,92.406",
+      "magnitude": 4.1,
+      "origin_time": "2026-12-05 07:31:34",
+      "latitude": 30.164,
+      "longitude": 92.406,
+      "depth_km": 10.0,
+      "region": "Tibet",
+      "location": "292km N of Tawang, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-05 06:54:34|36.504,70.966",
+      "magnitude": 3.5,
+      "origin_time": "2026-12-05 06:54:34",
+      "latitude": 36.504,
+      "longitude": 70.966,
+      "depth_km": 154.0,
+      "region": "Afghanistan",
+      "location": "75km SSE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-05 04:26:08|27.927,87.688",
       "magnitude": 3.4,
@@ -1628,28 +1650,6 @@
       "depth_km": 140.0,
       "region": "Afghanistan",
       "location": "154km NE of Kabul , Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-18 06:16:32|39.118,71.274",
-      "magnitude": 4.8,
-      "origin_time": "2026-11-18 06:16:32",
-      "latitude": 39.118,
-      "longitude": 71.274,
-      "depth_km": 15.0,
-      "region": "Tajikistan",
-      "location": "224km ENE of Dushanbe, Tajikistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-18 04:50:15|28.086,87.998",
-      "magnitude": 2.8,
-      "origin_time": "2026-11-18 04:50:15",
-      "latitude": 28.086,
-      "longitude": 87.998,
-      "depth_km": 15.0,
-      "region": "Tibet",
-      "location": "82km NNW of Yuksom, Sikkim, India",
       "review_status": "Reviewed"
     }
   ]

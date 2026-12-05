@@ -1,7 +1,43 @@
 {
-  "generated_at_iso": "2026-12-04T23:45:58Z",
-  "count": 7,
+  "generated_at_iso": "2026-12-05T06:04:46Z",
+  "count": 8,
   "records": [
+    {
+      "id": "us6000ufuz",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-05T04:15:42.745000+00:00",
+      "latitude": -20.1677,
+      "longitude": -173.7192,
+      "depth_km": 10.0,
+      "place": "77 km ESE of Pangai, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us6000ufuw",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-05T03:36:38.309000+00:00",
+      "latitude": -8.2088,
+      "longitude": 129.0866,
+      "depth_km": 10.0,
+      "place": "232 km E of Lospalos, Timor Leste",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuw",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us6000ufui",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-05T02:36:30.262000+00:00",
+      "latitude": 49.9926,
+      "longitude": 155.9043,
+      "depth_km": 80.49,
+      "place": "77 km SSW of Severo-Kuril’sk, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufui",
+      "tsunami": 0,
+      "significance": 312
+    },
     {
       "id": "us6000ufsm",
       "magnitude": 6.4,
@@ -61,30 +97,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5",
       "tsunami": 0,
       "significance": 369
-    },
-    {
-      "id": "us6000ufjc",
-      "magnitude": 5.4,
-      "origin_time_utc": "2026-12-04T03:23:21.690000+00:00",
-      "latitude": 52.7821,
-      "longitude": -166.6302,
-      "depth_km": 17.493,
-      "place": "121 km S of Unalaska, Alaska",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc",
-      "tsunami": 0,
-      "significance": 449
-    },
-    {
-      "id": "us6000ufj9",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-04T02:44:21.653000+00:00",
-      "latitude": -15.4047,
-      "longitude": -172.8242,
-      "depth_km": 10.0,
-      "place": "120 km ENE of Hihifo, Tonga",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufj9",
-      "tsunami": 0,
-      "significance": 354
     }
   ]
 }
