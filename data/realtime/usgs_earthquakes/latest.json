@@ -1,7 +1,19 @@
 {
-  "generated_at_iso": "2026-12-05T22:28:14Z",
+  "generated_at_iso": "2026-12-06T03:24:20Z",
   "count": 15,
   "records": [
+    {
+      "id": "us6000ug04",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-05T21:55:39.475000+00:00",
+      "latitude": -8.0127,
+      "longitude": -75.459,
+      "depth_km": 10.0,
+      "place": "88 km NW of Campo Verde, Peru",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04",
+      "tsunami": 0,
+      "significance": 340
+    },
     {
       "id": "us6000ufzl",
       "magnitude": 4.6,
@@ -169,18 +181,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuw",
       "tsunami": 0,
       "significance": 340
-    },
-    {
-      "id": "us6000ufui",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-05T02:36:30.262000+00:00",
-      "latitude": 49.9926,
-      "longitude": 155.9043,
-      "depth_km": 80.49,
-      "place": "77 km SSW of Severo-Kuril’sk, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufui",
-      "tsunami": 0,
-      "significance": 312
     }
   ]
 }
