@@ -1,7 +1,84 @@
 {
-  "generated_at_iso": "2026-12-06T12:21:44Z",
+  "generated_at_iso": "2026-12-06T20:48:05Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-07 01:02:51|28.016,92.604",
+      "magnitude": 4.1,
+      "origin_time": "2026-12-07 01:02:51",
+      "latitude": 28.016,
+      "longitude": 92.604,
+      "depth_km": 10.0,
+      "region": "Tibet",
+      "location": "86km NE of Tawang, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-07 00:54:05|28.163,92.582",
+      "magnitude": 3.1,
+      "origin_time": "2026-12-07 00:54:05",
+      "latitude": 28.163,
+      "longitude": 92.582,
+      "depth_km": 10.0,
+      "region": "Tibet",
+      "location": "95km NE of Tawang, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-06 23:50:01|36.563,70.988",
+      "magnitude": 3.7,
+      "origin_time": "2026-12-06 23:50:01",
+      "latitude": 36.563,
+      "longitude": 70.988,
+      "depth_km": 195.0,
+      "region": "Afghanistan",
+      "location": "71km SE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-06 22:07:20|38.477,69.642",
+      "magnitude": 4.0,
+      "origin_time": "2026-12-06 22:07:20",
+      "latitude": 38.477,
+      "longitude": 69.642,
+      "depth_km": 42.0,
+      "region": "Tajikistan",
+      "location": "75km E of Dushanbe, Tajikistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-06 20:43:22|17.327,73.791",
+      "magnitude": 2.6,
+      "origin_time": "2026-12-06 20:43:22",
+      "latitude": 17.327,
+      "longitude": 73.791,
+      "depth_km": 5.0,
+      "region": "Satara, Maharashtra",
+      "location": "84km NW of Kolhapur, Maharashtra, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-06 19:50:57|25.299,94.082",
+      "magnitude": 2.8,
+      "origin_time": "2026-12-06 19:50:57",
+      "latitude": 25.299,
+      "longitude": 94.082,
+      "depth_km": 37.0,
+      "region": "Senapati, Manipur",
+      "location": "38km WNW of Shirui, Manipur, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-06 18:24:50|23.362,93.962",
+      "magnitude": 3.7,
+      "origin_time": "2026-12-06 18:24:50",
+      "latitude": 23.362,
+      "longitude": 93.962,
+      "depth_km": 128.0,
+      "region": "Myanmar",
+      "location": "65km E of Champhai, Mizoram, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-06 17:18:53|26.539,89.340",
       "magnitude": 3.5,
@@ -1573,83 +1650,6 @@
       "depth_km": 30.0,
       "region": "West Kameng, Arunachal Pradesh",
       "location": "50km NNW of Tezpur, Assam, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-20 14:38:54|29.601,94.758",
-      "magnitude": 3.8,
-      "origin_time": "2026-11-20 14:38:54",
-      "latitude": 29.601,
-      "longitude": 94.758,
-      "depth_km": 10.0,
-      "region": "Tibet",
-      "location": "169km NNW of Pangin, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-20 02:09:20|39.314,73.362",
-      "magnitude": 3.6,
-      "origin_time": "2026-11-20 02:09:20",
-      "latitude": 39.314,
-      "longitude": 73.362,
-      "depth_km": 10.0,
-      "region": "Tajikistan",
-      "location": "347km NE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-20 01:59:03|37.030,72.005",
-      "magnitude": 3.7,
-      "origin_time": "2026-11-20 01:59:03",
-      "latitude": 37.03,
-      "longitude": 72.005,
-      "depth_km": 200.0,
-      "region": "Tajikistan",
-      "location": "129km E of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-20 01:42:27|36.530,71.155",
-      "magnitude": 3.4,
-      "origin_time": "2026-11-20 01:42:27",
-      "latitude": 36.53,
-      "longitude": 71.155,
-      "depth_km": 194.0,
-      "region": "Afghanistan",
-      "location": "83km SE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-19 23:35:20|27.086,92.492",
-      "magnitude": 3.2,
-      "origin_time": "2026-11-19 23:35:20",
-      "latitude": 27.086,
-      "longitude": 92.492,
-      "depth_km": 40.0,
-      "region": "West Kameng, Arunachal Pradesh",
-      "location": "56km NNW of Tezpur, Assam, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-19 22:51:58|24.830,96.213",
-      "magnitude": 3.5,
-      "origin_time": "2026-11-19 22:51:58",
-      "latitude": 24.83,
-      "longitude": 96.213,
-      "depth_km": 130.0,
-      "region": "Myanmar",
-      "location": "175km E of Ukhrul, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-19 20:49:00|31.864,93.763",
-      "magnitude": 3.9,
-      "origin_time": "2026-11-19 20:49:00",
-      "latitude": 31.864,
-      "longitude": 93.763,
-      "depth_km": 10.0,
-      "region": "Tibet",
-      "location": "438km NNW of Pangin, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     }
   ]

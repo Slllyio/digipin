@@ -1,7 +1,127 @@
 {
-  "generated_at_iso": "2026-12-06T12:21:36Z",
-  "count": 13,
+  "generated_at_iso": "2026-12-06T20:48:04Z",
+  "count": 17,
   "records": [
+    {
+      "id": "us6000ug5g",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-06T19:50:08.038000+00:00",
+      "latitude": 52.2657,
+      "longitude": 158.6338,
+      "depth_km": 75.898,
+      "place": "75 km SSE of Vilyuchinsk, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5g",
+      "tsunami": 0,
+      "significance": 354
+    },
+    {
+      "id": "us6000ug59",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-06T19:26:31.344000+00:00",
+      "latitude": 43.2151,
+      "longitude": 90.6566,
+      "depth_km": 10.0,
+      "place": "123 km ENE of Turpan, China",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug59",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us6000ug4w",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-06T18:31:24.661000+00:00",
+      "latitude": 2.1259,
+      "longitude": -99.14,
+      "depth_km": 10.0,
+      "place": "west of the Galapagos Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us6000ug4r",
+      "magnitude": 5.3,
+      "origin_time_utc": "2026-12-06T17:33:52.141000+00:00",
+      "latitude": -10.248,
+      "longitude": 122.6067,
+      "depth_km": 10.0,
+      "place": "71 km NW of Baa, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r",
+      "tsunami": 0,
+      "significance": 432
+    },
+    {
+      "id": "us6000ug4m",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-06T16:17:48.233000+00:00",
+      "latitude": -64.822,
+      "longitude": -62.0425,
+      "depth_km": 10.0,
+      "place": "Antarctic Peninsula",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4m",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us6000ug40",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-06T13:50:44.061000+00:00",
+      "latitude": -8.7882,
+      "longitude": 124.1377,
+      "depth_km": 126.504,
+      "place": "52 km NNW of Pante Makasar, Timor Leste",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug40",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us6000ug3u",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-06T13:24:50.716000+00:00",
+      "latitude": 51.6462,
+      "longitude": 176.5695,
+      "depth_km": 10.0,
+      "place": "266 km ESE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3u",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us6000ug3n",
+      "magnitude": 5.2,
+      "origin_time_utc": "2026-12-06T12:47:38.883000+00:00",
+      "latitude": -22.0207,
+      "longitude": 170.2432,
+      "depth_km": 10.0,
+      "place": "249 km ESE of Tadine, New Caledonia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n",
+      "tsunami": 0,
+      "significance": 416
+    },
+    {
+      "id": "us6000ug3j",
+      "magnitude": 5.6,
+      "origin_time_utc": "2026-12-06T12:21:33.670000+00:00",
+      "latitude": -9.8918,
+      "longitude": 154.1799,
+      "depth_km": 10.0,
+      "place": "D'Entrecasteaux Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j",
+      "tsunami": 0,
+      "significance": 482
+    },
+    {
+      "id": "us6000ug3i",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-06T12:17:48.594000+00:00",
+      "latitude": -10.0884,
+      "longitude": 154.1613,
+      "depth_km": 10.0,
+      "place": "D'Entrecasteaux Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3i",
+      "tsunami": 0,
+      "significance": 369
+    },
     {
       "id": "us6000ug3f",
       "magnitude": 4.8,
@@ -85,78 +205,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04",
       "tsunami": 0,
       "significance": 340
-    },
-    {
-      "id": "us6000ufzl",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-05T20:28:38.763000+00:00",
-      "latitude": 29.3134,
-      "longitude": 129.9919,
-      "depth_km": 74.381,
-      "place": "103 km NNE of Tatsugō, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzl",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us6000ufz5",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-05T19:22:37.150000+00:00",
-      "latitude": -32.3153,
-      "longitude": -178.2411,
-      "depth_km": 10.0,
-      "place": "south of the Kermadec Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5",
-      "tsunami": 0,
-      "significance": 354
-    },
-    {
-      "id": "us6000ufxr",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-05T15:45:13.519000+00:00",
-      "latitude": 54.0502,
-      "longitude": 159.2687,
-      "depth_km": 132.254,
-      "place": "83 km SSE of Mil’kovo, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us6000ufxa",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-05T13:55:59.572000+00:00",
-      "latitude": 50.957,
-      "longitude": 157.5846,
-      "depth_km": 56.238,
-      "place": "96 km SE of Ozernovskiy, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us6000ufx6",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-05T13:06:22.298000+00:00",
-      "latitude": 3.4155,
-      "longitude": 126.2691,
-      "depth_km": 10.0,
-      "place": "237 km SSE of Sarangani, Philippines",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx6",
-      "tsunami": 0,
-      "significance": 354
-    },
-    {
-      "id": "us6000ufx5",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-05T12:46:55.631000+00:00",
-      "latitude": -21.605,
-      "longitude": -70.0729,
-      "depth_km": 69.558,
-      "place": "55 km NNE of Tocopilla, Chile",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5",
-      "tsunami": 0,
-      "significance": 326
     }
   ]
 }
