@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-06T20:48:04Z",
+  "generated_at_iso": "2026-12-07T02:14:54Z",
   "count": 17,
   "records": [
+    {
+      "id": "us6000ug75",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-07T01:08:45.021000+00:00",
+      "latitude": 15.697,
+      "longitude": -91.8821,
+      "depth_km": 222.646,
+      "place": "6 km WNW of Santa Ana Huista, Guatemala",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us6000ug6b",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-06T22:22:30.645000+00:00",
+      "latitude": 13.6002,
+      "longitude": 125.613,
+      "depth_km": 10.0,
+      "place": "120 km NNE of Cabodiongan, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug6b",
+      "tsunami": 0,
+      "significance": 326
+    },
     {
       "id": "us6000ug5g",
       "magnitude": 4.8,
@@ -40,15 +64,15 @@
     },
     {
       "id": "us6000ug4r",
-      "magnitude": 5.3,
-      "origin_time_utc": "2026-12-06T17:33:52.141000+00:00",
-      "latitude": -10.248,
-      "longitude": 122.6067,
-      "depth_km": 10.0,
-      "place": "71 km NW of Baa, Indonesia",
+      "magnitude": 5.2,
+      "origin_time_utc": "2026-12-06T17:33:57.347000+00:00",
+      "latitude": -10.3308,
+      "longitude": 122.7149,
+      "depth_km": 55.58,
+      "place": "57 km NW of Baa, Indonesia",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r",
       "tsunami": 0,
-      "significance": 432
+      "significance": 416
     },
     {
       "id": "us6000ug4m",
@@ -181,30 +205,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
       "tsunami": 0,
       "significance": 482
-    },
-    {
-      "id": "us6000ug08",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-05T22:23:46.613000+00:00",
-      "latitude": -0.0184,
-      "longitude": 123.7545,
-      "depth_km": 123.138,
-      "place": "92 km SW of Modisi, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug08",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us6000ug04",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-05T21:55:39.475000+00:00",
-      "latitude": -8.0127,
-      "longitude": -75.459,
-      "depth_km": 10.0,
-      "place": "88 km NW of Campo Verde, Peru",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04",
-      "tsunami": 0,
-      "significance": 340
     }
   ]
 }

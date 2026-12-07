@@ -1,7 +1,51 @@
 {
-  "generated_at_iso": "2026-12-06T20:48:05Z",
+  "generated_at_iso": "2026-12-07T02:14:57Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-07 06:25:16|39.172,73.711",
+      "magnitude": 3.2,
+      "origin_time": "2026-12-07 06:25:16",
+      "latitude": 39.172,
+      "longitude": 73.711,
+      "depth_km": 10.0,
+      "region": "Xinjiang",
+      "location": "359km NE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-07 05:52:02|33.039,76.192",
+      "magnitude": 2.8,
+      "origin_time": "2026-12-07 05:52:02",
+      "latitude": 33.039,
+      "longitude": 76.192,
+      "depth_km": 5.0,
+      "region": "Doda, Jammu and Kashmir",
+      "location": "92km N of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-07 03:26:03|37.769,72.378",
+      "magnitude": 3.1,
+      "origin_time": "2026-12-07 03:26:03",
+      "latitude": 37.769,
+      "longitude": 72.378,
+      "depth_km": 150.0,
+      "region": "Tajikistan",
+      "location": "177km ENE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-07 02:22:36|23.644,93.833",
+      "magnitude": 3.8,
+      "origin_time": "2026-12-07 02:22:36",
+      "latitude": 23.644,
+      "longitude": 93.833,
+      "depth_km": 10.0,
+      "region": "Myanmar",
+      "location": "55km ENE of Champhai, Mizoram, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-07 01:02:51|28.016,92.604",
       "magnitude": 4.1,
@@ -1606,50 +1650,6 @@
       "depth_km": 10.0,
       "region": "Tibet",
       "location": "277km N of Tawang, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-20 18:16:22|18.669,73.897",
-      "magnitude": 2.4,
-      "origin_time": "2026-11-20 18:16:22",
-      "latitude": 18.669,
-      "longitude": 73.897,
-      "depth_km": 5.0,
-      "region": "Pune, Maharashtra",
-      "location": "17km NNE of Pune, Maharashtra, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-20 18:00:05|29.974,80.067",
-      "magnitude": 2.5,
-      "origin_time": "2026-11-20 18:00:05",
-      "latitude": 29.974,
-      "longitude": 80.067,
-      "depth_km": 10.0,
-      "region": "Bageshwar, Uttarakhand",
-      "location": "45km NNW of Pithoragarh, Uttarakhand, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-20 17:55:32|26.053,90.687",
-      "magnitude": 2.4,
-      "origin_time": "2026-11-20 17:55:32",
-      "latitude": 26.053,
-      "longitude": 90.687,
-      "depth_km": 5.0,
-      "region": "Goalpara, Assam",
-      "location": "77km NE of Tura, Meghalaya, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-20 17:18:08|27.054,92.561",
-      "magnitude": 3.0,
-      "origin_time": "2026-11-20 17:18:08",
-      "latitude": 27.054,
-      "longitude": 92.561,
-      "depth_km": 30.0,
-      "region": "West Kameng, Arunachal Pradesh",
-      "location": "50km NNW of Tezpur, Assam, India",
       "review_status": "Reviewed"
     }
   ]
