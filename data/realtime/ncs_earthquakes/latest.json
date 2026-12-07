@@ -1,7 +1,62 @@
 {
-  "generated_at_iso": "2026-12-07T02:14:57Z",
+  "generated_at_iso": "2026-12-07T11:43:21Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-07 15:50:26|23.409,70.162",
+      "magnitude": 3.0,
+      "origin_time": "2026-12-07 15:50:26",
+      "latitude": 23.409,
+      "longitude": 70.162,
+      "depth_km": 30.0,
+      "region": "Kachchh, Gujarat",
+      "location": "139km NNW of Rajkot, Gujarat, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-07 15:20:36|36.373,70.550",
+      "magnitude": 2.9,
+      "origin_time": "2026-12-07 15:20:36",
+      "latitude": 36.373,
+      "longitude": 70.55,
+      "depth_km": 93.0,
+      "region": "Afghanistan",
+      "location": "80km S of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-07 12:15:44|33.333,76.646",
+      "magnitude": 2.8,
+      "origin_time": "2026-12-07 12:15:44",
+      "latitude": 33.333,
+      "longitude": 76.646,
+      "depth_km": 5.0,
+      "region": "Kishtwar,  Jammu and Kashmir",
+      "location": "109km SSW of Alchi(Leh),Ladakh,India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-07 09:02:37|34.240,79.264",
+      "magnitude": 3.7,
+      "origin_time": "2026-12-07 09:02:37",
+      "latitude": 34.24,
+      "longitude": 79.264,
+      "depth_km": 10.0,
+      "region": "Leh, Ladakh",
+      "location": "155km E of Leh, Laddakh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-07 07:08:22|37.460,72.116",
+      "magnitude": 3.5,
+      "origin_time": "2026-12-07 07:08:22",
+      "latitude": 37.46,
+      "longitude": 72.116,
+      "depth_km": 212.0,
+      "region": "Tajikistan",
+      "location": "144km ENE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-07 06:25:16|39.172,73.711",
       "magnitude": 3.2,
@@ -1595,61 +1650,6 @@
       "depth_km": 159.0,
       "region": "Afghanistan",
       "location": "80km SE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-21 03:17:26|24.215,94.216",
-      "magnitude": 3.1,
-      "origin_time": "2026-11-21 03:17:26",
-      "latitude": 24.215,
-      "longitude": 94.216,
-      "depth_km": 60.0,
-      "region": "Tengnoupal, Manipur",
-      "location": "54km SE of Moirang, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-21 00:13:11|26.724,92.355",
-      "magnitude": 2.7,
-      "origin_time": "2026-11-21 00:13:11",
-      "latitude": 26.724,
-      "longitude": 92.355,
-      "depth_km": 10.0,
-      "region": "Sonitpur, Assam",
-      "location": "44km W of Tezpur, Assam, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-20 22:38:48|28.575,94.966",
-      "magnitude": 2.6,
-      "origin_time": "2026-11-20 22:38:48",
-      "latitude": 28.575,
-      "longitude": 94.966,
-      "depth_km": 7.0,
-      "region": "Upper Siang, Arunachal Pradesh",
-      "location": "56km NNW of Pangin, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-20 19:18:59|29.859,92.364",
-      "magnitude": 3.8,
-      "origin_time": "2026-11-20 19:18:59",
-      "latitude": 29.859,
-      "longitude": 92.364,
-      "depth_km": 12.0,
-      "region": "Tibet",
-      "location": "258km N of Tawang, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-20 18:42:55|30.034,92.407",
-      "magnitude": 3.8,
-      "origin_time": "2026-11-20 18:42:55",
-      "latitude": 30.034,
-      "longitude": 92.407,
-      "depth_km": 10.0,
-      "region": "Tibet",
-      "location": "277km N of Tawang, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     }
   ]
