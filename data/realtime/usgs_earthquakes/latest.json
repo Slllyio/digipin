@@ -1,7 +1,79 @@
 {
-  "generated_at_iso": "2026-12-08T00:47:59Z",
-  "count": 13,
+  "generated_at_iso": "2026-12-08T11:38:39Z",
+  "count": 12,
   "records": [
+    {
+      "id": "us6000ugxw",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-08T05:55:57.024000+00:00",
+      "latitude": -7.4437,
+      "longitude": 128.1716,
+      "depth_km": 138.304,
+      "place": "175 km NE of Lospalos, Timor Leste",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us6000ugxt",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-08T05:12:04.543000+00:00",
+      "latitude": -5.2975,
+      "longitude": 151.7435,
+      "depth_km": 57.432,
+      "place": "120 km SSW of Kokopo, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us6000ugxs",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-08T05:06:11.462000+00:00",
+      "latitude": -16.6883,
+      "longitude": -173.5004,
+      "depth_km": 10.0,
+      "place": "87 km SSE of Hihifo, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us6000ugxm",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-08T04:18:11.701000+00:00",
+      "latitude": -12.398,
+      "longitude": 166.98,
+      "depth_km": 208.9,
+      "place": "174 km NNW of Sola, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us6000ugx6",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-08T01:28:51.251000+00:00",
+      "latitude": -17.1496,
+      "longitude": -172.6446,
+      "depth_km": 10.0,
+      "place": "180 km SE of Hihifo, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us6000ugww",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-08T01:03:45.602000+00:00",
+      "latitude": -8.3377,
+      "longitude": 116.7154,
+      "depth_km": 10.0,
+      "place": "18 km NNE of Labuan Lombok, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww",
+      "tsunami": 0,
+      "significance": 385
+    },
     {
       "id": "us6000ugpu",
       "magnitude": 4.7,
@@ -73,90 +145,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g",
       "tsunami": 0,
       "significance": 354
-    },
-    {
-      "id": "us6000ug9d",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-07T11:08:53.405000+00:00",
-      "latitude": -13.9821,
-      "longitude": 165.8025,
-      "depth_km": 10.0,
-      "place": "180 km NW of Port-Olry, Vanuatu",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9d",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us6000ug99",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-07T11:01:04.675000+00:00",
-      "latitude": -22.1442,
-      "longitude": -68.5418,
-      "depth_km": 114.87,
-      "place": "52 km NE of Calama, Chile",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us6000ug8f",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-07T07:10:25.624000+00:00",
-      "latitude": -0.1038,
-      "longitude": 123.1042,
-      "depth_km": 127.828,
-      "place": "71 km S of Gorontalo, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8f",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us6000ug86",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-07T05:57:10.027000+00:00",
-      "latitude": 43.4193,
-      "longitude": 145.057,
-      "depth_km": 112.962,
-      "place": "15 km SSE of Nakashibetsu, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug86",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us6000ug7p",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-07T04:09:34.363000+00:00",
-      "latitude": -11.6247,
-      "longitude": 166.1964,
-      "depth_km": 35.0,
-      "place": "108 km SSE of Lata, Solomon Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7p",
-      "tsunami": 0,
-      "significance": 354
-    },
-    {
-      "id": "us6000ug7h",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-07T03:00:27.556000+00:00",
-      "latitude": -18.0182,
-      "longitude": -178.3234,
-      "depth_km": 571.167,
-      "place": "249 km E of Levuka, Fiji",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us6000ug75",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-07T01:08:45.021000+00:00",
-      "latitude": 15.697,
-      "longitude": -91.8821,
-      "depth_km": 222.646,
-      "place": "6 km WNW of Santa Ana Huista, Guatemala",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75",
-      "tsunami": 0,
-      "significance": 385
     }
   ]
 }

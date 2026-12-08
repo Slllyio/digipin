@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-12-08T00:48:02Z",
+  "generated_at_iso": "2026-12-08T11:38:38Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-08 16:20:01|37.350,72.404",
+      "magnitude": 4.2,
+      "origin_time": "2026-12-08 16:20:01",
+      "latitude": 37.35,
+      "longitude": 72.404,
+      "depth_km": 182.0,
+      "region": "Tajikistan",
+      "location": "166km E of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-08 13:39:50|28.228,92.529",
+      "magnitude": 3.0,
+      "origin_time": "2026-12-08 13:39:50",
+      "latitude": 28.228,
+      "longitude": 92.529,
+      "depth_km": 7.0,
+      "region": "Tibet",
+      "location": "96km NE of Tawang, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-08 09:30:34|37.470,72.280",
+      "magnitude": 3.7,
+      "origin_time": "2026-12-08 09:30:34",
+      "latitude": 37.47,
+      "longitude": 72.28,
+      "depth_km": 171.0,
+      "region": "Tajikistan",
+      "location": "158km ENE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-08 04:41:48|25.680,91.287",
       "magnitude": 2.9,
@@ -1617,39 +1650,6 @@
       "depth_km": 13.0,
       "region": "Pakistan",
       "location": "202km SSE of Kabul , Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-22 07:14:50|18.770,95.152",
-      "magnitude": 3.8,
-      "origin_time": "2026-11-22 07:14:50",
-      "latitude": 18.77,
-      "longitude": 95.152,
-      "depth_km": 162.0,
-      "region": "Myanmar",
-      "location": "238km NNW of Rangoon, Myanmar",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-22 06:29:02|31.422,77.783",
-      "magnitude": 2.8,
-      "origin_time": "2026-11-22 06:29:02",
-      "latitude": 31.422,
-      "longitude": 77.783,
-      "depth_km": 8.0,
-      "region": "Shimla, Himachal Pradesh",
-      "location": "67km ENE of Shimla, Himachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-22 05:08:55|24.976,94.439",
-      "magnitude": 3.4,
-      "origin_time": "2026-11-22 05:08:55",
-      "latitude": 24.976,
-      "longitude": 94.439,
-      "depth_km": 60.0,
-      "region": "Kamjong, Manipur",
-      "location": "6km NW of Ukhrul, Manipur, India",
       "review_status": "Reviewed"
     }
   ]
