@@ -1,7 +1,95 @@
 {
-  "generated_at_iso": "2026-12-09T07:09:40Z",
+  "generated_at_iso": "2026-12-09T22:25:46Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-10 03:28:30|28.117,92.535",
+      "magnitude": 3.2,
+      "origin_time": "2026-12-10 03:28:30",
+      "latitude": 28.117,
+      "longitude": 92.535,
+      "depth_km": 10.0,
+      "region": "Tibet",
+      "location": "88km NE of Tawang, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-09 23:45:02|25.259,94.776",
+      "magnitude": 3.2,
+      "origin_time": "2026-12-09 23:45:02",
+      "latitude": 25.259,
+      "longitude": 94.776,
+      "depth_km": 73.0,
+      "region": "Myanmar",
+      "location": "38km ENE of Shirui, Manipur, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-09 23:02:00|25.332,94.763",
+      "magnitude": 4.9,
+      "origin_time": "2026-12-09 23:02:00",
+      "latitude": 25.332,
+      "longitude": 94.763,
+      "depth_km": 88.0,
+      "region": "Myanmar",
+      "location": "41km NE of Shirui, Manipur, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-09 19:16:20|23.944,94.124",
+      "magnitude": 3.6,
+      "origin_time": "2026-12-09 19:16:20",
+      "latitude": 23.944,
+      "longitude": 94.124,
+      "depth_km": 79.0,
+      "region": "Chandel, Manipur",
+      "location": "71km SSE of Moirang, Manipur, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-09 16:40:08|38.290,75.321",
+      "magnitude": 4.7,
+      "origin_time": "2026-12-09 16:40:08",
+      "latitude": 38.29,
+      "longitude": 75.321,
+      "depth_km": 164.0,
+      "region": "China",
+      "location": "421km N of Kargil, Laddakh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-09 16:07:52|31.079,93.107",
+      "magnitude": 3.6,
+      "origin_time": "2026-12-09 16:07:52",
+      "latitude": 31.079,
+      "longitude": 93.107,
+      "depth_km": 30.0,
+      "region": "Tibet",
+      "location": "377km NNW of Basar, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-09 13:58:42|26.202,93.470",
+      "magnitude": 3.6,
+      "origin_time": "2026-12-09 13:58:42",
+      "latitude": 26.202,
+      "longitude": 93.47,
+      "depth_km": 25.0,
+      "region": "Karbi Anglong, Assam",
+      "location": "41km NW of Dimapur, Nagaland, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-09 10:27:36|29.690,92.227",
+      "magnitude": 3.3,
+      "origin_time": "2026-12-09 10:27:36",
+      "latitude": 29.69,
+      "longitude": 92.227,
+      "depth_km": 14.0,
+      "region": "Tibet",
+      "location": "237km N of Tawang, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-09 06:19:58|36.199,69.152",
       "magnitude": 4.0,
@@ -1562,94 +1650,6 @@
       "depth_km": 10.0,
       "region": "Tajikistan",
       "location": "344km NE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-23 19:28:02|29.705,94.925",
-      "magnitude": 3.5,
-      "origin_time": "2026-11-23 19:28:02",
-      "latitude": 29.705,
-      "longitude": 94.925,
-      "depth_km": 5.0,
-      "region": "Tibet",
-      "location": "177km N of Pangin, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-23 19:20:41|34.506,76.496",
-      "magnitude": 2.6,
-      "origin_time": "2026-11-23 19:20:41",
-      "latitude": 34.506,
-      "longitude": 76.496,
-      "depth_km": 6.0,
-      "region": "Kargil, Ladakh",
-      "location": "33km E of Kargil, Laddakh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-23 16:28:13|27.601,92.653",
-      "magnitude": 2.5,
-      "origin_time": "2026-11-23 16:28:13",
-      "latitude": 27.601,
-      "longitude": 92.653,
-      "depth_km": 5.0,
-      "region": "Bichom, Arunachal Pradesh",
-      "location": "76km E of Tawang, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-23 13:21:08|36.064,70.679",
-      "magnitude": 3.1,
-      "origin_time": "2026-11-23 13:21:08",
-      "latitude": 36.064,
-      "longitude": 70.679,
-      "depth_km": 35.0,
-      "region": "Afghanistan",
-      "location": "115km S of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-23 08:34:06|31.569,78.226",
-      "magnitude": 3.2,
-      "origin_time": "2026-11-23 08:34:06",
-      "latitude": 31.569,
-      "longitude": 78.226,
-      "depth_km": 5.0,
-      "region": "Kinnaur, Himachal Pradesh",
-      "location": "95km NNW of Uttarkashi, Uttarakhand, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-23 02:49:34|36.043,71.259",
-      "magnitude": 4.0,
-      "origin_time": "2026-11-23 02:49:34",
-      "latitude": 36.043,
-      "longitude": 71.259,
-      "depth_km": 85.0,
-      "region": "Pakistan",
-      "location": "133km SSE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-23 02:19:53|29.670,95.692",
-      "magnitude": 3.3,
-      "origin_time": "2026-11-23 02:19:53",
-      "latitude": 29.67,
-      "longitude": 95.692,
-      "depth_km": 5.0,
-      "region": "Tibet",
-      "location": "174km NNE of Pangin, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-23 02:08:39|38.132,74.022",
-      "magnitude": 4.0,
-      "origin_time": "2026-11-23 02:08:39",
-      "latitude": 38.132,
-      "longitude": 74.022,
-      "depth_km": 170.0,
-      "region": "Tajikistan",
-      "location": "326km ENE of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]
