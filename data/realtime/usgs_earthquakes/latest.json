@@ -1,18 +1,42 @@
 {
-  "generated_at_iso": "2026-12-08T22:38:01Z",
-  "count": 11,
+  "generated_at_iso": "2026-12-09T07:09:26Z",
+  "count": 7,
   "records": [
+    {
+      "id": "us6000uh5u",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-09T04:04:00.801000+00:00",
+      "latitude": 10.954,
+      "longitude": -62.3746,
+      "depth_km": 108.496,
+      "place": "42 km NNW of Güiria, Venezuela",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u",
+      "tsunami": 0,
+      "significance": 326
+    },
     {
       "id": "us6000uh2w",
       "magnitude": 5.4,
-      "origin_time_utc": "2026-12-08T22:13:51.284000+00:00",
-      "latitude": 51.5679,
-      "longitude": 176.4147,
+      "origin_time_utc": "2026-12-08T22:13:50.577000+00:00",
+      "latitude": 51.4848,
+      "longitude": 176.4545,
       "depth_km": 10.0,
-      "place": "262 km SE of Attu Station, Alaska",
+      "place": "270 km SE of Attu Station, Alaska",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2w",
       "tsunami": 0,
       "significance": 449
+    },
+    {
+      "id": "us6000uh2x",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-08T20:51:16.124000+00:00",
+      "latitude": -2.7085,
+      "longitude": 68.659,
+      "depth_km": 10.0,
+      "place": "Carlsberg Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x",
+      "tsunami": 0,
+      "significance": 340
     },
     {
       "id": "us6000uh1e",
@@ -61,78 +85,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyu",
       "tsunami": 0,
       "significance": 326
-    },
-    {
-      "id": "us6000ugxw",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-08T05:55:57.024000+00:00",
-      "latitude": -7.4437,
-      "longitude": 128.1716,
-      "depth_km": 138.304,
-      "place": "175 km NE of Lospalos, Timor Leste",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us6000ugxt",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-08T05:12:04.543000+00:00",
-      "latitude": -5.2975,
-      "longitude": 151.7435,
-      "depth_km": 57.432,
-      "place": "120 km SSW of Kokopo, Papua New Guinea",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt",
-      "tsunami": 0,
-      "significance": 385
-    },
-    {
-      "id": "us6000ugxs",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-08T05:06:11.462000+00:00",
-      "latitude": -16.6883,
-      "longitude": -173.5004,
-      "depth_km": 10.0,
-      "place": "87 km SSE of Hihifo, Tonga",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us6000ugxm",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-08T04:18:11.701000+00:00",
-      "latitude": -12.398,
-      "longitude": 166.98,
-      "depth_km": 208.9,
-      "place": "174 km NNW of Sola, Vanuatu",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us6000ugx6",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-08T01:28:51.251000+00:00",
-      "latitude": -17.1496,
-      "longitude": -172.6446,
-      "depth_km": 10.0,
-      "place": "180 km SE of Hihifo, Tonga",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6",
-      "tsunami": 0,
-      "significance": 385
-    },
-    {
-      "id": "us6000ugww",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-08T01:03:45.602000+00:00",
-      "latitude": -8.3377,
-      "longitude": 116.7154,
-      "depth_km": 10.0,
-      "place": "18 km NNE of Labuan Lombok, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww",
-      "tsunami": 0,
-      "significance": 385
     }
   ]
 }

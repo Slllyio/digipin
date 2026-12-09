@@ -1,7 +1,29 @@
 {
-  "generated_at_iso": "2026-12-08T22:38:05Z",
+  "generated_at_iso": "2026-12-09T07:09:40Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-09 06:19:58|36.199,69.152",
+      "magnitude": 4.0,
+      "origin_time": "2026-12-09 06:19:58",
+      "latitude": 36.199,
+      "longitude": 69.152,
+      "depth_km": 154.0,
+      "region": "Afghanistan",
+      "location": "160km SW of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-09 05:47:48|26.017,90.677",
+      "magnitude": 2.5,
+      "origin_time": "2026-12-09 05:47:48",
+      "latitude": 26.017,
+      "longitude": 90.677,
+      "depth_km": 5.0,
+      "region": "Goalpara, Assam",
+      "location": "73km NE of Tura, Meghalaya, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-09 01:57:06|26.502,92.285",
       "magnitude": 2.2,
@@ -11,6 +33,17 @@
       "depth_km": 10.0,
       "region": "Darrang, Assam",
       "location": "53km WSW of Tezpur, Assam, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-09 01:16:53|28.798,95.687",
+      "magnitude": 2.9,
+      "origin_time": "2026-12-09 01:16:53",
+      "latitude": 28.798,
+      "longitude": 95.687,
+      "depth_km": 10.0,
+      "region": "Dibang Valley, Arunachal Pradesh",
+      "location": "83km NNE of Pangin, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     },
     {
@@ -1617,39 +1650,6 @@
       "depth_km": 170.0,
       "region": "Tajikistan",
       "location": "326km ENE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-22 21:20:40|36.286,71.213",
-      "magnitude": 3.2,
-      "origin_time": "2026-11-22 21:20:40",
-      "latitude": 36.286,
-      "longitude": 71.213,
-      "depth_km": 90.0,
-      "region": "Afghanistan",
-      "location": "108km SE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-22 18:50:32|25.271,93.562",
-      "magnitude": 2.2,
-      "origin_time": "2026-11-22 18:50:32",
-      "latitude": 25.271,
-      "longitude": 93.562,
-      "depth_km": 10.0,
-      "region": "Peren, Nagaland",
-      "location": "62km SSW of Chumukedima, Nagaland, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-22 13:28:40|23.400,70.003",
-      "magnitude": 3.2,
-      "origin_time": "2026-11-22 13:28:40",
-      "latitude": 23.4,
-      "longitude": 70.003,
-      "depth_km": 20.0,
-      "region": "Kachchh, Gujarat",
-      "location": "146km NW of Rajkot, Gujarat, India",
       "review_status": "Reviewed"
     }
   ]
