@@ -1,0 +1,1611 @@
+{
+ "targets": {
+  "footprint_completeness_pct": 90,
+  "footprint_iou_median": 0.6,
+  "footprint_offset_p90_m": 3.0,
+  "height_mae_m": 3.0,
+  "height_within_3m_pct": 70,
+  "tall_within_20pct_pct": 80,
+  "terrain_rmse_m": 3.0,
+  "terrain_le90_m": 5.0
+ },
+ "overture_release": "2026-11-18.0",
+ "windows": {
+  "delhi_connaught_place": {
+   "region": "delhi",
+   "bbox": [
+    77.208,
+    28.626,
+    77.222,
+    28.638
+   ]
+  },
+  "delhi_dwarka": {
+   "region": "delhi",
+   "bbox": [
+    77.035,
+    28.585,
+    77.049,
+    28.597
+   ]
+  },
+  "mumbai_lower_parel": {
+   "region": "mumbai",
+   "bbox": [
+    72.82,
+    18.993,
+    72.834,
+    19.005
+   ]
+  },
+  "mumbai_andheri_east": {
+   "region": "mumbai",
+   "bbox": [
+    72.865,
+    19.11,
+    72.879,
+    19.122
+   ]
+  },
+  "bengaluru_koramangala": {
+   "region": "bengaluru",
+   "bbox": [
+    77.615,
+    12.928,
+    77.629,
+    12.94
+   ]
+  },
+  "bengaluru_whitefield": {
+   "region": "bengaluru",
+   "bbox": [
+    77.74,
+    12.965,
+    77.754,
+    12.977
+   ]
+  },
+  "indore_rajwada": {
+   "region": "indore_pilot",
+   "bbox": [
+    75.85,
+    22.712,
+    75.864,
+    22.724
+   ]
+  },
+  "indore_vijay_nagar": {
+   "region": "indore_pilot",
+   "bbox": [
+    75.888,
+    22.746,
+    75.902,
+    22.758
+   ]
+  },
+  "chennai_t_nagar": {
+   "region": "chennai",
+   "bbox": [
+    80.228,
+    13.034,
+    80.242,
+    13.046
+   ]
+  }
+ },
+ "footprints": {
+  "delhi_connaught_place": {
+   "region": "delhi",
+   "bbox": [
+    77.208,
+    28.626,
+    77.222,
+    28.638
+   ],
+   "overture_buildings": 882,
+   "overture_sources": {
+    "Google Open Buildings": 367,
+    "OpenStreetMap": 365,
+    "Microsoft ML Buildings": 150
+   },
+   "reference_buildings": 854,
+   "completeness_pct": 80.4,
+   "by_source": {
+    "OpenStreetMap": {
+     "buildings": 365,
+     "matched_pct": 37.0,
+     "covered_pct": 40.8,
+     "shift_east_m": -2.84,
+     "shift_north_m": -2.31,
+     "iou_median": 0.43,
+     "offset_median_m": 5.47,
+     "offset_p90_m": 10.57,
+     "area_ratio_median": 1.09
+    },
+    "Microsoft ML Buildings": {
+     "buildings": 150,
+     "matched_pct": 16.7,
+     "covered_pct": 28.0,
+     "shift_east_m": -1.75,
+     "shift_north_m": -1.04,
+     "iou_median": 0.47,
+     "offset_median_m": 3.11,
+     "offset_p90_m": 5.75,
+     "area_ratio_median": 0.95
+    }
+   }
+  },
+  "delhi_dwarka": {
+   "region": "delhi",
+   "bbox": [
+    77.035,
+    28.585,
+    77.049,
+    28.597
+   ],
+   "overture_buildings": 585,
+   "overture_sources": {
+    "Microsoft ML Buildings": 58,
+    "Google Open Buildings": 199,
+    "OpenStreetMap": 328
+   },
+   "reference_buildings": 832,
+   "completeness_pct": 80.8,
+   "by_source": {
+    "Microsoft ML Buildings": {
+     "buildings": 58,
+     "matched_pct": 12.1,
+     "covered_pct": 12.1,
+     "shift_east_m": -5.39,
+     "shift_north_m": 1.97,
+     "iou_median": 0.39,
+     "offset_median_m": 5.52,
+     "offset_p90_m": 11.76,
+     "area_ratio_median": 1.1
+    },
+    "OpenStreetMap": {
+     "buildings": 328,
+     "matched_pct": 30.2,
+     "covered_pct": 49.1,
+     "shift_east_m": -3.24,
+     "shift_north_m": 1.71,
+     "iou_median": 0.4,
+     "offset_median_m": 4.89,
+     "offset_p90_m": 8.69,
+     "area_ratio_median": 1.06
+    }
+   }
+  },
+  "mumbai_lower_parel": {
+   "region": "mumbai",
+   "bbox": [
+    72.82,
+    18.993,
+    72.834,
+    19.005
+   ],
+   "overture_buildings": 1068,
+   "overture_sources": {
+    "Google Open Buildings": 738,
+    "OpenStreetMap": 330
+   },
+   "reference_buildings": 1000,
+   "completeness_pct": 69.0,
+   "by_source": {
+    "OpenStreetMap": {
+     "buildings": 330,
+     "matched_pct": 42.4,
+     "covered_pct": 50.6,
+     "shift_east_m": -6.59,
+     "shift_north_m": -0.34,
+     "iou_median": 0.46,
+     "offset_median_m": 7.8,
+     "offset_p90_m": 16.11,
+     "area_ratio_median": 0.99
+    }
+   }
+  },
+  "mumbai_andheri_east": {
+   "region": "mumbai",
+   "bbox": [
+    72.865,
+    19.11,
+    72.879,
+    19.122
+   ],
+   "overture_buildings": 1881,
+   "overture_sources": {
+    "OpenStreetMap": 443,
+    "Google Open Buildings": 1100,
+    "Microsoft ML Buildings": 338
+   },
+   "reference_buildings": 1459,
+   "completeness_pct": 69.0,
+   "by_source": {
+    "OpenStreetMap": {
+     "buildings": 443,
+     "matched_pct": 39.7,
+     "covered_pct": 43.8,
+     "shift_east_m": -6.66,
+     "shift_north_m": 0.96,
+     "iou_median": 0.41,
+     "offset_median_m": 7.49,
+     "offset_p90_m": 12.92,
+     "area_ratio_median": 1.09
+    },
+    "Microsoft ML Buildings": {
+     "buildings": 338,
+     "matched_pct": 24.0,
+     "covered_pct": 43.5,
+     "shift_east_m": -4.04,
+     "shift_north_m": 0.06,
+     "iou_median": 0.42,
+     "offset_median_m": 5.14,
+     "offset_p90_m": 8.97,
+     "area_ratio_median": 1.06
+    }
+   }
+  },
+  "bengaluru_koramangala": {
+   "region": "bengaluru",
+   "bbox": [
+    77.615,
+    12.928,
+    77.629,
+    12.94
+   ],
+   "overture_buildings": 2563,
+   "overture_sources": {
+    "OpenStreetMap": 2272,
+    "Microsoft ML Buildings": 74,
+    "Google Open Buildings": 217
+   },
+   "reference_buildings": 2070,
+   "completeness_pct": 89.7,
+   "by_source": {
+    "OpenStreetMap": {
+     "buildings": 2272,
+     "matched_pct": 30.3,
+     "covered_pct": 39.6,
+     "shift_east_m": -3.59,
+     "shift_north_m": -1.79,
+     "iou_median": 0.38,
+     "offset_median_m": 4.34,
+     "offset_p90_m": 6.66,
+     "area_ratio_median": 1.13
+    },
+    "Microsoft ML Buildings": {
+     "buildings": 74,
+     "matched_pct": 2.7,
+     "covered_pct": 8.1,
+     "shift_east_m": -3.69,
+     "shift_north_m": -2.04,
+     "iou_median": 0.43,
+     "offset_median_m": 4.41,
+     "offset_p90_m": 6.79,
+     "area_ratio_median": 1.48
+    }
+   }
+  },
+  "bengaluru_whitefield": {
+   "region": "bengaluru",
+   "bbox": [
+    77.74,
+    12.965,
+    77.754,
+    12.977
+   ],
+   "overture_buildings": 1905,
+   "overture_sources": {
+    "OpenStreetMap": 1504,
+    "Google Open Buildings": 356,
+    "Microsoft ML Buildings": 45
+   },
+   "reference_buildings": 1657,
+   "completeness_pct": 88.6,
+   "by_source": {
+    "OpenStreetMap": {
+     "buildings": 1504,
+     "matched_pct": 44.9,
+     "covered_pct": 63.6,
+     "shift_east_m": -1.37,
+     "shift_north_m": -3.65,
+     "iou_median": 0.41,
+     "offset_median_m": 4.35,
+     "offset_p90_m": 6.0,
+     "area_ratio_median": 0.95
+    },
+    "Microsoft ML Buildings": {
+     "buildings": 45,
+     "matched_pct": 2.2,
+     "covered_pct": 6.7,
+     "shift_east_m": 0.49,
+     "shift_north_m": -1.05,
+     "iou_median": 0.33,
+     "offset_median_m": 1.15,
+     "offset_p90_m": 1.15,
+     "area_ratio_median": 1.37
+    }
+   }
+  },
+  "indore_rajwada": {
+   "region": "indore_pilot",
+   "bbox": [
+    75.85,
+    22.712,
+    75.864,
+    22.724
+   ],
+   "overture_buildings": 5890,
+   "overture_sources": {
+    "OpenStreetMap": 5371,
+    "Google Open Buildings": 438,
+    "Microsoft ML Buildings": 81
+   },
+   "reference_buildings": 2795,
+   "completeness_pct": 87.7,
+   "by_source": {
+    "OpenStreetMap": {
+     "buildings": 5371,
+     "matched_pct": 23.7,
+     "covered_pct": 40.3,
+     "shift_east_m": -1.22,
+     "shift_north_m": 0.19,
+     "iou_median": 0.43,
+     "offset_median_m": 3.26,
+     "offset_p90_m": 5.9,
+     "area_ratio_median": 0.93
+    },
+    "Microsoft ML Buildings": {
+     "buildings": 81,
+     "matched_pct": 24.7,
+     "covered_pct": 23.5,
+     "shift_east_m": -1.89,
+     "shift_north_m": 1.21,
+     "iou_median": 0.47,
+     "offset_median_m": 2.61,
+     "offset_p90_m": 5.9,
+     "area_ratio_median": 1.05
+    }
+   }
+  },
+  "indore_vijay_nagar": {
+   "region": "indore_pilot",
+   "bbox": [
+    75.888,
+    22.746,
+    75.902,
+    22.758
+   ],
+   "overture_buildings": 2657,
+   "overture_sources": {
+    "OpenStreetMap": 2171,
+    "Microsoft ML Buildings": 97,
+    "Google Open Buildings": 389
+   },
+   "reference_buildings": 2175,
+   "completeness_pct": 89.7,
+   "by_source": {
+    "OpenStreetMap": {
+     "buildings": 2171,
+     "matched_pct": 50.0,
+     "covered_pct": 62.1,
+     "shift_east_m": -1.54,
+     "shift_north_m": -1.02,
+     "iou_median": 0.45,
+     "offset_median_m": 3.07,
+     "offset_p90_m": 5.41,
+     "area_ratio_median": 0.97
+    },
+    "Microsoft ML Buildings": {
+     "buildings": 97,
+     "matched_pct": 23.7,
+     "covered_pct": 25.8,
+     "shift_east_m": -1.75,
+     "shift_north_m": 0.38,
+     "iou_median": 0.46,
+     "offset_median_m": 2.49,
+     "offset_p90_m": 4.11,
+     "area_ratio_median": 1.03
+    }
+   }
+  },
+  "chennai_t_nagar": {
+   "region": "chennai",
+   "bbox": [
+    80.228,
+    13.034,
+    80.242,
+    13.046
+   ],
+   "overture_buildings": 2727,
+   "overture_sources": {
+    "OpenStreetMap": 1829,
+    "Microsoft ML Buildings": 293,
+    "Google Open Buildings": 605
+   },
+   "reference_buildings": 2483,
+   "completeness_pct": 86.5,
+   "by_source": {
+    "OpenStreetMap": {
+     "buildings": 1829,
+     "matched_pct": 52.7,
+     "covered_pct": 60.9,
+     "shift_east_m": -1.82,
+     "shift_north_m": -0.11,
+     "iou_median": 0.46,
+     "offset_median_m": 4.09,
+     "offset_p90_m": 6.98,
+     "area_ratio_median": 1.01
+    },
+    "Microsoft ML Buildings": {
+     "buildings": 293,
+     "matched_pct": 37.9,
+     "covered_pct": 41.3,
+     "shift_east_m": -0.56,
+     "shift_north_m": -0.7,
+     "iou_median": 0.51,
+     "offset_median_m": 2.26,
+     "offset_p90_m": 4.59,
+     "area_ratio_median": 1.04
+    }
+   }
+  }
+ },
+ "heights_osm": {
+  "delhi": {
+   "tagged_osm_buildings": 8998,
+   "baked_vs_tags": {
+    "n": 8998,
+    "bias": -3.04,
+    "median": -3.2,
+    "mae": 5.09,
+    "rmse": 7.5,
+    "nmad": 4.45,
+    "le90": 9.3,
+    "within_3m_pct": 37.3
+   },
+   "floors_only": {
+    "n": 7908,
+    "bias": -2.6,
+    "median": -2.8,
+    "mae": 4.87,
+    "rmse": 6.93,
+    "nmad": 4.45,
+    "le90": 9.5
+   }
+  },
+  "mumbai": {
+   "tagged_osm_buildings": 8332,
+   "baked_vs_tags": {
+    "n": 8332,
+    "bias": -3.21,
+    "median": -0.2,
+    "mae": 9.98,
+    "rmse": 18.57,
+    "nmad": 7.86,
+    "le90": 23.0,
+    "within_3m_pct": 37.0
+   },
+   "floors_only": {
+    "n": 5818,
+    "bias": -5.63,
+    "median": -3.3,
+    "mae": 11.23,
+    "rmse": 18.42,
+    "nmad": 10.23,
+    "le90": 24.5
+   }
+  },
+  "bengaluru": {
+   "tagged_osm_buildings": 13029,
+   "baked_vs_tags": {
+    "n": 13029,
+    "bias": -3.61,
+    "median": -1.6,
+    "mae": 6.49,
+    "rmse": 13.82,
+    "nmad": 4.89,
+    "le90": 12.3,
+    "within_3m_pct": 46.8
+   },
+   "floors_only": {
+    "n": 12263,
+    "bias": -2.4,
+    "median": -1.5,
+    "mae": 5.24,
+    "rmse": 9.38,
+    "nmad": 4.6,
+    "le90": 10.5
+   }
+  },
+  "indore_pilot": {
+   "tagged_osm_buildings": 109,
+   "baked_vs_tags": {
+    "n": 109,
+    "bias": -2.02,
+    "median": -1.7,
+    "mae": 4.2,
+    "rmse": 5.77,
+    "nmad": 4.45,
+    "le90": 8.6,
+    "within_3m_pct": 48.6
+   },
+   "floors_only": {
+    "n": 97,
+    "bias": -1.49,
+    "median": -1.0,
+    "mae": 3.89,
+    "rmse": 5.01,
+    "nmad": 5.19,
+    "le90": 7.8
+   }
+  },
+  "chennai": {
+   "tagged_osm_buildings": 7967,
+   "baked_vs_tags": {
+    "n": 7967,
+    "bias": -1.38,
+    "median": -1.3,
+    "mae": 3.96,
+    "rmse": 6.22,
+    "nmad": 4.3,
+    "le90": 7.7,
+    "within_3m_pct": 52.5
+   },
+   "floors_only": {
+    "n": 7911,
+    "bias": -1.33,
+    "median": -1.3,
+    "mae": 3.9,
+    "rmse": 5.73,
+    "nmad": 4.3,
+    "le90": 7.7
+   }
+  },
+  "kolkata": {
+   "tagged_osm_buildings": 1593,
+   "baked_vs_tags": {
+    "n": 1593,
+    "bias": -2.75,
+    "median": -2.1,
+    "mae": 5.15,
+    "rmse": 10.3,
+    "nmad": 4.0,
+    "le90": 9.7,
+    "within_3m_pct": 49.9
+   },
+   "floors_only": {
+    "n": 1442,
+    "bias": -2.76,
+    "median": -2.1,
+    "mae": 5.07,
+    "rmse": 9.21,
+    "nmad": 3.85,
+    "le90": 9.4
+   }
+  }
+ },
+ "heights_gedi": {
+  "delhi": {
+   "gedi_shots": 3358,
+   "built_shots": 245,
+   "ob25d_max_vs_rh98": {
+    "n": 245,
+    "bias": -6.23,
+    "median": -6.16,
+    "mae": 6.75,
+    "rmse": 7.83,
+    "nmad": 3.9,
+    "le90": 11.38
+   },
+   "baked_cell_vs_rh98": {
+    "n": 245,
+    "bias": -5.32,
+    "median": -5.1,
+    "mae": 5.82,
+    "rmse": 6.88,
+    "nmad": 3.78,
+    "le90": 10.44
+   }
+  },
+  "mumbai": {
+   "gedi_shots": 2081,
+   "built_shots": 76,
+   "ob25d_max_vs_rh98": {
+    "n": 76,
+    "bias": -6.62,
+    "median": -6.15,
+    "mae": 9.32,
+    "rmse": 12.59,
+    "nmad": 9.03,
+    "le90": 20.34
+   },
+   "baked_cell_vs_rh98": {
+    "n": 76,
+    "bias": -4.02,
+    "median": -4.15,
+    "mae": 7.96,
+    "rmse": 10.4,
+    "nmad": 7.06,
+    "le90": 16.69
+   }
+  },
+  "bengaluru": {
+   "gedi_shots": 2638,
+   "built_shots": 219,
+   "ob25d_max_vs_rh98": {
+    "n": 219,
+    "bias": -6.1,
+    "median": -6.7,
+    "mae": 7.58,
+    "rmse": 9.18,
+    "nmad": 4.93,
+    "le90": 13.68
+   },
+   "baked_cell_vs_rh98": {
+    "n": 219,
+    "bias": -4.98,
+    "median": -6.07,
+    "mae": 7.02,
+    "rmse": 8.85,
+    "nmad": 5.37,
+    "le90": 11.82
+   }
+  },
+  "indore_pilot": {
+   "gedi_shots": 1686,
+   "built_shots": 44,
+   "ob25d_max_vs_rh98": {
+    "n": 44,
+    "bias": -3.86,
+    "median": -4.18,
+    "mae": 5.56,
+    "rmse": 7.29,
+    "nmad": 2.9,
+    "le90": 10.28
+   },
+   "baked_cell_vs_rh98": {
+    "n": 44,
+    "bias": -2.99,
+    "median": -3.15,
+    "mae": 4.87,
+    "rmse": 6.46,
+    "nmad": 2.95,
+    "le90": 10.49
+   }
+  },
+  "chennai": {
+   "gedi_shots": 1920,
+   "built_shots": 381,
+   "ob25d_max_vs_rh98": {
+    "n": 381,
+    "bias": -6.06,
+    "median": -6.69,
+    "mae": 6.81,
+    "rmse": 7.9,
+    "nmad": 3.2,
+    "le90": 10.59
+   },
+   "baked_cell_vs_rh98": {
+    "n": 381,
+    "bias": -5.33,
+    "median": -6.1,
+    "mae": 6.38,
+    "rmse": 7.91,
+    "nmad": 3.37,
+    "le90": 10.0
+   }
+  },
+  "kolkata": {
+   "gedi_shots": 2009,
+   "built_shots": 226,
+   "ob25d_max_vs_rh98": {
+    "n": 226,
+    "bias": -5.99,
+    "median": -6.46,
+    "mae": 6.59,
+    "rmse": 7.3,
+    "nmad": 2.96,
+    "le90": 10.16
+   },
+   "baked_cell_vs_rh98": {
+    "n": 226,
+    "bias": -5.13,
+    "median": -5.59,
+    "mae": 5.79,
+    "rmse": 6.45,
+    "nmad": 2.6,
+    "le90": 8.84
+   }
+  }
+ },
+ "tall": [
+  {
+   "name": "India Tower",
+   "region": "mumbai",
+   "ref_m": 441.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 15.3,
+   "app_max_m": 12.5,
+   "app_source": "baked",
+   "baked_err_pct": -96.5,
+   "app_err_pct": -97.2
+  },
+  {
+   "name": "The Imperial 3",
+   "region": "mumbai",
+   "ref_m": 406.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 99.0,
+   "app_max_m": 210.0,
+   "app_source": "overture",
+   "baked_err_pct": -75.6,
+   "app_err_pct": -48.3
+  },
+  {
+   "name": "Three Sixty West Tower B",
+   "region": "mumbai",
+   "ref_m": 361.2,
+   "ref_kind": "height",
+   "baked_max_m": 96.8,
+   "app_max_m": 70.7,
+   "app_source": "baked",
+   "baked_err_pct": -73.2,
+   "app_err_pct": -80.4
+  },
+  {
+   "name": "Palais Royale",
+   "region": "mumbai",
+   "ref_m": 320.0,
+   "ref_kind": "height",
+   "baked_max_m": 55.5,
+   "app_max_m": 320.0,
+   "app_source": "overture",
+   "baked_err_pct": -82.7,
+   "app_err_pct": 0.0
+  },
+  {
+   "name": "Lokhandwala Minerva",
+   "region": "mumbai",
+   "ref_m": 290.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 94.2,
+   "app_max_m": 93.1,
+   "app_source": "baked",
+   "baked_err_pct": -67.6,
+   "app_err_pct": -67.9
+  },
+  {
+   "name": "Lodha World One",
+   "region": "mumbai",
+   "ref_m": 280.2,
+   "ref_kind": "height",
+   "baked_max_m": 98.6,
+   "app_max_m": 280.0,
+   "app_source": "overture",
+   "baked_err_pct": -64.8,
+   "app_err_pct": -0.1
+  },
+  {
+   "name": "Supernova Spira",
+   "region": "delhi",
+   "ref_m": 280.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 97.0,
+   "app_max_m": 180.0,
+   "app_source": "overture",
+   "baked_err_pct": -65.4,
+   "app_err_pct": -35.7
+  },
+  {
+   "name": "The 42",
+   "region": "kolkata",
+   "ref_m": 260.0,
+   "ref_kind": "height",
+   "baked_max_m": 86.1,
+   "app_max_m": 268.0,
+   "app_source": "overture",
+   "baked_err_pct": -66.9,
+   "app_err_pct": 3.1
+  },
+  {
+   "name": "Three Sixty West Tower A",
+   "region": "mumbai",
+   "ref_m": 255.6,
+   "ref_kind": "height",
+   "baked_max_m": 96.8,
+   "app_max_m": 77.0,
+   "app_source": "baked",
+   "baked_err_pct": -62.1,
+   "app_err_pct": -69.9
+  },
+  {
+   "name": "Four Seasons Private Residences Mumbai",
+   "region": "mumbai",
+   "ref_m": 250.0,
+   "ref_kind": "height",
+   "baked_max_m": 70.9,
+   "app_max_m": 62.1,
+   "app_source": "baked",
+   "baked_err_pct": -71.6,
+   "app_err_pct": -75.2
+  },
+  {
+   "name": "One Avighna Park",
+   "region": "mumbai",
+   "ref_m": 213.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 73.3,
+   "app_max_m": 32.6,
+   "app_source": "baked",
+   "baked_err_pct": -65.7,
+   "app_err_pct": -84.7
+  },
+  {
+   "name": "Omkar 1973 Tower A",
+   "region": "mumbai",
+   "ref_m": 212.0,
+   "ref_kind": "height",
+   "baked_max_m": 14.6,
+   "app_max_m": 18.0,
+   "app_source": "overture",
+   "baked_err_pct": -93.1,
+   "app_err_pct": -91.5
+  },
+  {
+   "name": "Discovery Offices",
+   "region": "mumbai",
+   "ref_m": 205.0,
+   "ref_kind": "height",
+   "baked_max_m": 66.5,
+   "app_max_m": 72.1,
+   "app_source": "baked",
+   "baked_err_pct": -67.6,
+   "app_err_pct": -64.8
+  },
+  {
+   "name": "Lodha Bellissimo",
+   "region": "mumbai",
+   "ref_m": 185.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 94.2,
+   "app_max_m": 98.7,
+   "app_source": "baked",
+   "baked_err_pct": -49.2,
+   "app_err_pct": -46.8
+  },
+  {
+   "name": "Orchid Enclave",
+   "region": "mumbai",
+   "ref_m": 182.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 57.4,
+   "app_max_m": 198.0,
+   "app_source": "overture",
+   "baked_err_pct": -68.5,
+   "app_err_pct": 8.8
+  },
+  {
+   "name": "Planet Godrej",
+   "region": "mumbai",
+   "ref_m": 178.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 92.7,
+   "app_max_m": 61.6,
+   "app_source": "baked",
+   "baked_err_pct": -48.1,
+   "app_err_pct": -65.5
+  },
+  {
+   "name": "World Trade Centre Kolkata",
+   "region": "kolkata",
+   "ref_m": 178.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 90.2,
+   "app_max_m": 91.1,
+   "app_source": "baked",
+   "baked_err_pct": -49.5,
+   "app_err_pct": -48.9
+  },
+  {
+   "name": "Antilia",
+   "region": "mumbai",
+   "ref_m": 173.0,
+   "ref_kind": "height",
+   "baked_max_m": 72.4,
+   "app_max_m": 170.0,
+   "app_source": "overture",
+   "baked_err_pct": -58.2,
+   "app_err_pct": -1.7
+  },
+  {
+   "name": "Kohinoor Square",
+   "region": "mumbai",
+   "ref_m": 168.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 96.5,
+   "app_max_m": 172.8,
+   "app_source": "overture",
+   "baked_err_pct": -42.6,
+   "app_err_pct": 2.9
+  },
+  {
+   "name": "RNA Mirage",
+   "region": "mumbai",
+   "ref_m": 158.0,
+   "ref_kind": "height",
+   "baked_max_m": 82.9,
+   "app_max_m": 90.0,
+   "app_source": "overture",
+   "baked_err_pct": -47.5,
+   "app_err_pct": -43.0
+  },
+  {
+   "name": "Shreepati Arcade",
+   "region": "mumbai",
+   "ref_m": 157.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 72.1,
+   "app_max_m": 144.0,
+   "app_source": "overture",
+   "baked_err_pct": -54.2,
+   "app_err_pct": -8.6
+  },
+  {
+   "name": "Al Sa'adah Towers",
+   "region": "mumbai",
+   "ref_m": 150.0,
+   "ref_kind": "height",
+   "baked_max_m": 94.4,
+   "app_max_m": 99.2,
+   "app_source": "baked",
+   "baked_err_pct": -37.1,
+   "app_err_pct": -33.9
+  },
+  {
+   "name": "Lodha Altamount",
+   "region": "mumbai",
+   "ref_m": 140.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 72.4,
+   "app_max_m": 80.5,
+   "app_source": "baked",
+   "baked_err_pct": -48.3,
+   "app_err_pct": -42.5
+  },
+  {
+   "name": "Marathon Futurex",
+   "region": "mumbai",
+   "ref_m": 133.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 48.0,
+   "app_max_m": 53.3,
+   "app_source": "baked",
+   "baked_err_pct": -63.9,
+   "app_err_pct": -59.9
+  },
+  {
+   "name": "Four Seasons Hotel Mumbai",
+   "region": "mumbai",
+   "ref_m": 129.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 70.9,
+   "app_max_m": 62.1,
+   "app_source": "baked",
+   "baked_err_pct": -45.3,
+   "app_err_pct": -52.0
+  },
+  {
+   "name": "Yoo Pune",
+   "region": "pune",
+   "ref_m": 122.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 77.5,
+   "app_max_m": 71.6,
+   "app_source": "baked",
+   "baked_err_pct": -36.7,
+   "app_err_pct": -41.6
+  },
+  {
+   "name": "World Trade Centre",
+   "region": "mumbai",
+   "ref_m": 105.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 87.1,
+   "app_max_m": 22.6,
+   "app_source": "baked",
+   "baked_err_pct": -17.0,
+   "app_err_pct": -78.5
+  },
+  {
+   "name": "Phiroze Jeejeebhoy Towers",
+   "region": "mumbai",
+   "ref_m": 101.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 70.5,
+   "app_max_m": 75.7,
+   "app_source": "baked",
+   "baked_err_pct": -30.5,
+   "app_err_pct": -25.4
+  },
+  {
+   "name": "MCD Civic Centre",
+   "region": "delhi",
+   "ref_m": 98.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 81.9,
+   "app_max_m": 101.0,
+   "app_source": "overture",
+   "baked_err_pct": -16.4,
+   "app_err_pct": 3.1
+  },
+  {
+   "name": "Trident Nariman Point",
+   "region": "mumbai",
+   "ref_m": 87.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 94.7,
+   "app_max_m": 106.4,
+   "app_source": "baked",
+   "baked_err_pct": 8.2,
+   "app_err_pct": 21.6
+  },
+  {
+   "name": "Chatterjee International Center",
+   "region": "kolkata",
+   "ref_m": 84.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 0,
+   "app_max_m": 0,
+   "app_source": null,
+   "baked_err_pct": -100.0,
+   "app_err_pct": null
+  },
+  {
+   "name": "Air India Building",
+   "region": "mumbai",
+   "ref_m": 80.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 25.5,
+   "app_max_m": 22.7,
+   "app_source": "baked",
+   "baked_err_pct": -68.3,
+   "app_err_pct": -71.8
+  },
+  {
+   "name": "Tata Centre",
+   "region": "kolkata",
+   "ref_m": 79.0,
+   "ref_kind": "height",
+   "baked_max_m": 86.1,
+   "app_max_m": 74.7,
+   "app_source": "baked",
+   "baked_err_pct": 9.0,
+   "app_err_pct": -5.4
+  },
+  {
+   "name": "Everest House",
+   "region": "kolkata",
+   "ref_m": 73.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 6.2,
+   "app_max_m": 0,
+   "app_source": null,
+   "baked_err_pct": -91.6,
+   "app_err_pct": null
+  },
+  {
+   "name": "The Capital",
+   "region": "mumbai",
+   "ref_m": 66.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 32.7,
+   "app_max_m": 14.2,
+   "app_source": "baked",
+   "baked_err_pct": -50.8,
+   "app_err_pct": -78.7
+  },
+  {
+   "name": "Shangri-La Eros, New Delhi",
+   "region": "delhi",
+   "ref_m": 66.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 69.9,
+   "app_max_m": 73.8,
+   "app_source": "baked",
+   "baked_err_pct": 5.1,
+   "app_err_pct": 11.0
+  },
+  {
+   "name": "Hyatt Regency Chennai",
+   "region": "chennai",
+   "ref_m": 63.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 75.2,
+   "app_max_m": 36.2,
+   "app_source": "baked",
+   "baked_err_pct": 19.4,
+   "app_err_pct": -42.5
+  },
+  {
+   "name": "Narayanas Arihant Ocean Tower",
+   "region": "chennai",
+   "ref_m": 63.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 41.5,
+   "app_max_m": 18.1,
+   "app_source": "baked",
+   "baked_err_pct": -34.1,
+   "app_err_pct": -71.3
+  },
+  {
+   "name": "Chennai Tech Park",
+   "region": "chennai",
+   "ref_m": 59.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 13.6,
+   "app_max_m": 15.4,
+   "app_source": "baked",
+   "baked_err_pct": -77.1,
+   "app_err_pct": -74.1
+  },
+  {
+   "name": "Arihant Majestic Towers",
+   "region": "chennai",
+   "ref_m": 59.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 46.3,
+   "app_max_m": 48.5,
+   "app_source": "baked",
+   "baked_err_pct": -22.2,
+   "app_err_pct": -18.5
+  },
+  {
+   "name": "JW Marriott Chennai",
+   "region": "chennai",
+   "ref_m": 56.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 74.3,
+   "app_max_m": 64.8,
+   "app_source": "overture",
+   "baked_err_pct": 32.7,
+   "app_err_pct": 15.7
+  },
+  {
+   "name": "Residency Towers Chennai",
+   "region": "chennai",
+   "ref_m": 56.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 40.3,
+   "app_max_m": 36.2,
+   "app_source": "baked",
+   "baked_err_pct": -28.0,
+   "app_err_pct": -35.4
+  },
+  {
+   "name": "The Leela Palace Chennai",
+   "region": "chennai",
+   "ref_m": 56.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 77.0,
+   "app_max_m": 83.3,
+   "app_source": "baked",
+   "baked_err_pct": 37.5,
+   "app_err_pct": 48.8
+  },
+  {
+   "name": "The Raintree Hotel Anna Salai",
+   "region": "chennai",
+   "ref_m": 56.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 8.7,
+   "app_max_m": 8.9,
+   "app_source": "baked",
+   "baked_err_pct": -84.5,
+   "app_err_pct": -84.1
+  },
+  {
+   "name": "LIC Building",
+   "region": "chennai",
+   "ref_m": 52.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 32.3,
+   "app_max_m": 43.2,
+   "app_source": "overture",
+   "baked_err_pct": -38.5,
+   "app_err_pct": -17.7
+  },
+  {
+   "name": "Holiday Inn New Delhi Mayur Vihar NOIDA",
+   "region": "delhi",
+   "ref_m": 49.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 67.4,
+   "app_max_m": 76.8,
+   "app_source": "baked",
+   "baked_err_pct": 37.6,
+   "app_err_pct": 56.7
+  },
+  {
+   "name": "Raintree Hotel, St Mary's Road",
+   "region": "chennai",
+   "ref_m": 49.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 27.6,
+   "app_max_m": 13.0,
+   "app_source": "baked",
+   "baked_err_pct": -43.7,
+   "app_err_pct": -73.6
+  },
+  {
+   "name": "Nabanna",
+   "region": "kolkata",
+   "ref_m": 49.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 71.3,
+   "app_max_m": 58.4,
+   "app_source": "baked",
+   "baked_err_pct": 45.5,
+   "app_err_pct": 19.2
+  },
+  {
+   "name": "Accord Metropolitan",
+   "region": "chennai",
+   "ref_m": 45.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 25.2,
+   "app_max_m": 18.0,
+   "app_source": "overture",
+   "baked_err_pct": -44.6,
+   "app_err_pct": -60.4
+  },
+  {
+   "name": "DLF Cybercity Chennai",
+   "region": "chennai",
+   "ref_m": 45.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 45.3,
+   "app_max_m": 26.7,
+   "app_source": "baked",
+   "baked_err_pct": -0.4,
+   "app_err_pct": -41.4
+  },
+  {
+   "name": "Chennai Port Trust Centenary Building",
+   "region": "chennai",
+   "ref_m": 42.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 45.3,
+   "app_max_m": 40.7,
+   "app_source": "baked",
+   "baked_err_pct": 7.9,
+   "app_err_pct": -3.1
+  },
+  {
+   "name": "Radisson Blu City Centre",
+   "region": "chennai",
+   "ref_m": 42.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 33.2,
+   "app_max_m": 43.2,
+   "app_source": "overture",
+   "baked_err_pct": -21.0,
+   "app_err_pct": 2.9
+  },
+  {
+   "name": "The Park, Chennai",
+   "region": "chennai",
+   "ref_m": 42.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 34.4,
+   "app_max_m": 28.8,
+   "app_source": "overture",
+   "baked_err_pct": -18.1,
+   "app_err_pct": -31.4
+  },
+  {
+   "name": "Namakkal Kavingyar Maaligai",
+   "region": "chennai",
+   "ref_m": 38.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 49.6,
+   "app_max_m": 49.8,
+   "app_source": "baked",
+   "baked_err_pct": 28.8,
+   "app_err_pct": 29.4
+  },
+  {
+   "name": "Park Hyatt Chennai",
+   "region": "chennai",
+   "ref_m": 38.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 44.7,
+   "app_max_m": 44.8,
+   "app_source": "baked",
+   "baked_err_pct": 16.1,
+   "app_err_pct": 16.3
+  },
+  {
+   "name": "Savera Hotel",
+   "region": "chennai",
+   "ref_m": 38.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 63.4,
+   "app_max_m": 41.4,
+   "app_source": "baked",
+   "baked_err_pct": 64.7,
+   "app_err_pct": 7.5
+  },
+  {
+   "name": "Raheja Towers, Chennai",
+   "region": "chennai",
+   "ref_m": 38.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 26.7,
+   "app_max_m": 30.7,
+   "app_source": "baked",
+   "baked_err_pct": -30.6,
+   "app_err_pct": -20.4
+  },
+  {
+   "name": "ITC Grand Chola Hotel",
+   "region": "chennai",
+   "ref_m": 35.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 47.7,
+   "app_max_m": 0,
+   "app_source": null,
+   "baked_err_pct": 36.3,
+   "app_err_pct": null
+  },
+  {
+   "name": "Westin Chennai",
+   "region": "chennai",
+   "ref_m": 35.0,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 6.5,
+   "app_max_m": 14.4,
+   "app_source": "overture",
+   "baked_err_pct": -81.4,
+   "app_err_pct": -58.9
+  },
+  {
+   "name": "Taj Surya Coimbatore",
+   "region": "chennai",
+   "ref_m": 31.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 26.4,
+   "app_max_m": 13.3,
+   "app_source": "baked",
+   "baked_err_pct": -16.2,
+   "app_err_pct": -57.7
+  },
+  {
+   "name": "Grand Chennai, By GRT Hotels",
+   "region": "chennai",
+   "ref_m": 31.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 40.3,
+   "app_max_m": 32.4,
+   "app_source": "overture",
+   "baked_err_pct": 27.9,
+   "app_err_pct": 2.9
+  },
+  {
+   "name": "Hilton Chennai",
+   "region": "chennai",
+   "ref_m": 31.5,
+   "ref_kind": "floors x 3.5",
+   "baked_max_m": 30.6,
+   "app_max_m": 33.9,
+   "app_source": "baked",
+   "baked_err_pct": -2.9,
+   "app_err_pct": 7.7
+  }
+ ],
+ "terrain": {
+  "delhi": {
+   "ground_shots": 1264,
+   "app_dem_terrarium": {
+    "n": 1264,
+    "bias": 0.43,
+    "median": 0.48,
+    "mae": 2.08,
+    "rmse": 2.8,
+    "nmad": 2.49,
+    "le90": 4.24
+   },
+   "copernicus_glo30": {
+    "n": 1264,
+    "bias": -0.27,
+    "median": -0.3,
+    "mae": 0.7,
+    "rmse": 1.05,
+    "nmad": 0.65,
+    "le90": 1.45
+   }
+  },
+  "mumbai": {
+   "ground_shots": 99,
+   "app_dem_terrarium": {
+    "n": 98,
+    "bias": -3.46,
+    "median": -2.38,
+    "mae": 4.41,
+    "rmse": 7.17,
+    "nmad": 3.36,
+    "le90": 9.3
+   },
+   "copernicus_glo30": {
+    "n": 98,
+    "bias": -2.55,
+    "median": -1.39,
+    "mae": 3.12,
+    "rmse": 5.71,
+    "nmad": 1.6,
+    "le90": 7.01
+   }
+  },
+  "bengaluru": {
+   "ground_shots": 572,
+   "app_dem_terrarium": {
+    "n": 572,
+    "bias": 1.65,
+    "median": 1.62,
+    "mae": 2.3,
+    "rmse": 2.99,
+    "nmad": 2.13,
+    "le90": 4.62
+   },
+   "copernicus_glo30": {
+    "n": 572,
+    "bias": -0.22,
+    "median": -0.36,
+    "mae": 1.14,
+    "rmse": 1.8,
+    "nmad": 0.96,
+    "le90": 2.45
+   }
+  },
+  "indore_pilot": {
+   "ground_shots": 764,
+   "app_dem_terrarium": {
+    "n": 764,
+    "bias": 0.06,
+    "median": 0.07,
+    "mae": 1.27,
+    "rmse": 1.87,
+    "nmad": 1.37,
+    "le90": 2.58
+   },
+   "copernicus_glo30": {
+    "n": 764,
+    "bias": -0.32,
+    "median": -0.2,
+    "mae": 0.7,
+    "rmse": 1.28,
+    "nmad": 0.63,
+    "le90": 1.66
+   }
+  },
+  "chennai": {
+   "ground_shots": 217,
+   "app_dem_terrarium": {
+    "n": 217,
+    "bias": -0.94,
+    "median": -0.53,
+    "mae": 2.85,
+    "rmse": 5.28,
+    "nmad": 2.6,
+    "le90": 5.65
+   },
+   "copernicus_glo30": {
+    "n": 217,
+    "bias": -0.66,
+    "median": -0.22,
+    "mae": 1.94,
+    "rmse": 4.6,
+    "nmad": 1.08,
+    "le90": 4.61
+   }
+  },
+  "kolkata": {
+   "ground_shots": 215,
+   "app_dem_terrarium": {
+    "n": 215,
+    "bias": 0.16,
+    "median": 0.15,
+    "mae": 2.64,
+    "rmse": 4.16,
+    "nmad": 2.94,
+    "le90": 5.59
+   },
+   "copernicus_glo30": {
+    "n": 215,
+    "bias": -0.39,
+    "median": -0.13,
+    "mae": 1.24,
+    "rmse": 3.04,
+    "nmad": 0.81,
+    "le90": 2.12
+   }
+  }
+ },
+ "coverage": {
+  "delhi_connaught_place": {
+   "overture": 6.3,
+   "baked": 90.8,
+   "estimate": 2.9,
+   "buildings": 1175
+  },
+  "delhi_dwarka": {
+   "overture": 7.1,
+   "baked": 89.9,
+   "estimate": 3.0,
+   "buildings": 800
+  },
+  "mumbai_lower_parel": {
+   "overture": 8.3,
+   "baked": 89.8,
+   "estimate": 1.9,
+   "buildings": 1322
+  },
+  "mumbai_andheri_east": {
+   "overture": 0.4,
+   "baked": 92.7,
+   "estimate": 7.0,
+   "buildings": 2341
+  },
+  "bengaluru_koramangala": {
+   "overture": 0.8,
+   "baked": 98.8,
+   "estimate": 0.5,
+   "buildings": 3322
+  },
+  "bengaluru_whitefield": {
+   "overture": 2.9,
+   "baked": 96.0,
+   "estimate": 1.0,
+   "buildings": 2518
+  },
+  "indore_rajwada": {
+   "overture": 0.0,
+   "baked": 99.9,
+   "estimate": 0.1,
+   "buildings": 7314
+  },
+  "indore_vijay_nagar": {
+   "overture": 0.1,
+   "baked": 98.7,
+   "estimate": 1.2,
+   "buildings": 3631
+  },
+  "chennai_t_nagar": {
+   "overture": 1.6,
+   "baked": 98.2,
+   "estimate": 0.1,
+   "buildings": 3456
+  }
+ },
+ "tall_summary": {
+  "30-50 m": {
+   "n": 17,
+   "baked_within_20pct": 35.3,
+   "app_within_20pct": 41.2,
+   "baked_median_err_pct": -0.4
+  },
+  ">= 50 m": {
+   "n": 45,
+   "baked_within_20pct": 13.3,
+   "app_within_20pct": 28.9,
+   "baked_median_err_pct": -50.8
+  },
+  ">= 100 m": {
+   "n": 28,
+   "baked_within_20pct": 3.6,
+   "app_within_20pct": 25.0,
+   "baked_median_err_pct": -63.0
+  }
+ }
+}

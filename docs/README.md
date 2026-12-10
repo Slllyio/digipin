@@ -10,6 +10,8 @@ the repo.
 | Doc | What it covers |
 |---|---|
 | [DIGITAL_TWIN_ARCHITECTURE.md](DIGITAL_TWIN_ARCHITECTURE.md) | Data formats, tiling and serving choices for the digital twin |
+| [ACCURACY_3D.md](ACCURACY_3D.md) | 3D city accuracy targets and a check of footprints, heights and terrain against independent open data |
+| [TWIN_COST_OWNERSHIP.md](TWIN_COST_OWNERSHIP.md) | Who keeps a DIGIPIN 3D twin current, how often, and a 3-year cost in ₹ |
 | [CELL_STORE.md](CELL_STORE.md) | Per-DIGIPIN-cell data store (`data/cells/`), layer registry, ingest API |
 | [DATA_API.md](DATA_API.md) | Reading the open data as static JSON: catalog, cell codes, region files, one-place lookup |
 | [METHODOLOGY.md](METHODOLOGY.md) | How the scores are computed and which sources feed them |

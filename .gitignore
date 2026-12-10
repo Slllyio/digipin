@@ -56,6 +56,9 @@ data/realtime/*/*
 !data/growth/*
 !data/vectors/
 !data/vectors/*
+# 3D accuracy check results (scripts/check_3d_accuracy.py, docs/ACCURACY_3D.md).
+!data/qa/
+!data/qa/*
 # Pipeline Steward health report + drift state (pipeline/steward), committed by CI.
 !data/steward/
 !data/steward/*
