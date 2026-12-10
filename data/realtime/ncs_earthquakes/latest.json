@@ -1,7 +1,62 @@
 {
-  "generated_at_iso": "2026-12-09T22:25:46Z",
+  "generated_at_iso": "2026-12-10T10:38:11Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-10 13:34:37|29.715,80.506",
+      "magnitude": 4.5,
+      "origin_time": "2026-12-10 13:34:37",
+      "latitude": 29.715,
+      "longitude": 80.506,
+      "depth_km": 9.0,
+      "region": "Nepal",
+      "location": "31km ENE of Pithoragarh, Uttarakhand, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-10 06:12:46|28.048,88.242",
+      "magnitude": 2.8,
+      "origin_time": "2026-12-10 06:12:46",
+      "latitude": 28.048,
+      "longitude": 88.242,
+      "depth_km": 18.0,
+      "region": "Tibet",
+      "location": "63km NW of Lachung, Sikkim, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-10 05:36:27|36.419,71.296",
+      "magnitude": 3.6,
+      "origin_time": "2026-12-10 05:36:27",
+      "latitude": 36.419,
+      "longitude": 71.296,
+      "depth_km": 205.0,
+      "region": "Afghanistan",
+      "location": "100km SE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-10 05:32:59|26.186,90.193",
+      "magnitude": 2.4,
+      "origin_time": "2026-12-10 05:32:59",
+      "latitude": 26.186,
+      "longitude": 90.193,
+      "depth_km": 10.0,
+      "region": "Dhubri, Assam",
+      "location": "74km N of Tura, Meghalaya, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-10 04:22:01|24.550,94.126",
+      "magnitude": 3.4,
+      "origin_time": "2026-12-10 04:22:01",
+      "latitude": 24.55,
+      "longitude": 94.126,
+      "depth_km": 64.0,
+      "region": "Tengnoupal, Manipur",
+      "location": "35km SSE of Imphal, Manipur, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-10 03:28:30|28.117,92.535",
       "magnitude": 3.2,
@@ -1595,61 +1650,6 @@
       "depth_km": 190.0,
       "region": "Tajikistan",
       "location": "150km ENE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 00:56:32|36.760,71.245",
-      "magnitude": 3.6,
-      "origin_time": "2026-11-24 00:56:32",
-      "latitude": 36.76,
-      "longitude": 71.245,
-      "depth_km": 56.0,
-      "region": "Afghanistan",
-      "location": "72km ESE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 00:13:11|27.168,89.150",
-      "magnitude": 2.4,
-      "origin_time": "2026-11-24 00:13:11",
-      "latitude": 27.168,
-      "longitude": 89.15,
-      "depth_km": 4.0,
-      "region": "Bhutan",
-      "location": "56km ESE of Gangtok, Sikkim",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-23 23:03:56|37.353,69.311",
-      "magnitude": 3.2,
-      "origin_time": "2026-11-23 23:03:56",
-      "latitude": 37.353,
-      "longitude": 69.311,
-      "depth_km": 10.0,
-      "region": "Tajikistan",
-      "location": "113km WNW of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-23 23:00:51|32.222,76.947",
-      "magnitude": 2.3,
-      "origin_time": "2026-11-23 23:00:51",
-      "latitude": 32.222,
-      "longitude": 76.947,
-      "depth_km": 10.0,
-      "region": "Kangra, Himachal Pradesh",
-      "location": "22km W of Manali, Himachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-23 20:52:06|39.327,73.296",
-      "magnitude": 3.5,
-      "origin_time": "2026-11-23 20:52:06",
-      "latitude": 39.327,
-      "longitude": 73.296,
-      "depth_km": 10.0,
-      "region": "Tajikistan",
-      "location": "344km NE of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]

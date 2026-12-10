@@ -1,15 +1,87 @@
 {
-  "generated_at_iso": "2026-12-09T22:25:45Z",
-  "count": 15,
+  "generated_at_iso": "2026-12-10T10:38:10Z",
+  "count": 18,
   "records": [
+    {
+      "id": "us6000uhf7",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-10T07:39:42.678000+00:00",
+      "latitude": 51.5729,
+      "longitude": 176.5344,
+      "depth_km": 10.0,
+      "place": "269 km ESE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhf7",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us6000uhet",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-10T05:09:48.093000+00:00",
+      "latitude": -13.8232,
+      "longitude": 165.3717,
+      "depth_km": 10.0,
+      "place": "227 km NW of Port-Olry, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhet",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us6000uhe5",
+      "magnitude": 5.1,
+      "origin_time_utc": "2026-12-10T02:07:37.210000+00:00",
+      "latitude": -15.4948,
+      "longitude": -174.8281,
+      "depth_km": 273.043,
+      "place": "121 km WNW of Hihifo, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhe5",
+      "tsunami": 0,
+      "significance": 400
+    },
+    {
+      "id": "us6000uhdn",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-10T00:17:23.110000+00:00",
+      "latitude": 35.4048,
+      "longitude": 23.7425,
+      "depth_km": 10.0,
+      "place": "12 km SE of Kíssamos, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdn",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us6000uhdh",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-09T23:45:49.493000+00:00",
+      "latitude": -30.1991,
+      "longitude": -177.4924,
+      "depth_km": 10.0,
+      "place": "Kermadec Islands, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdh",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us6000uhd0",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-09T22:28:35.760000+00:00",
+      "latitude": 4.995,
+      "longitude": -77.9126,
+      "depth_km": 10.0,
+      "place": "60 km W of Pizarro, Colombia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhd0",
+      "tsunami": 0,
+      "significance": 312
+    },
     {
       "id": "us6000uhct",
       "magnitude": 5.1,
-      "origin_time_utc": "2026-12-09T21:41:45.367000+00:00",
-      "latitude": -5.8802,
-      "longitude": 150.0753,
-      "depth_km": 101.723,
-      "place": "37 km S of Kimbe, Papua New Guinea",
+      "origin_time_utc": "2026-12-09T21:41:44.919000+00:00",
+      "latitude": -5.825,
+      "longitude": 150.0895,
+      "depth_km": 99.076,
+      "place": "30 km S of Kimbe, Papua New Guinea",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhct",
       "tsunami": 0,
       "significance": 400
@@ -145,42 +217,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77",
       "tsunami": 0,
       "significance": 432
-    },
-    {
-      "id": "us6000uh70",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-09T09:54:55.331000+00:00",
-      "latitude": -6.0713,
-      "longitude": 131.4254,
-      "depth_km": 35.0,
-      "place": "154 km WSW of Tual, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh70",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us6000uh6v",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-12-09T09:08:54.566000+00:00",
-      "latitude": -6.9292,
-      "longitude": 146.9016,
-      "depth_km": 24.326,
-      "place": "25 km SSW of Lae, Papua New Guinea",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6v",
-      "tsunami": 0,
-      "significance": 400
-    },
-    {
-      "id": "us6000uh5u",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-09T04:04:00.801000+00:00",
-      "latitude": 10.954,
-      "longitude": -62.3746,
-      "depth_km": 108.496,
-      "place": "42 km NNW of Güiria, Venezuela",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u",
-      "tsunami": 0,
-      "significance": 326
     }
   ]
 }
