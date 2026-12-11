@@ -1,7 +1,62 @@
 {
-  "generated_at_iso": "2026-12-10T10:38:11Z",
+  "generated_at_iso": "2026-12-11T03:52:40Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-11 08:10:52|25.607,91.847",
+      "magnitude": 3.5,
+      "origin_time": "2026-12-11 08:10:52",
+      "latitude": 25.607,
+      "longitude": 91.847,
+      "depth_km": 5.0,
+      "region": "East Khasi Hills, Meghalaya",
+      "location": "5km NW of Shillong, Meghalaya, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-11 04:12:38|37.804,76.714",
+      "magnitude": 4.3,
+      "origin_time": "2026-12-11 04:12:38",
+      "latitude": 37.804,
+      "longitude": 76.714,
+      "depth_km": 150.0,
+      "region": "China",
+      "location": "365km N of Kargil, Laddakh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-10 23:31:17|33.924,82.469",
+      "magnitude": 4.7,
+      "origin_time": "2026-12-10 23:31:17",
+      "latitude": 33.924,
+      "longitude": 82.469,
+      "depth_km": 25.0,
+      "region": "Tibet",
+      "location": "353km ENE of Hanley, Jammu & Kashmir, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-10 18:56:54|23.546,93.436",
+      "magnitude": 3.5,
+      "origin_time": "2026-12-10 18:56:54",
+      "latitude": 23.546,
+      "longitude": 93.436,
+      "depth_km": 55.0,
+      "region": "Myanmar",
+      "location": "14km NE of Champhai, Mizoram, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-10 13:42:17|29.549,80.519",
+      "magnitude": 2.5,
+      "origin_time": "2026-12-10 13:42:17",
+      "latitude": 29.549,
+      "longitude": 80.519,
+      "depth_km": 6.0,
+      "region": "Nepal",
+      "location": "29km E of Pithoragarh, Uttarakhand, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-10 13:34:37|29.715,80.506",
       "magnitude": 4.5,
@@ -1595,61 +1650,6 @@
       "depth_km": 21.0,
       "region": "Mangan, Sikkim",
       "location": "51km NW of Lachung, Sikkim, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 04:10:37|20.018,72.968",
-      "magnitude": 2.5,
-      "origin_time": "2026-11-24 04:10:37",
-      "latitude": 20.018,
-      "longitude": 72.968,
-      "depth_km": 5.0,
-      "region": "Palghar, Maharashtra",
-      "location": "85km W of Nashik, Maharashtra, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 03:39:13|25.743,93.355",
-      "magnitude": 2.5,
-      "origin_time": "2026-11-24 03:39:13",
-      "latitude": 25.743,
-      "longitude": 93.355,
-      "depth_km": 15.0,
-      "region": "Karbi Anglong, Assam",
-      "location": "40km W of Chumukedima, Nagaland, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 03:19:31|29.469,95.497",
-      "magnitude": 2.8,
-      "origin_time": "2026-11-24 03:19:31",
-      "latitude": 29.469,
-      "longitude": 95.497,
-      "depth_km": 5.0,
-      "region": "Tibet",
-      "location": "149km N of Pangin, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 02:24:59|24.233,91.088",
-      "magnitude": 2.8,
-      "origin_time": "2026-11-24 02:24:59",
-      "latitude": 24.233,
-      "longitude": 91.088,
-      "depth_km": 9.0,
-      "region": "Bangladesh",
-      "location": "41km NNW of Agartala,Tripura,India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 01:16:53|37.385,72.214",
-      "magnitude": 3.5,
-      "origin_time": "2026-11-24 01:16:53",
-      "latitude": 37.385,
-      "longitude": 72.214,
-      "depth_km": 190.0,
-      "region": "Tajikistan",
-      "location": "150km ENE of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]
