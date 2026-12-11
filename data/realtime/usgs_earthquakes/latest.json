@@ -1,7 +1,103 @@
 {
-  "generated_at_iso": "2026-12-11T03:52:47Z",
-  "count": 11,
+  "generated_at_iso": "2026-12-11T20:27:45Z",
+  "count": 12,
   "records": [
+    {
+      "id": "us7000u5p8",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-11T19:02:14.164000+00:00",
+      "latitude": -20.8535,
+      "longitude": 169.231,
+      "depth_km": 35.0,
+      "place": "145 km S of Isangel, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5p8",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us7000u5m4",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-11T16:24:55.582000+00:00",
+      "latitude": 4.3731,
+      "longitude": 125.8271,
+      "depth_km": 88.826,
+      "place": "120 km SSE of Sarangani, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u5ly",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-11T15:53:29.259000+00:00",
+      "latitude": 37.2411,
+      "longitude": 142.1856,
+      "depth_km": 29.626,
+      "place": "104 km E of Tomioka, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ly",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us7000u5lg",
+      "magnitude": 5.1,
+      "origin_time_utc": "2026-12-11T13:20:00.264000+00:00",
+      "latitude": 51.6345,
+      "longitude": 179.9356,
+      "depth_km": 10.0,
+      "place": "238 km W of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
+      "tsunami": 1,
+      "significance": 400
+    },
+    {
+      "id": "us7000u5ld",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-11T12:58:22.665000+00:00",
+      "latitude": 41.6642,
+      "longitude": 141.998,
+      "depth_km": 88.951,
+      "place": "77 km ENE of Mutsu, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us7000u5k4",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-11T07:40:24.492000+00:00",
+      "latitude": 38.4865,
+      "longitude": 142.0541,
+      "depth_km": 55.523,
+      "place": "53 km E of Onagawa Chō, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k4",
+      "tsunami": 0,
+      "significance": 354
+    },
+    {
+      "id": "us7000u5je",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-11T05:46:54.753000+00:00",
+      "latitude": 28.4659,
+      "longitude": 94.5294,
+      "depth_km": 10.0,
+      "place": "16 km ESE of Shi Yomi, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je",
+      "tsunami": 0,
+      "significance": 354
+    },
+    {
+      "id": "aka2026yltogv",
+      "magnitude": 5.2,
+      "origin_time_utc": "2026-12-11T05:00:44.616000+00:00",
+      "latitude": 65.228,
+      "longitude": -149.4,
+      "depth_km": 5.0,
+      "place": "8 km NNW of Minto, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+      "tsunami": 0,
+      "significance": 956
+    },
     {
       "id": "us7000u5im",
       "magnitude": 4.6,
@@ -48,91 +144,7 @@
       "place": "19 km ENE of Caraballeda, Venezuela",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr",
       "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us6000uhj2",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-10T18:01:12.412000+00:00",
-      "latitude": 33.8244,
-      "longitude": 82.4206,
-      "depth_km": 10.0,
-      "place": "296 km S of Aqqan, China",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhj2",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us6000uhhs",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-10T16:56:47.800000+00:00",
-      "latitude": -24.0022,
-      "longitude": -66.6829,
-      "depth_km": 192.303,
-      "place": "44 km WNW of San Antonio de los Cobres, Argentina",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhs",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us6000uhhj",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-12-10T16:22:13.584000+00:00",
-      "latitude": -7.9559,
-      "longitude": 130.2902,
-      "depth_km": 10.0,
-      "place": "Pulau Pulau Tanimbar, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj",
-      "tsunami": 0,
-      "significance": 400
-    },
-    {
-      "id": "us6000uhgr",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-10T13:16:31.602000+00:00",
-      "latitude": -3.3682,
-      "longitude": -77.5909,
-      "depth_km": 10.0,
-      "place": "110 km E of Gualaquiza, Ecuador",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us6000uhgd",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-10T11:04:38.707000+00:00",
-      "latitude": -18.8971,
-      "longitude": -178.0828,
-      "depth_km": 504.956,
-      "place": "289 km ESE of Levuka, Fiji",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgd",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us6000uhf7",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-10T07:39:42.678000+00:00",
-      "latitude": 51.5729,
-      "longitude": 176.5344,
-      "depth_km": 10.0,
-      "place": "269 km ESE of Attu Station, Alaska",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhf7",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us6000uhet",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-10T05:09:48.093000+00:00",
-      "latitude": -13.8232,
-      "longitude": 165.3717,
-      "depth_km": 10.0,
-      "place": "227 km NW of Port-Olry, Vanuatu",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhet",
-      "tsunami": 0,
-      "significance": 369
+      "significance": 372
     }
   ]
 }

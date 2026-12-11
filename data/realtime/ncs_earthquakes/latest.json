@@ -1,7 +1,95 @@
 {
-  "generated_at_iso": "2026-12-11T03:52:40Z",
+  "generated_at_iso": "2026-12-11T20:27:45Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-12 00:57:23|22.529,85.657",
+      "magnitude": 4.2,
+      "origin_time": "2026-12-12 00:57:23",
+      "latitude": 22.529,
+      "longitude": 85.657,
+      "depth_km": 10.0,
+      "region": "West Singhbhum, Jharkhand",
+      "location": "63km WSW of Jamshedpur, Jharkhand, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-12 00:09:36|27.589,91.317",
+      "magnitude": 2.5,
+      "origin_time": "2026-12-12 00:09:36",
+      "latitude": 27.589,
+      "longitude": 91.317,
+      "depth_km": 5.0,
+      "region": "Bhutan",
+      "location": "55km W of Tawang, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-11 21:52:09|26.114,99.849",
+      "magnitude": 4.4,
+      "origin_time": "2026-12-11 21:52:09",
+      "latitude": 26.114,
+      "longitude": 99.849,
+      "depth_km": 140.0,
+      "region": "China",
+      "location": "365km ESE of Changlang, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-11 17:52:33|36.361,71.311",
+      "magnitude": 4.9,
+      "origin_time": "2026-12-11 17:52:33",
+      "latitude": 36.361,
+      "longitude": 71.311,
+      "depth_km": 90.0,
+      "region": "Afghanistan",
+      "location": "106km SE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-11 12:08:44|28.635,94.323",
+      "magnitude": 3.7,
+      "origin_time": "2026-12-11 12:08:44",
+      "latitude": 28.635,
+      "longitude": 94.323,
+      "depth_km": 9.0,
+      "region": "Shi Yomi, Arunachal Pradesh",
+      "location": "81km NNW of Basar, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-11 11:38:42|25.971,90.699",
+      "magnitude": 2.9,
+      "origin_time": "2026-12-11 11:38:42",
+      "latitude": 25.971,
+      "longitude": 90.699,
+      "depth_km": 5.0,
+      "region": "Goalpara, Assam",
+      "location": "71km NE of Tura, Meghalaya, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-11 11:16:55|28.528,94.454",
+      "magnitude": 4.8,
+      "origin_time": "2026-12-11 11:16:55",
+      "latitude": 28.528,
+      "longitude": 94.454,
+      "depth_km": 5.0,
+      "region": "Shi Yomi, Arunachal Pradesh",
+      "location": "65km NNW of Basar, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-11 09:58:48|28.728,76.734",
+      "magnitude": 1.9,
+      "origin_time": "2026-12-11 09:58:48",
+      "latitude": 28.728,
+      "longitude": 76.734,
+      "depth_km": 10.0,
+      "region": "Jhajjar, Haryana",
+      "location": "15km NNE of Jhajjar, Haryana",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-11 08:10:52|25.607,91.847",
       "magnitude": 3.5,
@@ -1562,94 +1650,6 @@
       "depth_km": 175.0,
       "region": "Tajikistan",
       "location": "123km E of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 18:16:13|29.749,80.500",
-      "magnitude": 3.6,
-      "origin_time": "2026-11-24 18:16:13",
-      "latitude": 29.749,
-      "longitude": 80.5,
-      "depth_km": 5.0,
-      "region": "Nepal",
-      "location": "33km NE of Pithoragarh, Uttarakhand, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 12:25:53|32.672,93.810",
-      "magnitude": 4.2,
-      "origin_time": "2026-11-24 12:25:53",
-      "latitude": 32.672,
-      "longitude": 93.81,
-      "depth_km": 10.0,
-      "region": "China",
-      "location": "522km NNW of Pangin, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 12:15:56|32.169,93.900",
-      "magnitude": 4.1,
-      "origin_time": "2026-11-24 12:15:56",
-      "latitude": 32.169,
-      "longitude": 93.9,
-      "depth_km": 10.0,
-      "region": "Tibet",
-      "location": "466km NNW of Pangin, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 08:23:31|36.638,71.420",
-      "magnitude": 3.9,
-      "origin_time": "2026-11-24 08:23:31",
-      "latitude": 36.638,
-      "longitude": 71.42,
-      "depth_km": 178.0,
-      "region": "Afghanistan",
-      "location": "92km ESE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 08:02:24|37.110,71.455",
-      "magnitude": 3.5,
-      "origin_time": "2026-11-24 08:02:24",
-      "latitude": 37.11,
-      "longitude": 71.455,
-      "depth_km": 103.0,
-      "region": "Tajikistan",
-      "location": "80km E of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 07:46:31|28.221,66.777",
-      "magnitude": 4.1,
-      "origin_time": "2026-11-24 07:46:31",
-      "latitude": 28.221,
-      "longitude": 66.777,
-      "depth_km": 17.0,
-      "region": "Pakistan",
-      "location": "641km W of Bikaner, Rajasthan, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 07:02:47|27.855,87.909",
-      "magnitude": 5.3,
-      "origin_time": "2026-11-24 07:02:47",
-      "latitude": 27.855,
-      "longitude": 87.909,
-      "depth_km": 20.0,
-      "region": "Nepal",
-      "location": "61km NNW of Yuksom, Sikkim, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 05:22:11|27.960,88.314",
-      "magnitude": 2.8,
-      "origin_time": "2026-11-24 05:22:11",
-      "latitude": 27.96,
-      "longitude": 88.314,
-      "depth_km": 21.0,
-      "region": "Mangan, Sikkim",
-      "location": "51km NW of Lachung, Sikkim, India",
       "review_status": "Reviewed"
     }
   ]
