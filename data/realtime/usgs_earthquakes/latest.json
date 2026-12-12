@@ -1,7 +1,79 @@
 {
-  "generated_at_iso": "2026-12-11T20:27:45Z",
-  "count": 12,
+  "generated_at_iso": "2026-12-12T10:41:54Z",
+  "count": 11,
   "records": [
+    {
+      "id": "us7000u5u2",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-12T09:27:47.617000+00:00",
+      "latitude": 5.5154,
+      "longitude": 125.4989,
+      "depth_km": 207.319,
+      "place": "12 km ESE of Bukid, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u5tm",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-12T08:17:36.287000+00:00",
+      "latitude": 2.7082,
+      "longitude": 126.7187,
+      "depth_km": 46.577,
+      "place": "179 km NW of Tobelo, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5tm",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u5th",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-12T07:59:20.916000+00:00",
+      "latitude": 15.835,
+      "longitude": -94.057,
+      "depth_km": 81.949,
+      "place": "29 km SW of San Luqueño, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5th",
+      "tsunami": 0,
+      "significance": 354
+    },
+    {
+      "id": "us7000u5ta",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-12T07:01:24.758000+00:00",
+      "latitude": 39.5336,
+      "longitude": 49.3624,
+      "depth_km": 38.476,
+      "place": "16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ta",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us7000u5sj",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-12T03:25:35.187000+00:00",
+      "latitude": -9.706,
+      "longitude": 107.9608,
+      "depth_km": 10.0,
+      "place": "247 km SSW of Cilacap, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5sj",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u5s0",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-12T01:20:31.651000+00:00",
+      "latitude": 2.7403,
+      "longitude": 126.7571,
+      "depth_km": 35.0,
+      "place": "178 km NW of Tobelo, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0",
+      "tsunami": 0,
+      "significance": 385
+    },
     {
       "id": "us7000u5p8",
       "magnitude": 4.7,
@@ -61,90 +133,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld",
       "tsunami": 0,
       "significance": 385
-    },
-    {
-      "id": "us7000u5k4",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-11T07:40:24.492000+00:00",
-      "latitude": 38.4865,
-      "longitude": 142.0541,
-      "depth_km": 55.523,
-      "place": "53 km E of Onagawa Chō, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k4",
-      "tsunami": 0,
-      "significance": 354
-    },
-    {
-      "id": "us7000u5je",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-11T05:46:54.753000+00:00",
-      "latitude": 28.4659,
-      "longitude": 94.5294,
-      "depth_km": 10.0,
-      "place": "16 km ESE of Shi Yomi, India",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je",
-      "tsunami": 0,
-      "significance": 354
-    },
-    {
-      "id": "aka2026yltogv",
-      "magnitude": 5.2,
-      "origin_time_utc": "2026-12-11T05:00:44.616000+00:00",
-      "latitude": 65.228,
-      "longitude": -149.4,
-      "depth_km": 5.0,
-      "place": "8 km NNW of Minto, Alaska",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
-      "tsunami": 0,
-      "significance": 956
-    },
-    {
-      "id": "us7000u5im",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-11T03:11:20.345000+00:00",
-      "latitude": -23.8559,
-      "longitude": 179.3795,
-      "depth_km": 601.711,
-      "place": "south of the Fiji Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5im",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u5ic",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-11T02:17:07.302000+00:00",
-      "latitude": -7.0379,
-      "longitude": 155.3498,
-      "depth_km": 35.0,
-      "place": "81 km S of Panguna, Papua New Guinea",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ic",
-      "tsunami": 0,
-      "significance": 385
-    },
-    {
-      "id": "us7000u5i7",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-11T01:44:32.297000+00:00",
-      "latitude": 46.2334,
-      "longitude": 153.2088,
-      "depth_km": 10.0,
-      "place": "Kuril Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5i7",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us6000uhkr",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-10T21:21:23.250000+00:00",
-      "latitude": 10.6966,
-      "longitude": -66.6947,
-      "depth_km": 10.0,
-      "place": "19 km ENE of Caraballeda, Venezuela",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr",
-      "tsunami": 0,
-      "significance": 372
     }
   ]
 }

@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-12-11T20:27:45Z",
+  "generated_at_iso": "2026-12-12T10:42:05Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-12 08:41:29|21.297,70.605",
+      "magnitude": 3.3,
+      "origin_time": "2026-12-12 08:41:29",
+      "latitude": 21.297,
+      "longitude": 70.605,
+      "depth_km": 10.0,
+      "region": "Junagadh, Gujarat",
+      "location": "113km S of Rajkot, Gujarat, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-12 05:27:03|27.381,91.959",
+      "magnitude": 2.1,
+      "origin_time": "2026-12-12 05:27:03",
+      "latitude": 27.381,
+      "longitude": 91.959,
+      "depth_km": 5.0,
+      "region": "Bhutan",
+      "location": "23km SSE of Tawang, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-12 02:01:51|26.950,89.113",
+      "magnitude": 2.9,
+      "origin_time": "2026-12-12 02:01:51",
+      "latitude": 26.95,
+      "longitude": 89.113,
+      "depth_km": 10.0,
+      "region": "Bhutan",
+      "location": "65km SE of Gangtok, Sikkim",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-12 00:57:23|22.529,85.657",
       "magnitude": 4.2,
@@ -1617,39 +1650,6 @@
       "depth_km": 98.0,
       "region": "Myanmar",
       "location": "102km E of Mokokchung, Nagaland, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-25 00:11:33|25.012,92.207",
-      "magnitude": 2.9,
-      "origin_time": "2026-11-25 00:11:33",
-      "latitude": 25.012,
-      "longitude": 92.207,
-      "depth_km": 15.0,
-      "region": "Bangladesh",
-      "location": "56km ESE of Cherrapunjee, Meghalaya, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 23:26:41|36.341,71.143",
-      "magnitude": 4.2,
-      "origin_time": "2026-11-24 23:26:41",
-      "latitude": 36.341,
-      "longitude": 71.143,
-      "depth_km": 125.0,
-      "region": "Afghanistan",
-      "location": "99km SSE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-24 21:23:25|37.261,71.926",
-      "magnitude": 3.5,
-      "origin_time": "2026-11-24 21:23:25",
-      "latitude": 37.261,
-      "longitude": 71.926,
-      "depth_km": 175.0,
-      "region": "Tajikistan",
-      "location": "123km E of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]
