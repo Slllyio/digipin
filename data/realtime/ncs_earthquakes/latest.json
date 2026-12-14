@@ -1,7 +1,117 @@
 {
-  "generated_at_iso": "2026-12-13T16:25:11Z",
+  "generated_at_iso": "2026-12-14T06:37:27Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-14 10:22:07|37.292,73.182",
+      "magnitude": 4.0,
+      "origin_time": "2026-12-14 10:22:07",
+      "latitude": 37.292,
+      "longitude": 73.182,
+      "depth_km": 125.0,
+      "region": "Afghanistan",
+      "location": "234km E of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-14 09:30:54|38.716,72.134",
+      "magnitude": 3.7,
+      "origin_time": "2026-12-14 09:30:54",
+      "latitude": 38.716,
+      "longitude": 72.134,
+      "depth_km": 12.0,
+      "region": "Tajikistan",
+      "location": "227km NE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-14 05:23:37|24.747,94.780",
+      "magnitude": 2.8,
+      "origin_time": "2026-12-14 05:23:37",
+      "latitude": 24.747,
+      "longitude": 94.78,
+      "depth_km": 150.0,
+      "region": "Myanmar",
+      "location": "36km SE of Ukhrul, Manipur, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-14 04:52:53|27.868,94.195",
+      "magnitude": 2.6,
+      "origin_time": "2026-12-14 04:52:53",
+      "latitude": 27.868,
+      "longitude": 94.195,
+      "depth_km": 7.0,
+      "region": "Upper Subansiri, Arunachal Pradesh",
+      "location": "50km WSW of Basar, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-14 04:30:38|30.643,93.228",
+      "magnitude": 3.8,
+      "origin_time": "2026-12-14 04:30:38",
+      "latitude": 30.643,
+      "longitude": 93.228,
+      "depth_km": 150.0,
+      "region": "Tibet",
+      "location": "328km NNW of Basar, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-14 03:08:22|37.048,71.456",
+      "magnitude": 3.2,
+      "origin_time": "2026-12-14 03:08:22",
+      "latitude": 37.048,
+      "longitude": 71.456,
+      "depth_km": 98.0,
+      "region": "Tajikistan",
+      "location": "80km E of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-14 01:46:55|26.170,93.598",
+      "magnitude": 3.4,
+      "origin_time": "2026-12-14 01:46:55",
+      "latitude": 26.17,
+      "longitude": 93.598,
+      "depth_km": 25.0,
+      "region": "Karbi Anglong, Assam",
+      "location": "31km NNW of Dimapur, Nagaland, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-14 00:55:46|25.136,96.321",
+      "magnitude": 3.3,
+      "origin_time": "2026-12-14 00:55:46",
+      "latitude": 25.136,
+      "longitude": 96.321,
+      "depth_km": 135.0,
+      "region": "Myanmar",
+      "location": "186km E of Ukhrul, Manipur, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-13 23:02:11|29.381,80.680",
+      "magnitude": 2.8,
+      "origin_time": "2026-12-13 23:02:11",
+      "latitude": 29.381,
+      "longitude": 80.68,
+      "depth_km": 5.0,
+      "region": "Nepal",
+      "location": "50km ESE of Pithoragarh, Uttarakhand, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-13 17:49:00|22.939,95.897",
+      "magnitude": 4.1,
+      "origin_time": "2026-12-13 17:49:00",
+      "latitude": 22.939,
+      "longitude": 95.897,
+      "depth_km": 15.0,
+      "region": "Myanmar",
+      "location": "114km N of Burma, Myanmar",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-13 17:28:03|29.867,95.382",
       "magnitude": 4.0,
@@ -1540,116 +1650,6 @@
       "depth_km": 40.0,
       "region": "Churachandpur, Manipur",
       "location": "43km NE of Ngopa, Mizoram, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-28 01:47:31|28.892,94.545",
-      "magnitude": 2.7,
-      "origin_time": "2026-11-28 01:47:31",
-      "latitude": 28.892,
-      "longitude": 94.545,
-      "depth_km": 5.0,
-      "region": "Upper Siang, Arunachal Pradesh",
-      "location": "102km N of Basar, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-28 01:10:13|36.911,72.697",
-      "magnitude": 3.7,
-      "origin_time": "2026-11-28 01:10:13",
-      "latitude": 36.911,
-      "longitude": 72.697,
-      "depth_km": 14.0,
-      "region": "Afghanistan",
-      "location": "191km E of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-27 23:56:18|32.423,93.593",
-      "magnitude": 4.3,
-      "origin_time": "2026-11-27 23:56:18",
-      "latitude": 32.423,
-      "longitude": 93.593,
-      "depth_km": 10.0,
-      "region": "Tibet",
-      "location": "502km NNW of Pangin, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-27 22:35:07|36.671,71.024",
-      "magnitude": 3.8,
-      "origin_time": "2026-11-27 22:35:07",
-      "latitude": 36.671,
-      "longitude": 71.024,
-      "depth_km": 210.0,
-      "region": "Afghanistan",
-      "location": "63km SE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-27 21:36:28|24.810,95.124",
-      "magnitude": 3.4,
-      "origin_time": "2026-11-27 21:36:28",
-      "latitude": 24.81,
-      "longitude": 95.124,
-      "depth_km": 120.0,
-      "region": "Myanmar",
-      "location": "66km E of Ukhrul, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-27 21:17:44|33.541,81.961",
-      "magnitude": 4.0,
-      "origin_time": "2026-11-27 21:17:44",
-      "latitude": 33.541,
-      "longitude": 81.961,
-      "depth_km": 150.0,
-      "region": "Tibet",
-      "location": "294km ENE of Hanley, Jammu & Kashmir, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-27 20:48:07|25.011,93.868",
-      "magnitude": 2.8,
-      "origin_time": "2026-11-27 20:48:07",
-      "latitude": 25.011,
-      "longitude": 93.868,
-      "depth_km": 21.0,
-      "region": "Kangpokpi, Manipur",
-      "location": "22km NNW of Imphal, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-27 19:17:07|27.980,93.082",
-      "magnitude": 3.7,
-      "origin_time": "2026-11-27 19:17:07",
-      "latitude": 27.98,
-      "longitude": 93.082,
-      "depth_km": 5.0,
-      "region": "Kurung Kumey, Arunachal Pradesh",
-      "location": "112km NNW of Itanagar, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-27 14:30:38|25.728,94.178",
-      "magnitude": 3.0,
-      "origin_time": "2026-11-27 14:30:38",
-      "latitude": 25.728,
-      "longitude": 94.178,
-      "depth_km": 21.0,
-      "region": "Kohima, Nagaland",
-      "location": "9km NE of Kohima, Nagaland, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-27 13:03:21|36.589,70.980",
-      "magnitude": 4.1,
-      "origin_time": "2026-11-27 13:03:21",
-      "latitude": 36.589,
-      "longitude": 70.98,
-      "depth_km": 209.0,
-      "region": "Afghanistan",
-      "location": "68km SE of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]
