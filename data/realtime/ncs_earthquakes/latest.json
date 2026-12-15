@@ -1,7 +1,95 @@
 {
-  "generated_at_iso": "2026-12-14T06:37:27Z",
+  "generated_at_iso": "2026-12-15T02:45:23Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-15 04:26:27|25.384,90.700",
+      "magnitude": 2.5,
+      "origin_time": "2026-12-15 04:26:27",
+      "latitude": 25.384,
+      "longitude": 90.7,
+      "depth_km": 10.0,
+      "region": "South Garo Hills, Meghalaya",
+      "location": "51km ESE of Tura, Meghalaya, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-15 01:07:04|37.160,71.933",
+      "magnitude": 4.3,
+      "origin_time": "2026-12-15 01:07:04",
+      "latitude": 37.16,
+      "longitude": 71.933,
+      "depth_km": 150.0,
+      "region": "Tajikistan",
+      "location": "122km E of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-14 22:44:30|33.272,75.480",
+      "magnitude": 2.4,
+      "origin_time": "2026-12-14 22:44:30",
+      "latitude": 33.272,
+      "longitude": 75.48,
+      "depth_km": 10.0,
+      "region": "Doda, Jammu and Kashmir",
+      "location": "59km ENE of Katra, Jammu and Kashmir, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-14 19:57:38|37.126,71.872",
+      "magnitude": 3.9,
+      "origin_time": "2026-12-14 19:57:38",
+      "latitude": 37.126,
+      "longitude": 71.872,
+      "depth_km": 159.0,
+      "region": "Tajikistan",
+      "location": "117km E of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-14 17:51:08|36.271,70.251",
+      "magnitude": 4.4,
+      "origin_time": "2026-12-14 17:51:08",
+      "latitude": 36.271,
+      "longitude": 70.251,
+      "depth_km": 184.0,
+      "region": "Afghanistan",
+      "location": "96km SSW of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-14 17:25:46|37.418,75.995",
+      "magnitude": 4.1,
+      "origin_time": "2026-12-14 17:25:46",
+      "latitude": 37.418,
+      "longitude": 75.995,
+      "depth_km": 130.0,
+      "region": "Xinjiang",
+      "location": "318km N of Kargil, Laddakh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-14 14:30:37|0.182,67.282",
+      "magnitude": 4.7,
+      "origin_time": "2026-12-14 14:30:37",
+      "latitude": 0.182,
+      "longitude": 67.282,
+      "depth_km": 10.0,
+      "region": "Indian Ocean",
+      "location": "822km WSW of Male, Maldives",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-14 14:09:31|36.245,71.150",
+      "magnitude": 4.1,
+      "origin_time": "2026-12-14 14:09:31",
+      "latitude": 36.245,
+      "longitude": 71.15,
+      "depth_km": 74.0,
+      "region": "Afghanistan",
+      "location": "109km SSE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-14 10:22:07|37.292,73.182",
       "magnitude": 4.0,
@@ -1562,94 +1650,6 @@
       "depth_km": 22.0,
       "region": "Dhalai, Tripura",
       "location": "32km ENE of Amarpur, Tripura, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-29 05:37:14|32.552,76.324",
-      "magnitude": 2.5,
-      "origin_time": "2026-11-29 05:37:14",
-      "latitude": 32.552,
-      "longitude": 76.324,
-      "depth_km": 5.0,
-      "region": "Chamba, Himachal Pradesh",
-      "location": "37km N of Dharamshala, Himachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-29 04:31:39|37.353,72.214",
-      "magnitude": 4.3,
-      "origin_time": "2026-11-29 04:31:39",
-      "latitude": 37.353,
-      "longitude": 72.214,
-      "depth_km": 198.0,
-      "region": "Tajikistan",
-      "location": "150km ENE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-29 04:28:22|36.556,71.037",
-      "magnitude": 3.5,
-      "origin_time": "2026-11-29 04:28:22",
-      "latitude": 36.556,
-      "longitude": 71.037,
-      "depth_km": 210.0,
-      "region": "Afghanistan",
-      "location": "74km SE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-28 23:49:12|37.298,78.782",
-      "magnitude": 4.0,
-      "origin_time": "2026-11-28 23:49:12",
-      "latitude": 37.298,
-      "longitude": 78.782,
-      "depth_km": 100.0,
-      "region": "China",
-      "location": "366km NNE of Leh, Laddakh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-28 23:42:50|27.324,88.533",
-      "magnitude": 3.0,
-      "origin_time": "2026-11-28 23:42:50",
-      "latitude": 27.324,
-      "longitude": 88.533,
-      "depth_km": 5.0,
-      "region": "Gangtok, Sikkim",
-      "location": "7km WSW of Gangtok, Sikkim, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-28 22:46:53|12.343,93.733",
-      "magnitude": 4.3,
-      "origin_time": "2026-11-28 22:46:53",
-      "latitude": 12.343,
-      "longitude": 93.733,
-      "depth_km": 10.0,
-      "region": "Andaman Sea",
-      "location": "130km SE of Diglipur, Andaman and Nicobar island, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-28 06:25:44|34.522,70.636",
-      "magnitude": 3.8,
-      "origin_time": "2026-11-28 06:25:44",
-      "latitude": 34.522,
-      "longitude": 70.636,
-      "depth_km": 117.0,
-      "region": "Afghanistan",
-      "location": "130km E of Kabul , Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-28 02:46:57|24.150,93.531",
-      "magnitude": 2.9,
-      "origin_time": "2026-11-28 02:46:57",
-      "latitude": 24.15,
-      "longitude": 93.531,
-      "depth_km": 40.0,
-      "region": "Churachandpur, Manipur",
-      "location": "43km NE of Ngopa, Mizoram, India",
       "review_status": "Reviewed"
     }
   ]
