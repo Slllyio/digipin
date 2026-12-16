@@ -1,7 +1,91 @@
 {
-  "generated_at_iso": "2026-12-15T22:38:42Z",
-  "count": 19,
+  "generated_at_iso": "2026-12-16T09:57:47Z",
+  "count": 18,
   "records": [
+    {
+      "id": "us7000u6hu",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-16T08:09:02.169000+00:00",
+      "latitude": -5.5514,
+      "longitude": 150.1676,
+      "depth_km": 106.562,
+      "place": "3 km E of Kimbe, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hu",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u6hb",
+      "magnitude": 5.4,
+      "origin_time_utc": "2026-12-16T05:59:49.675000+00:00",
+      "latitude": 14.994,
+      "longitude": -93.887,
+      "depth_km": 47.581,
+      "place": "91 km SW of El Palmarcito, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
+      "tsunami": 0,
+      "significance": 449
+    },
+    {
+      "id": "us7000u6h6",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-16T04:53:17.389000+00:00",
+      "latitude": 40.0722,
+      "longitude": -29.559,
+      "depth_km": 10.0,
+      "place": "150 km ENE of Santa Cruz das Flores, Portugal",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us7000u6gr",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-16T02:43:53.043000+00:00",
+      "latitude": -8.4169,
+      "longitude": -80.2337,
+      "depth_km": 35.0,
+      "place": "120 km WSW of Santiago de Cao, Peru",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u6gh",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-16T02:03:39.769000+00:00",
+      "latitude": -24.3212,
+      "longitude": 179.7991,
+      "depth_km": 532.149,
+      "place": "south of the Fiji Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gh",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u6fx",
+      "magnitude": 5.7,
+      "origin_time_utc": "2026-12-16T01:00:48.563000+00:00",
+      "latitude": 27.4159,
+      "longitude": 138.92,
+      "depth_km": 567.115,
+      "place": "Bonin Islands, Japan region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
+      "tsunami": 0,
+      "significance": 500
+    },
+    {
+      "id": "us7000u6fb",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-15T22:23:24.798000+00:00",
+      "latitude": -10.7089,
+      "longitude": 166.0309,
+      "depth_km": 96.399,
+      "place": "25 km E of Lata, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fb",
+      "tsunami": 0,
+      "significance": 312
+    },
     {
       "id": "us7000u6eh",
       "magnitude": 4.6,
@@ -133,102 +217,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq",
       "tsunami": 0,
       "significance": 340
-    },
-    {
-      "id": "us7000u6ac",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-15T08:08:11.754000+00:00",
-      "latitude": 59.2538,
-      "longitude": 163.9162,
-      "depth_km": 27.735,
-      "place": "48 km E of Ossora, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac",
-      "tsunami": 0,
-      "significance": 354
-    },
-    {
-      "id": "us7000u6a6",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-15T06:43:48.868000+00:00",
-      "latitude": -22.9821,
-      "longitude": -66.6082,
-      "depth_km": 235.282,
-      "place": "97 km WSW of Abra Pampa, Argentina",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u6a3",
-      "magnitude": 5.3,
-      "origin_time_utc": "2026-12-15T06:21:57.042000+00:00",
-      "latitude": 59.3804,
-      "longitude": 163.9549,
-      "depth_km": 10.0,
-      "place": "52 km ENE of Ossora, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3",
-      "tsunami": 0,
-      "significance": 432
-    },
-    {
-      "id": "us7000u69t",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-15T05:15:06.871000+00:00",
-      "latitude": 1.2987,
-      "longitude": 126.378,
-      "depth_km": 39.524,
-      "place": "125 km WNW of Ternate, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69t",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us7000u699",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-15T02:54:13.684000+00:00",
-      "latitude": 59.3096,
-      "longitude": 164.2648,
-      "depth_km": 10.0,
-      "place": "68 km E of Ossora, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699",
-      "tsunami": 0,
-      "significance": 354
-    },
-    {
-      "id": "us7000u694",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-15T02:25:40.376000+00:00",
-      "latitude": 5.4061,
-      "longitude": 125.3333,
-      "depth_km": 77.804,
-      "place": "14 km W of Sarangani, Philippines",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us7000u693",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-15T02:19:59.892000+00:00",
-      "latitude": 26.1751,
-      "longitude": 129.6835,
-      "depth_km": 10.0,
-      "place": "161 km ESE of Taira, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us7000u67r",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-14T23:16:15.360000+00:00",
-      "latitude": -18.1591,
-      "longitude": -177.9171,
-      "depth_km": 576.089,
-      "place": "292 km E of Levuka, Fiji",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67r",
-      "tsunami": 0,
-      "significance": 312
     }
   ]
 }
