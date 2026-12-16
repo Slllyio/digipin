@@ -1,7 +1,29 @@
 {
-  "generated_at_iso": "2026-12-16T09:57:52Z",
+  "generated_at_iso": "2026-12-16T19:50:01Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-16 19:35:02|7.119,80.884",
+      "magnitude": 3.5,
+      "origin_time": "2026-12-16 19:35:02",
+      "latitude": 7.119,
+      "longitude": 80.884,
+      "depth_km": 18.0,
+      "region": "Sri Lanka",
+      "location": "114km E of Colombo, Sri Lanka",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-16 15:24:40|30.129,91.499",
+      "magnitude": 3.2,
+      "origin_time": "2026-12-16 15:24:40",
+      "latitude": 30.129,
+      "longitude": 91.499,
+      "depth_km": 10.0,
+      "region": "Tibet",
+      "location": "286km N of Tawang, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-16 15:05:42|36.886,69.884",
       "magnitude": 3.1,
@@ -11,6 +33,17 @@
       "depth_km": 185.0,
       "region": "Afghanistan",
       "location": "63km WSW of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-16 14:38:24|18.436,73.834",
+      "magnitude": 2.3,
+      "origin_time": "2026-12-16 14:38:24",
+      "latitude": 18.436,
+      "longitude": 73.834,
+      "depth_km": 10.0,
+      "region": "Pune, Maharashtra",
+      "location": "9km SSW of Pune, Maharashtra, India",
       "review_status": "Reviewed"
     },
     {
@@ -1617,39 +1650,6 @@
       "depth_km": 6.0,
       "region": "Pune, Maharashtra",
       "location": "16km NNW of Pune, Maharashtra, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-30 18:04:42|36.339,71.130",
-      "magnitude": 3.7,
-      "origin_time": "2026-11-30 18:04:42",
-      "latitude": 36.339,
-      "longitude": 71.13,
-      "depth_km": 12.0,
-      "region": "Afghanistan",
-      "location": "99km SSE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-30 16:58:43|22.450,82.176",
-      "magnitude": 2.8,
-      "origin_time": "2026-11-30 16:58:43",
-      "latitude": 22.45,
-      "longitude": 82.176,
-      "depth_km": 11.0,
-      "region": "Korba, Chhattisgarh",
-      "location": "41km N of Bilaspur, Chhattisgarh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-11-30 13:26:50|35.289,76.375",
-      "magnitude": 3.4,
-      "origin_time": "2026-11-30 13:26:50",
-      "latitude": 35.289,
-      "longitude": 76.375,
-      "depth_km": 15.0,
-      "region": "Leh, Ladakh",
-      "location": "84km NNE of Kargil, Laddakh, India",
       "review_status": "Reviewed"
     }
   ]
