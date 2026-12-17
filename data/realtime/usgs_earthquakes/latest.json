@@ -1,7 +1,55 @@
 {
-  "generated_at_iso": "2026-12-16T19:49:58Z",
-  "count": 14,
+  "generated_at_iso": "2026-12-17T01:16:41Z",
+  "count": 15,
   "records": [
+    {
+      "id": "us7000u6nv",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-16T23:36:59.391000+00:00",
+      "latitude": 59.4585,
+      "longitude": 163.9458,
+      "depth_km": 10.0,
+      "place": "55 km ENE of Ossora, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u6me",
+      "magnitude": 5.7,
+      "origin_time_utc": "2026-12-16T21:13:03.171000+00:00",
+      "latitude": 52.3021,
+      "longitude": 178.1755,
+      "depth_km": 158.592,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
+      "tsunami": 1,
+      "significance": 500
+    },
+    {
+      "id": "us7000u6md",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-16T21:05:28.205000+00:00",
+      "latitude": 59.5079,
+      "longitude": 163.9544,
+      "depth_km": 10.0,
+      "place": "58 km ENE of Ossora, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6md",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u6m1",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-16T20:49:27.493000+00:00",
+      "latitude": 59.5955,
+      "longitude": 163.9877,
+      "depth_km": 10.0,
+      "place": "64 km NE of Ossora, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6m1",
+      "tsunami": 0,
+      "significance": 369
+    },
     {
       "id": "us7000u6k3",
       "magnitude": 4.8,
@@ -133,42 +181,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gh",
       "tsunami": 0,
       "significance": 312
-    },
-    {
-      "id": "us7000u6fx",
-      "magnitude": 5.7,
-      "origin_time_utc": "2026-12-16T01:00:48.563000+00:00",
-      "latitude": 27.4159,
-      "longitude": 138.92,
-      "depth_km": 567.115,
-      "place": "Bonin Islands, Japan region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
-      "tsunami": 0,
-      "significance": 500
-    },
-    {
-      "id": "us7000u6fb",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-15T22:23:24.798000+00:00",
-      "latitude": -10.7089,
-      "longitude": 166.0309,
-      "depth_km": 96.399,
-      "place": "25 km E of Lata, Solomon Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fb",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u6eh",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-15T20:50:55.151000+00:00",
-      "latitude": 51.8352,
-      "longitude": -170.8146,
-      "depth_km": 10.0,
-      "place": "181 km SW of Nikolski, Alaska",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6eh",
-      "tsunami": 0,
-      "significance": 326
     }
   ]
 }
