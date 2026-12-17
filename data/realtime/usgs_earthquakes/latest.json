@@ -1,7 +1,43 @@
 {
-  "generated_at_iso": "2026-12-17T07:34:39Z",
-  "count": 11,
+  "generated_at_iso": "2026-12-17T14:37:53Z",
+  "count": 8,
   "records": [
+    {
+      "id": "us7000u6s0",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-17T10:25:11.042000+00:00",
+      "latitude": 53.7164,
+      "longitude": -161.1537,
+      "depth_km": 10.0,
+      "place": "167 km SSE of King Cove, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6s0",
+      "tsunami": 0,
+      "significance": 354
+    },
+    {
+      "id": "us7000u6rt",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-17T09:27:56.952000+00:00",
+      "latitude": -15.7773,
+      "longitude": -177.5108,
+      "depth_km": 418.973,
+      "place": "174 km SSE of Alo, Wallis and Futuna",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rt",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us7000u6rk",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-17T08:18:47.039000+00:00",
+      "latitude": -52.726,
+      "longitude": 25.7779,
+      "depth_km": 10.0,
+      "place": "south of Africa",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk",
+      "tsunami": 0,
+      "significance": 385
+    },
     {
       "id": "us7000u6nv",
       "magnitude": 4.9,
@@ -61,78 +97,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3",
       "tsunami": 0,
       "significance": 354
-    },
-    {
-      "id": "us7000u6iq",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-16T11:51:36.872000+00:00",
-      "latitude": 8.7919,
-      "longitude": 126.5443,
-      "depth_km": 10.0,
-      "place": "27 km E of Marihatag, Philippines",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us7000u6ik",
-      "magnitude": 5.2,
-      "origin_time_utc": "2026-12-16T10:53:59.428000+00:00",
-      "latitude": -35.9789,
-      "longitude": -100.7414,
-      "depth_km": 10.0,
-      "place": "southeast of Easter Island",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik",
-      "tsunami": 0,
-      "significance": 416
-    },
-    {
-      "id": "us7000u6ij",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-16T10:45:38.117000+00:00",
-      "latitude": 38.2096,
-      "longitude": 38.7375,
-      "depth_km": 10.0,
-      "place": "22 km NNE of Sincik, Turkey",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u6ih",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-16T10:30:51.788000+00:00",
-      "latitude": -7.9496,
-      "longitude": 154.7383,
-      "depth_km": 10.0,
-      "place": "198 km SSW of Panguna, Papua New Guinea",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ih",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u6ia",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-16T09:47:06.959000+00:00",
-      "latitude": 48.4697,
-      "longitude": 154.3261,
-      "depth_km": 81.994,
-      "place": "277 km SSW of Severo-Kuril’sk, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia",
-      "tsunami": 0,
-      "significance": 385
-    },
-    {
-      "id": "us7000u6hu",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-16T08:09:02.169000+00:00",
-      "latitude": -5.5514,
-      "longitude": 150.1676,
-      "depth_km": 106.562,
-      "place": "3 km E of Kimbe, Papua New Guinea",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hu",
-      "tsunami": 0,
-      "significance": 326
     }
   ]
 }
