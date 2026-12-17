@@ -1,7 +1,19 @@
 {
-  "generated_at_iso": "2026-12-17T19:20:56Z",
-  "count": 10,
+  "generated_at_iso": "2026-12-17T22:57:28Z",
+  "count": 8,
   "records": [
+    {
+      "id": "usd001616m",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-17T18:57:20.125000+00:00",
+      "latitude": -58.9473,
+      "longitude": -25.6355,
+      "depth_km": 103.648,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m",
+      "tsunami": 0,
+      "significance": 354
+    },
     {
       "id": "us7000u6uf",
       "magnitude": 4.5,
@@ -83,42 +95,6 @@
       "depth_km": 10.0,
       "place": "55 km ENE of Ossora, Russia",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us7000u6me",
-      "magnitude": 5.7,
-      "origin_time_utc": "2026-12-16T21:13:02.197000+00:00",
-      "latitude": 52.3539,
-      "longitude": 178.2,
-      "depth_km": 146.0,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
-      "tsunami": 1,
-      "significance": 500
-    },
-    {
-      "id": "us7000u6md",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-16T21:05:28.205000+00:00",
-      "latitude": 59.5079,
-      "longitude": 163.9544,
-      "depth_km": 10.0,
-      "place": "58 km ENE of Ossora, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6md",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u6m1",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-16T20:49:27.493000+00:00",
-      "latitude": 59.5955,
-      "longitude": 163.9877,
-      "depth_km": 10.0,
-      "place": "64 km NE of Ossora, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6m1",
       "tsunami": 0,
       "significance": 369
     }
