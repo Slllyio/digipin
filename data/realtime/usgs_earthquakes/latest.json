@@ -1,7 +1,43 @@
 {
-  "generated_at_iso": "2026-12-17T14:37:53Z",
-  "count": 8,
+  "generated_at_iso": "2026-12-17T19:20:56Z",
+  "count": 10,
   "records": [
+    {
+      "id": "us7000u6uf",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-17T16:53:14.201000+00:00",
+      "latitude": 27.964,
+      "longitude": 139.6236,
+      "depth_km": 511.107,
+      "place": "Bonin Islands, Japan region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6uf",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u6td",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-17T15:42:26.109000+00:00",
+      "latitude": -7.7548,
+      "longitude": 120.4365,
+      "depth_km": 10.0,
+      "place": "94 km N of Ruteng, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6td",
+      "tsunami": 0,
+      "significance": 354
+    },
+    {
+      "id": "us7000u6t1",
+      "magnitude": 5.1,
+      "origin_time_utc": "2026-12-17T14:36:57.427000+00:00",
+      "latitude": -7.8869,
+      "longitude": 120.3596,
+      "depth_km": 13.121,
+      "place": "80 km N of Ruteng, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1",
+      "tsunami": 0,
+      "significance": 400
+    },
     {
       "id": "us7000u6s0",
       "magnitude": 4.8,
@@ -85,18 +121,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6m1",
       "tsunami": 0,
       "significance": 369
-    },
-    {
-      "id": "us7000u6k3",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-16T17:27:26.219000+00:00",
-      "latitude": 48.4266,
-      "longitude": 154.79,
-      "depth_km": 62.788,
-      "place": "268 km SSW of Severo-Kuril’sk, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3",
-      "tsunami": 0,
-      "significance": 354
     }
   ]
 }
