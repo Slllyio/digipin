@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-12-18T01:59:01Z",
+  "generated_at_iso": "2026-12-18T07:59:41Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-18 10:22:08|23.083,93.790",
+      "magnitude": 3.4,
+      "origin_time": "2026-12-18 10:22:08",
+      "latitude": 23.083,
+      "longitude": 93.79,
+      "depth_km": 88.0,
+      "region": "Myanmar",
+      "location": "62km SE of Champhai, Mizoram, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-18 08:41:36|34.682,73.129",
+      "magnitude": 3.6,
+      "origin_time": "2026-12-18 08:41:36",
+      "latitude": 34.682,
+      "longitude": 73.129,
+      "depth_km": 125.0,
+      "region": "Pakistan",
+      "location": "111km N of Islamabad, Pakistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-18 08:31:51|39.524,74.042",
+      "magnitude": 4.1,
+      "origin_time": "2026-12-18 08:31:51",
+      "latitude": 39.524,
+      "longitude": 74.042,
+      "depth_km": 15.0,
+      "region": "Xinjiang",
+      "location": "375km S of Bishkek, Kyrgyzstan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-18 06:02:26|36.670,70.793",
       "magnitude": 2.6,
@@ -1617,39 +1650,6 @@
       "depth_km": 158.0,
       "region": "Afghanistan",
       "location": "87km ESE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-02 00:18:27|27.141,89.789",
-      "magnitude": 2.5,
-      "origin_time": "2026-12-02 00:18:27",
-      "latitude": 27.141,
-      "longitude": 89.789,
-      "depth_km": 10.0,
-      "region": "Bhutan",
-      "location": "39km SSE of Thimphu, Bhutan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-01 12:23:35|33.364,93.647",
-      "magnitude": 4.2,
-      "origin_time": "2026-12-01 12:23:35",
-      "latitude": 33.364,
-      "longitude": 93.647,
-      "depth_km": 26.0,
-      "region": "China",
-      "location": "601km NNW of Pangin, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-01 10:00:39|36.420,70.432",
-      "magnitude": 4.1,
-      "origin_time": "2026-12-01 10:00:39",
-      "latitude": 36.42,
-      "longitude": 70.432,
-      "depth_km": 151.0,
-      "region": "Afghanistan",
-      "location": "76km S of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]
