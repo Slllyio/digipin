@@ -1,7 +1,19 @@
 {
-  "generated_at_iso": "2026-12-17T22:57:28Z",
+  "generated_at_iso": "2026-12-18T01:58:58Z",
   "count": 8,
   "records": [
+    {
+      "id": "us7000u6xp",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-18T01:40:56.707000+00:00",
+      "latitude": -5.932,
+      "longitude": 127.0568,
+      "depth_km": 10.0,
+      "place": "277 km SSW of Ambon, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xp",
+      "tsunami": 0,
+      "significance": 312
+    },
     {
       "id": "usd001616m",
       "magnitude": 4.8,
@@ -85,18 +97,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk",
       "tsunami": 0,
       "significance": 385
-    },
-    {
-      "id": "us7000u6nv",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-16T23:36:59.391000+00:00",
-      "latitude": 59.4585,
-      "longitude": 163.9458,
-      "depth_km": 10.0,
-      "place": "55 km ENE of Ossora, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv",
-      "tsunami": 0,
-      "significance": 369
     }
   ]
 }
