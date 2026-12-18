@@ -1,7 +1,19 @@
 {
-  "generated_at_iso": "2026-12-18T14:52:31Z",
-  "count": 14,
+  "generated_at_iso": "2026-12-18T19:28:52Z",
+  "count": 12,
   "records": [
+    {
+      "id": "us7000u74t",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-18T18:03:22.303000+00:00",
+      "latitude": 0.256,
+      "longitude": 121.9855,
+      "depth_km": 193.271,
+      "place": "123 km WSW of Gorontalo, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
+      "tsunami": 0,
+      "significance": 312
+    },
     {
       "id": "us7000u72g",
       "magnitude": 4.9,
@@ -24,7 +36,7 @@
       "place": "East of Hokkaido, Japan",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
       "tsunami": 1,
-      "significance": 789
+      "significance": 797
     },
     {
       "id": "us7000u71v",
@@ -133,42 +145,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xp",
       "tsunami": 0,
       "significance": 312
-    },
-    {
-      "id": "usd001616m",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-17T18:57:20.125000+00:00",
-      "latitude": -58.9473,
-      "longitude": -25.6355,
-      "depth_km": 103.648,
-      "place": "South Sandwich Islands region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m",
-      "tsunami": 0,
-      "significance": 354
-    },
-    {
-      "id": "us7000u6uf",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-17T16:53:14.201000+00:00",
-      "latitude": 27.964,
-      "longitude": 139.6236,
-      "depth_km": 511.107,
-      "place": "Bonin Islands, Japan region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6uf",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u6td",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-17T15:42:26.109000+00:00",
-      "latitude": -7.7548,
-      "longitude": 120.4365,
-      "depth_km": 10.0,
-      "place": "94 km N of Ruteng, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6td",
-      "tsunami": 0,
-      "significance": 354
     }
   ]
 }

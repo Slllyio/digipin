@@ -1,7 +1,29 @@
 {
-  "generated_at_iso": "2026-12-18T14:52:38Z",
+  "generated_at_iso": "2026-12-18T19:29:00Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-18 23:54:44|36.438,70.722",
+      "magnitude": 3.2,
+      "origin_time": "2026-12-18 23:54:44",
+      "latitude": 36.438,
+      "longitude": 70.722,
+      "depth_km": 200.0,
+      "region": "Afghanistan",
+      "location": "75km SSE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-18 21:54:45|36.019,68.893",
+      "magnitude": 3.7,
+      "origin_time": "2026-12-18 21:54:45",
+      "latitude": 36.019,
+      "longitude": 68.893,
+      "depth_km": 10.0,
+      "region": "Afghanistan",
+      "location": "165km N of Kabul , Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-18 19:50:35|27.254,89.149",
       "magnitude": 4.5,
@@ -1628,28 +1650,6 @@
       "depth_km": 5.0,
       "region": "Kishtwar, Jammu and Kashmir",
       "location": "80km ENE of Katra, Jammu and Kashmir, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-02 20:53:11|37.101,71.664",
-      "magnitude": 3.6,
-      "origin_time": "2026-12-02 20:53:11",
-      "latitude": 37.101,
-      "longitude": 71.664,
-      "depth_km": 129.0,
-      "region": "Tajikistan",
-      "location": "98km E of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-02 18:12:19|18.893,72.964",
-      "magnitude": 2.1,
-      "origin_time": "2026-12-02 18:12:19",
-      "latitude": 18.893,
-      "longitude": 72.964,
-      "depth_km": 10.0,
-      "region": "Raigad, Maharashtra",
-      "location": "22km SSE of Mumbai, Maharashtra, India",
       "review_status": "Reviewed"
     }
   ]
