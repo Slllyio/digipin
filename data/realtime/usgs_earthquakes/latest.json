@@ -1,7 +1,55 @@
 {
-  "generated_at_iso": "2026-12-18T19:28:52Z",
-  "count": 12,
+  "generated_at_iso": "2026-12-18T23:00:09Z",
+  "count": 18,
   "records": [
+    {
+      "id": "us7000u76t",
+      "magnitude": 5.1,
+      "origin_time_utc": "2026-12-18T22:38:17.823000+00:00",
+      "latitude": -23.1934,
+      "longitude": -66.6654,
+      "depth_km": 202.816,
+      "place": "100 km W of El Aguilar, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
+      "tsunami": 0,
+      "significance": 400
+    },
+    {
+      "id": "us7000u76p",
+      "magnitude": 5.6,
+      "origin_time_utc": "2026-12-18T22:28:12.078000+00:00",
+      "latitude": 17.4092,
+      "longitude": 145.9585,
+      "depth_km": 112.588,
+      "place": "244 km N of Saipan, Northern Mariana Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
+      "tsunami": 0,
+      "significance": 482
+    },
+    {
+      "id": "us7000u76d",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-18T22:11:23.794000+00:00",
+      "latitude": 14.553,
+      "longitude": -92.9272,
+      "depth_km": 86.06,
+      "place": "57 km WSW of Puerto Madero, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us7000u75e",
+      "magnitude": 5.5,
+      "origin_time_utc": "2026-12-18T19:42:55.555000+00:00",
+      "latitude": 0.6797,
+      "longitude": -26.5235,
+      "depth_km": 10.0,
+      "place": "central Mid-Atlantic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
+      "tsunami": 0,
+      "significance": 465
+    },
     {
       "id": "us7000u74t",
       "magnitude": 4.5,
@@ -11,6 +59,30 @@
       "depth_km": 193.271,
       "place": "123 km WSW of Gorontalo, Indonesia",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u72r",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-18T14:24:18.411000+00:00",
+      "latitude": -23.8365,
+      "longitude": -67.1044,
+      "depth_km": 179.254,
+      "place": "90 km WNW of San Antonio de los Cobres, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u72q",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-18T14:20:33.848000+00:00",
+      "latitude": 27.3048,
+      "longitude": 89.2048,
+      "depth_km": 10.0,
+      "place": "11 km SW of Ha, Bhutan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72q",
       "tsunami": 0,
       "significance": 312
     },
@@ -36,7 +108,7 @@
       "place": "East of Hokkaido, Japan",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
       "tsunami": 1,
-      "significance": 797
+      "significance": 801
     },
     {
       "id": "us7000u71v",
@@ -108,7 +180,7 @@
       "place": "98 km WNW of Kirakira, Solomon Islands",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ye",
       "tsunami": 0,
-      "significance": 354
+      "significance": 355
     },
     {
       "id": "us7000u6ya",
