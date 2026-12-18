@@ -1,7 +1,67 @@
 {
-  "generated_at_iso": "2026-12-18T07:59:40Z",
-  "count": 13,
+  "generated_at_iso": "2026-12-18T14:52:31Z",
+  "count": 14,
   "records": [
+    {
+      "id": "us7000u72g",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-18T13:23:51.558000+00:00",
+      "latitude": -2.7961,
+      "longitude": 147.7652,
+      "depth_km": 10.0,
+      "place": "100 km SSE of Lorengau, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u727",
+      "magnitude": 7.1,
+      "origin_time_utc": "2026-12-18T12:54:45.853000+00:00",
+      "latitude": 44.0264,
+      "longitude": 147.6085,
+      "depth_km": 79.744,
+      "place": "East of Hokkaido, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+      "tsunami": 1,
+      "significance": 789
+    },
+    {
+      "id": "us7000u71v",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-18T10:29:22.052000+00:00",
+      "latitude": -23.1834,
+      "longitude": -67.831,
+      "depth_km": 119.581,
+      "place": "48 km SE of San Pedro de Atacama, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u71r",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-18T10:13:23.622000+00:00",
+      "latitude": -20.8146,
+      "longitude": 177.2728,
+      "depth_km": 10.0,
+      "place": "296 km S of Sigatoka, Fiji",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r",
+      "tsunami": 0,
+      "significance": 354
+    },
+    {
+      "id": "us7000u71l",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-18T08:57:58.713000+00:00",
+      "latitude": -12.3537,
+      "longitude": 165.7096,
+      "depth_km": 10.0,
+      "place": "180 km S of Lata, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71l",
+      "tsunami": 0,
+      "significance": 369
+    },
     {
       "id": "us7000u6yx",
       "magnitude": 5.9,
@@ -109,54 +169,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6td",
       "tsunami": 0,
       "significance": 354
-    },
-    {
-      "id": "us7000u6t1",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-12-17T14:36:57.427000+00:00",
-      "latitude": -7.8869,
-      "longitude": 120.3596,
-      "depth_km": 13.121,
-      "place": "80 km N of Ruteng, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1",
-      "tsunami": 0,
-      "significance": 400
-    },
-    {
-      "id": "us7000u6s0",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-17T10:25:11.042000+00:00",
-      "latitude": 53.7164,
-      "longitude": -161.1537,
-      "depth_km": 10.0,
-      "place": "167 km SSE of King Cove, Alaska",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6s0",
-      "tsunami": 0,
-      "significance": 354
-    },
-    {
-      "id": "us7000u6rt",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-17T09:27:56.952000+00:00",
-      "latitude": -15.7773,
-      "longitude": -177.5108,
-      "depth_km": 418.973,
-      "place": "174 km SSE of Alo, Wallis and Futuna",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rt",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us7000u6rk",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-17T08:18:47.039000+00:00",
-      "latitude": -52.726,
-      "longitude": 25.7779,
-      "depth_km": 10.0,
-      "place": "south of Africa",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk",
-      "tsunami": 0,
-      "significance": 385
     }
   ]
 }

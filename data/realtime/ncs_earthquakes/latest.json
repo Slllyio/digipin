@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-12-18T07:59:41Z",
+  "generated_at_iso": "2026-12-18T14:52:38Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-18 19:50:35|27.254,89.149",
+      "magnitude": 4.5,
+      "origin_time": "2026-12-18 19:50:35",
+      "latitude": 27.254,
+      "longitude": 89.149,
+      "depth_km": 10.0,
+      "region": "Bhutan",
+      "location": "53km WSW of Thimphu, Bhutan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-18 18:47:16|26.724,89.463",
+      "magnitude": 3.6,
+      "origin_time": "2026-12-18 18:47:16",
+      "latitude": 26.724,
+      "longitude": 89.463,
+      "depth_km": 10.0,
+      "region": "Alipurduar, West Bengal",
+      "location": "84km S of Thimphu, Bhutan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-18 17:54:25|23.557,93.656",
+      "magnitude": 3.4,
+      "origin_time": "2026-12-18 17:54:25",
+      "latitude": 23.557,
+      "longitude": 93.656,
+      "depth_km": 45.0,
+      "region": "Myanmar",
+      "location": "35km ENE of Champhai, Mizoram, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-18 10:22:08|23.083,93.790",
       "magnitude": 3.4,
@@ -1617,39 +1650,6 @@
       "depth_km": 10.0,
       "region": "Raigad, Maharashtra",
       "location": "22km SSE of Mumbai, Maharashtra, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-02 17:40:19|36.354,69.481",
-      "magnitude": 4.2,
-      "origin_time": "2026-12-02 17:40:19",
-      "latitude": 36.354,
-      "longitude": 69.481,
-      "depth_km": 90.0,
-      "region": "Afghanistan",
-      "location": "126km SW of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-02 12:03:36|25.783,90.729",
-      "magnitude": 2.7,
-      "origin_time": "2026-12-02 12:03:36",
-      "latitude": 25.783,
-      "longitude": 90.729,
-      "depth_km": 10.0,
-      "region": "East Garo Hills, Meghalaya",
-      "location": "60km ENE of Tura, Meghalaya, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-02 09:15:08|36.685,71.387",
-      "magnitude": 4.0,
-      "origin_time": "2026-12-02 09:15:08",
-      "latitude": 36.685,
-      "longitude": 71.387,
-      "depth_km": 158.0,
-      "region": "Afghanistan",
-      "location": "87km ESE of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]
