@@ -1,7 +1,55 @@
 {
-  "generated_at_iso": "2026-12-19T20:53:34Z",
-  "count": 16,
+  "generated_at_iso": "2026-12-19T23:43:28Z",
+  "count": 14,
   "records": [
+    {
+      "id": "us7000u7bx",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-19T22:17:53.262000+00:00",
+      "latitude": -18.1242,
+      "longitude": 167.9554,
+      "depth_km": 35.0,
+      "place": "57 km SW of Port-Vila, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bx",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us7000u7bu",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-19T21:56:15.341000+00:00",
+      "latitude": -11.6288,
+      "longitude": 166.0975,
+      "depth_km": 74.967,
+      "place": "105 km SSE of Lata, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bu",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u7bn",
+      "magnitude": 5.8,
+      "origin_time_utc": "2026-12-19T21:36:22.332000+00:00",
+      "latitude": 38.91,
+      "longitude": 43.7259,
+      "depth_km": 10.0,
+      "place": "34 km ESE of Erciş, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+      "tsunami": 0,
+      "significance": 653
+    },
+    {
+      "id": "us7000u7bi",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-19T20:53:19.061000+00:00",
+      "latitude": 49.1678,
+      "longitude": 155.1675,
+      "depth_km": 61.97,
+      "place": "181 km SSW of Severo-Kuril’sk, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi",
+      "tsunami": 0,
+      "significance": 340
+    },
     {
       "id": "us7000u7b4",
       "magnitude": 4.5,
@@ -121,78 +169,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789",
       "tsunami": 0,
       "significance": 326
-    },
-    {
-      "id": "us7000u77a",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-18T23:21:32.707000+00:00",
-      "latitude": 34.9484,
-      "longitude": 69.0005,
-      "depth_km": 10.0,
-      "place": "17 km WSW of Charikar, Afghanistan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
-      "tsunami": 0,
-      "significance": 373
-    },
-    {
-      "id": "us7000u775",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-18T23:00:13.875000+00:00",
-      "latitude": 1.0695,
-      "longitude": -26.4298,
-      "depth_km": 10.0,
-      "place": "central Mid-Atlantic Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
-      "tsunami": 0,
-      "significance": 385
-    },
-    {
-      "id": "us7000u76t",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-12-18T22:38:17.823000+00:00",
-      "latitude": -23.1934,
-      "longitude": -66.6654,
-      "depth_km": 202.816,
-      "place": "100 km W of El Aguilar, Argentina",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
-      "tsunami": 0,
-      "significance": 400
-    },
-    {
-      "id": "us7000u76p",
-      "magnitude": 5.6,
-      "origin_time_utc": "2026-12-18T22:28:12.078000+00:00",
-      "latitude": 17.4092,
-      "longitude": 145.9585,
-      "depth_km": 112.588,
-      "place": "244 km N of Saipan, Northern Mariana Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
-      "tsunami": 0,
-      "significance": 483
-    },
-    {
-      "id": "us7000u76d",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-18T22:11:23.794000+00:00",
-      "latitude": 14.553,
-      "longitude": -92.9272,
-      "depth_km": 86.06,
-      "place": "57 km WSW of Puerto Madero, Mexico",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
-      "tsunami": 0,
-      "significance": 385
-    },
-    {
-      "id": "us7000u76a",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-18T22:05:27.314000+00:00",
-      "latitude": 13.9309,
-      "longitude": -93.2239,
-      "depth_km": 10.0,
-      "place": "123 km SW of Puerto Madero, Mexico",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
-      "tsunami": 0,
-      "significance": 312
     }
   ]
 }
