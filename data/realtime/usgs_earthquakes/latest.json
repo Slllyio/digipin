@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-18T23:00:09Z",
-  "count": 18,
+  "generated_at_iso": "2026-12-19T01:59:09Z",
+  "count": 20,
   "records": [
+    {
+      "id": "us7000u77a",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-18T23:21:32.707000+00:00",
+      "latitude": 34.9484,
+      "longitude": 69.0005,
+      "depth_km": 10.0,
+      "place": "17 km WSW of Charikar, Afghanistan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
+      "tsunami": 0,
+      "significance": 373
+    },
+    {
+      "id": "us7000u775",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-18T23:00:13.875000+00:00",
+      "latitude": 1.0695,
+      "longitude": -26.4298,
+      "depth_km": 10.0,
+      "place": "central Mid-Atlantic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
+      "tsunami": 0,
+      "significance": 385
+    },
     {
       "id": "us7000u76t",
       "magnitude": 5.1,
@@ -24,7 +48,7 @@
       "place": "244 km N of Saipan, Northern Mariana Islands",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
       "tsunami": 0,
-      "significance": 482
+      "significance": 483
     },
     {
       "id": "us7000u76d",
@@ -37,6 +61,18 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
       "tsunami": 0,
       "significance": 385
+    },
+    {
+      "id": "us7000u76a",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-18T22:05:27.314000+00:00",
+      "latitude": 13.9309,
+      "longitude": -93.2239,
+      "depth_km": 10.0,
+      "place": "123 km SW of Puerto Madero, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
+      "tsunami": 0,
+      "significance": 312
     },
     {
       "id": "us7000u75e",
@@ -108,7 +144,7 @@
       "place": "East of Hokkaido, Japan",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
       "tsunami": 1,
-      "significance": 801
+      "significance": 802
     },
     {
       "id": "us7000u71v",
@@ -205,18 +241,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7",
       "tsunami": 0,
       "significance": 416
-    },
-    {
-      "id": "us7000u6xp",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-18T01:40:56.707000+00:00",
-      "latitude": -5.932,
-      "longitude": 127.0568,
-      "depth_km": 10.0,
-      "place": "277 km SSW of Ambon, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xp",
-      "tsunami": 0,
-      "significance": 312
     }
   ]
 }
