@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-19T07:42:34Z",
-  "count": 19,
+  "generated_at_iso": "2026-12-19T13:36:56Z",
+  "count": 17,
   "records": [
+    {
+      "id": "us7000u79f",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-19T08:30:45.439000+00:00",
+      "latitude": 36.2756,
+      "longitude": 26.6955,
+      "depth_km": 127.872,
+      "place": "43 km SE of Astypálaia, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u79d",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-19T08:22:59.141000+00:00",
+      "latitude": -6.181,
+      "longitude": 151.5398,
+      "depth_km": 10.0,
+      "place": "170 km ESE of Kimbe, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79d",
+      "tsunami": 0,
+      "significance": 312
+    },
     {
       "id": "us7000u78j",
       "magnitude": 5.7,
@@ -13,6 +37,18 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
       "tsunami": 0,
       "significance": 500
+    },
+    {
+      "id": "us7000u78h",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-19T05:42:53.637000+00:00",
+      "latitude": 13.9482,
+      "longitude": -91.7017,
+      "depth_km": 35.0,
+      "place": "44 km SSE of Champerico, Guatemala",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78h",
+      "tsunami": 0,
+      "significance": 312
     },
     {
       "id": "us7000u78e",
@@ -169,66 +205,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72q",
       "tsunami": 0,
       "significance": 312
-    },
-    {
-      "id": "us7000u72g",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-18T13:23:51.558000+00:00",
-      "latitude": -2.7961,
-      "longitude": 147.7652,
-      "depth_km": 10.0,
-      "place": "100 km SSE of Lorengau, Papua New Guinea",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us7000u727",
-      "magnitude": 7.1,
-      "origin_time_utc": "2026-12-18T12:54:45.853000+00:00",
-      "latitude": 44.0264,
-      "longitude": 147.6085,
-      "depth_km": 79.744,
-      "place": "East of Hokkaido, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
-      "tsunami": 1,
-      "significance": 802
-    },
-    {
-      "id": "us7000u71v",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-18T10:29:22.052000+00:00",
-      "latitude": -23.1834,
-      "longitude": -67.831,
-      "depth_km": 119.581,
-      "place": "48 km SE of San Pedro de Atacama, Chile",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u71r",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-18T10:13:23.622000+00:00",
-      "latitude": -20.8146,
-      "longitude": 177.2728,
-      "depth_km": 10.0,
-      "place": "296 km S of Sigatoka, Fiji",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r",
-      "tsunami": 0,
-      "significance": 354
-    },
-    {
-      "id": "us7000u71l",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-18T08:57:58.713000+00:00",
-      "latitude": -12.3537,
-      "longitude": 165.7096,
-      "depth_km": 10.0,
-      "place": "180 km S of Lata, Solomon Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71l",
-      "tsunami": 0,
-      "significance": 369
     }
   ]
 }

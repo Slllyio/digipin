@@ -1,7 +1,29 @@
 {
-  "generated_at_iso": "2026-12-19T07:42:41Z",
+  "generated_at_iso": "2026-12-19T13:37:06Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-19 15:20:36|33.900,74.940",
+      "magnitude": 2.4,
+      "origin_time": "2026-12-19 15:20:36",
+      "latitude": 33.9,
+      "longitude": 74.94,
+      "depth_km": 6.0,
+      "region": "Pulwama, Jammu and Kashmir",
+      "location": "24km SSE of Srinagar, Jammu and Kashmir, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-19 13:41:04|15.081,76.506",
+      "magnitude": 2.7,
+      "origin_time": "2026-12-19 13:41:04",
+      "latitude": 15.081,
+      "longitude": 76.506,
+      "depth_km": 9.0,
+      "region": "Ballari, Karnataka",
+      "location": "28km S of Hampi, Karnataka, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-19 09:31:07|17.374,95.855",
       "magnitude": 4.7,
@@ -88,6 +110,17 @@
       "depth_km": 200.0,
       "region": "Afghanistan",
       "location": "75km SSE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-18 22:00:23|29.784,80.511",
+      "magnitude": 2.5,
+      "origin_time": "2026-12-18 22:00:23",
+      "latitude": 29.784,
+      "longitude": 80.511,
+      "depth_km": 5.0,
+      "region": "Nepal",
+      "location": "36km NE of Pithoragarh, Uttarakhand, India",
       "review_status": "Reviewed"
     },
     {
@@ -1617,39 +1650,6 @@
       "depth_km": 85.0,
       "region": "Myanmar",
       "location": "167km E of Mokokchung, Nagaland, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-04 18:27:01|39.566,74.119",
-      "magnitude": 4.1,
-      "origin_time": "2026-12-04 18:27:01",
-      "latitude": 39.566,
-      "longitude": 74.119,
-      "depth_km": 15.0,
-      "region": "Xinjiang",
-      "location": "369km S of Bishkek, Kyrgyzstan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-04 17:40:57|36.194,66.921",
-      "magnitude": 4.2,
-      "origin_time": "2026-12-04 17:40:57",
-      "latitude": 36.194,
-      "longitude": 66.921,
-      "depth_km": 112.0,
-      "region": "Afghanistan",
-      "location": "276km NW of Kabul , Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-04 01:08:46|27.615,92.620",
-      "magnitude": 2.5,
-      "origin_time": "2026-12-04 01:08:46",
-      "latitude": 27.615,
-      "longitude": 92.62,
-      "depth_km": 10.0,
-      "region": "Bichom, Arunachal Pradesh",
-      "location": "73km E of Tawang, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     }
   ]
