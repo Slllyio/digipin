@@ -1,7 +1,55 @@
 {
-  "generated_at_iso": "2026-12-19T01:59:09Z",
-  "count": 20,
+  "generated_at_iso": "2026-12-19T07:42:34Z",
+  "count": 19,
   "records": [
+    {
+      "id": "us7000u78j",
+      "magnitude": 5.7,
+      "origin_time_utc": "2026-12-19T06:03:01.622000+00:00",
+      "latitude": -5.059,
+      "longitude": 130.4188,
+      "depth_km": 10.0,
+      "place": "252 km SE of Masohi, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+      "tsunami": 0,
+      "significance": 500
+    },
+    {
+      "id": "us7000u78e",
+      "magnitude": 5.5,
+      "origin_time_utc": "2026-12-19T04:56:46.701000+00:00",
+      "latitude": 13.7809,
+      "longitude": -91.9133,
+      "depth_km": 35.0,
+      "place": "56 km S of Champerico, Guatemala",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
+      "tsunami": 0,
+      "significance": 468
+    },
+    {
+      "id": "us7000u78b",
+      "magnitude": 5.3,
+      "origin_time_utc": "2026-12-19T04:12:31.922000+00:00",
+      "latitude": 13.8943,
+      "longitude": -91.8242,
+      "depth_km": 35.0,
+      "place": "45 km SSE of Champerico, Guatemala",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
+      "tsunami": 0,
+      "significance": 434
+    },
+    {
+      "id": "us7000u789",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-19T04:00:35.529000+00:00",
+      "latitude": 16.9002,
+      "longitude": 95.6609,
+      "depth_km": 10.0,
+      "place": "16 km S of Nyaungdon, Burma (Myanmar)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789",
+      "tsunami": 0,
+      "significance": 326
+    },
     {
       "id": "us7000u77a",
       "magnitude": 4.9,
@@ -181,66 +229,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71l",
       "tsunami": 0,
       "significance": 369
-    },
-    {
-      "id": "us7000u6yx",
-      "magnitude": 5.9,
-      "origin_time_utc": "2026-12-18T07:06:48.168000+00:00",
-      "latitude": -9.4871,
-      "longitude": 121.3981,
-      "depth_km": 104.467,
-      "place": "76 km SSW of Ende, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
-      "tsunami": 0,
-      "significance": 536
-    },
-    {
-      "id": "us7000u6yw",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-18T06:52:10.377000+00:00",
-      "latitude": -24.3155,
-      "longitude": -179.9781,
-      "depth_km": 523.549,
-      "place": "south of the Fiji Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yw",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u6ye",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-18T04:21:35.403000+00:00",
-      "latitude": -10.2636,
-      "longitude": 161.043,
-      "depth_km": 59.617,
-      "place": "98 km WNW of Kirakira, Solomon Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ye",
-      "tsunami": 0,
-      "significance": 355
-    },
-    {
-      "id": "us7000u6ya",
-      "magnitude": 5.2,
-      "origin_time_utc": "2026-12-18T03:45:23.218000+00:00",
-      "latitude": 59.3649,
-      "longitude": 163.9563,
-      "depth_km": 10.0,
-      "place": "52 km ENE of Ossora, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya",
-      "tsunami": 0,
-      "significance": 416
-    },
-    {
-      "id": "us7000u6y7",
-      "magnitude": 5.2,
-      "origin_time_utc": "2026-12-18T03:11:21.365000+00:00",
-      "latitude": 59.425,
-      "longitude": 164.0558,
-      "depth_km": 10.0,
-      "place": "59 km ENE of Ossora, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7",
-      "tsunami": 0,
-      "significance": 416
     }
   ]
 }

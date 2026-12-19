@@ -1,7 +1,29 @@
 {
-  "generated_at_iso": "2026-12-19T01:58:47Z",
+  "generated_at_iso": "2026-12-19T07:42:41Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-19 09:31:07|17.374,95.855",
+      "magnitude": 4.7,
+      "origin_time": "2026-12-19 09:31:07",
+      "latitude": 17.374,
+      "longitude": 95.855,
+      "depth_km": 10.0,
+      "region": "Myanmar",
+      "location": "67km NNW of Rangoon, Myanmar",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-19 08:07:10|37.228,72.173",
+      "magnitude": 4.5,
+      "origin_time": "2026-12-19 08:07:10",
+      "latitude": 37.228,
+      "longitude": 72.173,
+      "depth_km": 195.0,
+      "region": "Tajikistan",
+      "location": "144km E of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-19 05:43:14|37.475,72.176",
       "magnitude": 3.6,
@@ -1628,28 +1650,6 @@
       "depth_km": 10.0,
       "region": "Bichom, Arunachal Pradesh",
       "location": "73km E of Tawang, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-03 16:17:42|25.776,92.306",
-      "magnitude": 2.8,
-      "origin_time": "2026-12-03 16:17:42",
-      "latitude": 25.776,
-      "longitude": 92.306,
-      "depth_km": 5.0,
-      "region": "West Karbi Anglong, Assam",
-      "location": "46km ENE of Shillong, Meghalaya, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-03 09:41:54|25.884,95.409",
-      "magnitude": 3.0,
-      "origin_time": "2026-12-03 09:41:54",
-      "latitude": 25.884,
-      "longitude": 95.409,
-      "depth_km": 118.0,
-      "region": "Myanmar",
-      "location": "101km ESE of Mokokchung, Nagaland, India",
       "review_status": "Reviewed"
     }
   ]
