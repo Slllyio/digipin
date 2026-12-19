@@ -1,7 +1,19 @@
 {
-  "generated_at_iso": "2026-12-19T17:55:40Z",
-  "count": 18,
+  "generated_at_iso": "2026-12-19T20:53:34Z",
+  "count": 16,
   "records": [
+    {
+      "id": "us7000u7b4",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-19T18:29:59.491000+00:00",
+      "latitude": -29.0162,
+      "longitude": -178.6966,
+      "depth_km": 213.822,
+      "place": "Kermadec Islands, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4",
+      "tsunami": 0,
+      "significance": 312
+    },
     {
       "id": "us7000u7af",
       "magnitude": 4.9,
@@ -179,42 +191,6 @@
       "depth_km": 10.0,
       "place": "123 km SW of Puerto Madero, Mexico",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u75j",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-18T20:02:02.834000+00:00",
-      "latitude": -7.3562,
-      "longitude": 105.42,
-      "depth_km": 18.312,
-      "place": "117 km SSW of Labuan, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75j",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u75e",
-      "magnitude": 5.5,
-      "origin_time_utc": "2026-12-18T19:42:55.695000+00:00",
-      "latitude": 0.7752,
-      "longitude": -26.5406,
-      "depth_km": 10.0,
-      "place": "central Mid-Atlantic Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
-      "tsunami": 0,
-      "significance": 465
-    },
-    {
-      "id": "us7000u74t",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-18T18:03:22.303000+00:00",
-      "latitude": 0.256,
-      "longitude": 121.9855,
-      "depth_km": 193.271,
-      "place": "123 km WSW of Gorontalo, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
       "tsunami": 0,
       "significance": 312
     }

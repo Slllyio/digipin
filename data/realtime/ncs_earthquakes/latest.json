@@ -1,7 +1,18 @@
 {
-  "generated_at_iso": "2026-12-19T17:55:26Z",
+  "generated_at_iso": "2026-12-19T20:53:38Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-20 02:10:05|28.272,93.991",
+      "magnitude": 3.1,
+      "origin_time": "2026-12-20 02:10:05",
+      "latitude": 28.272,
+      "longitude": 93.991,
+      "depth_km": 10.0,
+      "region": "Upper Subansiri, Arunachal Pradesh",
+      "location": "75km WNW of Basar, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-19 21:59:22|36.463,71.364",
       "magnitude": 3.5,
@@ -1639,17 +1650,6 @@
       "depth_km": 154.0,
       "region": "Afghanistan",
       "location": "75km SSE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-05 04:26:08|27.927,87.688",
-      "magnitude": 3.4,
-      "origin_time": "2026-12-05 04:26:08",
-      "latitude": 27.927,
-      "longitude": 87.688,
-      "depth_km": 5.0,
-      "region": "Tibet",
-      "location": "81km NW of Yuksom, Sikkim, India",
       "review_status": "Reviewed"
     }
   ]
