@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-19T13:36:56Z",
-  "count": 17,
+  "generated_at_iso": "2026-12-19T17:55:40Z",
+  "count": 18,
   "records": [
+    {
+      "id": "us7000u7af",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-19T14:43:33.467000+00:00",
+      "latitude": -18.1089,
+      "longitude": -177.9005,
+      "depth_km": 525.171,
+      "place": "294 km E of Levuka, Fiji",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7af",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u7ac",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-19T14:13:58.751000+00:00",
+      "latitude": 36.46,
+      "longitude": 70.8944,
+      "depth_km": 210.61,
+      "place": "45 km S of Jurm, Afghanistan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac",
+      "tsunami": 0,
+      "significance": 312
+    },
     {
       "id": "us7000u79f",
       "magnitude": 4.6,
@@ -72,7 +96,7 @@
       "place": "45 km SSE of Champerico, Guatemala",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
       "tsunami": 0,
-      "significance": 434
+      "significance": 435
     },
     {
       "id": "us7000u789",
@@ -159,11 +183,23 @@
       "significance": 312
     },
     {
+      "id": "us7000u75j",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-18T20:02:02.834000+00:00",
+      "latitude": -7.3562,
+      "longitude": 105.42,
+      "depth_km": 18.312,
+      "place": "117 km SSW of Labuan, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75j",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
       "id": "us7000u75e",
       "magnitude": 5.5,
-      "origin_time_utc": "2026-12-18T19:42:55.555000+00:00",
-      "latitude": 0.6797,
-      "longitude": -26.5235,
+      "origin_time_utc": "2026-12-18T19:42:55.695000+00:00",
+      "latitude": 0.7752,
+      "longitude": -26.5406,
       "depth_km": 10.0,
       "place": "central Mid-Atlantic Ridge",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
@@ -179,30 +215,6 @@
       "depth_km": 193.271,
       "place": "123 km WSW of Gorontalo, Indonesia",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u72r",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-18T14:24:18.411000+00:00",
-      "latitude": -23.8365,
-      "longitude": -67.1044,
-      "depth_km": 179.254,
-      "place": "90 km WNW of San Antonio de los Cobres, Argentina",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u72q",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-18T14:20:33.848000+00:00",
-      "latitude": 27.3048,
-      "longitude": 89.2048,
-      "depth_km": 10.0,
-      "place": "11 km SW of Ha, Bhutan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72q",
       "tsunami": 0,
       "significance": 312
     }

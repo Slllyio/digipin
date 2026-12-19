@@ -1,7 +1,51 @@
 {
-  "generated_at_iso": "2026-12-19T13:37:06Z",
+  "generated_at_iso": "2026-12-19T17:55:26Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-19 21:59:22|36.463,71.364",
+      "magnitude": 3.5,
+      "origin_time": "2026-12-19 21:59:22",
+      "latitude": 36.463,
+      "longitude": 71.364,
+      "depth_km": 151.0,
+      "region": "Afghanistan",
+      "location": "101km SE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-19 21:45:22|31.264,77.897",
+      "magnitude": 3.5,
+      "origin_time": "2026-12-19 21:45:22",
+      "latitude": 31.264,
+      "longitude": 77.897,
+      "depth_km": 10.0,
+      "region": "Shimla, Himachal Pradesh",
+      "location": "71km ENE of Shimla, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-19 19:43:57|36.359,70.944",
+      "magnitude": 4.8,
+      "origin_time": "2026-12-19 19:43:57",
+      "latitude": 36.359,
+      "longitude": 70.944,
+      "depth_km": 198.0,
+      "region": "Afghanistan",
+      "location": "89km SSE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-19 19:00:29|36.714,70.364",
+      "magnitude": 3.6,
+      "origin_time": "2026-12-19 19:00:29",
+      "latitude": 36.714,
+      "longitude": 70.364,
+      "depth_km": 183.0,
+      "region": "Afghanistan",
+      "location": "46km SSW of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-19 15:20:36|33.900,74.940",
       "magnitude": 2.4,
@@ -1606,50 +1650,6 @@
       "depth_km": 5.0,
       "region": "Tibet",
       "location": "81km NW of Yuksom, Sikkim, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-05 02:08:43|36.108,71.013",
-      "magnitude": 3.3,
-      "origin_time": "2026-12-05 02:08:43",
-      "latitude": 36.108,
-      "longitude": 71.013,
-      "depth_km": 10.0,
-      "region": "Afghanistan",
-      "location": "117km SSE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-04 23:51:07|23.846,93.006",
-      "magnitude": 3.3,
-      "origin_time": "2026-12-04 23:51:07",
-      "latitude": 23.846,
-      "longitude": 93.006,
-      "depth_km": 94.0,
-      "region": "Myanmar",
-      "location": "21km WSW of Ngopa, Mizoram, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-04 21:54:43|24.170,93.836",
-      "magnitude": 2.9,
-      "origin_time": "2026-12-04 21:54:43",
-      "latitude": 24.17,
-      "longitude": 93.836,
-      "depth_km": 56.0,
-      "region": "Chandel, Manipur",
-      "location": "37km S of Moirang, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-04 20:04:51|26.091,96.172",
-      "magnitude": 3.9,
-      "origin_time": "2026-12-04 20:04:51",
-      "latitude": 26.091,
-      "longitude": 96.172,
-      "depth_km": 85.0,
-      "region": "Myanmar",
-      "location": "167km E of Mokokchung, Nagaland, India",
       "review_status": "Reviewed"
     }
   ]
