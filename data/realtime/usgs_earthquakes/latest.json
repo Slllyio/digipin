@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-19T23:43:28Z",
-  "count": 14,
+  "generated_at_iso": "2026-12-20T02:25:42Z",
+  "count": 16,
   "records": [
+    {
+      "id": "us7000u7ci",
+      "magnitude": 5.8,
+      "origin_time_utc": "2026-12-20T01:00:18.662000+00:00",
+      "latitude": -60.9289,
+      "longitude": -23.2279,
+      "depth_km": 10.0,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ci",
+      "tsunami": 0,
+      "significance": 518
+    },
+    {
+      "id": "us7000u7cg",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-20T00:32:44.682000+00:00",
+      "latitude": 19.8674,
+      "longitude": -76.6138,
+      "depth_km": 10.0,
+      "place": "43 km S of Guisa, Cuba",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cg",
+      "tsunami": 0,
+      "significance": 355
+    },
     {
       "id": "us7000u7bx",
       "magnitude": 4.7,
@@ -36,7 +60,7 @@
       "place": "34 km ESE of Erciş, Turkey",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
       "tsunami": 0,
-      "significance": 653
+      "significance": 654
     },
     {
       "id": "us7000u7bi",
