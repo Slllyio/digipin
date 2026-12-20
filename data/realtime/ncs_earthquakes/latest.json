@@ -1,7 +1,18 @@
 {
-  "generated_at_iso": "2026-12-20T08:35:02Z",
+  "generated_at_iso": "2026-12-20T14:51:55Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-20 16:05:03|15.078,77.711",
+      "magnitude": 2.4,
+      "origin_time": "2026-12-20 16:05:03",
+      "latitude": 15.078,
+      "longitude": 77.711,
+      "depth_km": 5.0,
+      "region": "Ananthapuramu, Andhra Pradesh",
+      "location": "137km E of Hampi, Karnataka, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-20 11:11:06|30.726,78.305",
       "magnitude": 2.9,
@@ -1639,17 +1650,6 @@
       "depth_km": 15.0,
       "region": "Kokrajhar, Assam",
       "location": "104km N of Tura, Meghalaya, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-05 14:39:50|29.790,92.374",
-      "magnitude": 3.5,
-      "origin_time": "2026-12-05 14:39:50",
-      "latitude": 29.79,
-      "longitude": 92.374,
-      "depth_km": 15.0,
-      "region": "Tibet",
-      "location": "250km N of Tawang, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     }
   ]
