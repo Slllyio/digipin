@@ -1,7 +1,91 @@
 {
-  "generated_at_iso": "2026-12-20T02:25:42Z",
+  "generated_at_iso": "2026-12-20T08:35:19Z",
   "count": 16,
   "records": [
+    {
+      "id": "us7000u7e5",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-20T08:16:55.179000+00:00",
+      "latitude": 0.5122,
+      "longitude": 126.098,
+      "depth_km": 35.0,
+      "place": "146 km WSW of Ternate, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u7e2",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-20T08:01:10.839000+00:00",
+      "latitude": -36.1957,
+      "longitude": -100.3591,
+      "depth_km": 10.0,
+      "place": "southeast of Easter Island",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u7dn",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-20T05:48:14.452000+00:00",
+      "latitude": 12.4815,
+      "longitude": -87.1141,
+      "depth_km": 123.393,
+      "place": "6 km E of Corinto, Nicaragua",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dn",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u7df",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-20T04:49:09.350000+00:00",
+      "latitude": -5.3676,
+      "longitude": 130.3766,
+      "depth_km": 73.315,
+      "place": "264 km W of Tual, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7df",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u7db",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-20T04:03:16.056000+00:00",
+      "latitude": -31.17,
+      "longitude": 58.5184,
+      "depth_km": 10.0,
+      "place": "Southwest Indian Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7db",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us7000u7da",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-20T04:01:03.646000+00:00",
+      "latitude": -31.247,
+      "longitude": 58.4951,
+      "depth_km": 10.0,
+      "place": "Southwest Indian Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7da",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u7d7",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-20T03:54:51.634000+00:00",
+      "latitude": 32.0558,
+      "longitude": 48.2911,
+      "depth_km": 10.0,
+      "place": "15 km SSE of Shūsh, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d7",
+      "tsunami": 0,
+      "significance": 312
+    },
     {
       "id": "us7000u7ci",
       "magnitude": 5.8,
@@ -24,7 +108,7 @@
       "place": "43 km S of Guisa, Cuba",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cg",
       "tsunami": 0,
-      "significance": 355
+      "significance": 356
     },
     {
       "id": "us7000u7bx",
@@ -60,7 +144,7 @@
       "place": "34 km ESE of Erciş, Turkey",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
       "tsunami": 0,
-      "significance": 654
+      "significance": 655
     },
     {
       "id": "us7000u7bi",
@@ -109,90 +193,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac",
       "tsunami": 0,
       "significance": 312
-    },
-    {
-      "id": "us7000u79f",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-19T08:30:45.439000+00:00",
-      "latitude": 36.2756,
-      "longitude": 26.6955,
-      "depth_km": 127.872,
-      "place": "43 km SE of Astypálaia, Greece",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u79d",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-19T08:22:59.141000+00:00",
-      "latitude": -6.181,
-      "longitude": 151.5398,
-      "depth_km": 10.0,
-      "place": "170 km ESE of Kimbe, Papua New Guinea",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79d",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u78j",
-      "magnitude": 5.7,
-      "origin_time_utc": "2026-12-19T06:03:01.622000+00:00",
-      "latitude": -5.059,
-      "longitude": 130.4188,
-      "depth_km": 10.0,
-      "place": "252 km SE of Masohi, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
-      "tsunami": 0,
-      "significance": 500
-    },
-    {
-      "id": "us7000u78h",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-19T05:42:53.637000+00:00",
-      "latitude": 13.9482,
-      "longitude": -91.7017,
-      "depth_km": 35.0,
-      "place": "44 km SSE of Champerico, Guatemala",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78h",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u78e",
-      "magnitude": 5.5,
-      "origin_time_utc": "2026-12-19T04:56:46.701000+00:00",
-      "latitude": 13.7809,
-      "longitude": -91.9133,
-      "depth_km": 35.0,
-      "place": "56 km S of Champerico, Guatemala",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
-      "tsunami": 0,
-      "significance": 468
-    },
-    {
-      "id": "us7000u78b",
-      "magnitude": 5.3,
-      "origin_time_utc": "2026-12-19T04:12:31.922000+00:00",
-      "latitude": 13.8943,
-      "longitude": -91.8242,
-      "depth_km": 35.0,
-      "place": "45 km SSE of Champerico, Guatemala",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
-      "tsunami": 0,
-      "significance": 435
-    },
-    {
-      "id": "us7000u789",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-19T04:00:35.529000+00:00",
-      "latitude": 16.9002,
-      "longitude": 95.6609,
-      "depth_km": 10.0,
-      "place": "16 km S of Nyaungdon, Burma (Myanmar)",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789",
-      "tsunami": 0,
-      "significance": 326
     }
   ]
 }

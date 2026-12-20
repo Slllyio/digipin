@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-12-20T02:25:30Z",
+  "generated_at_iso": "2026-12-20T08:35:02Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-20 11:11:06|30.726,78.305",
+      "magnitude": 2.9,
+      "origin_time": "2026-12-20 11:11:06",
+      "latitude": 30.726,
+      "longitude": 78.305,
+      "depth_km": 8.0,
+      "region": "Uttarkashi, Uttarakhand",
+      "location": "12km W of Uttarkashi, Uttarakhand, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-20 09:38:19|22.291,97.368",
+      "magnitude": 3.8,
+      "origin_time": "2026-12-20 09:38:19",
+      "latitude": 22.291,
+      "longitude": 97.368,
+      "depth_km": 20.0,
+      "region": "Myanmar",
+      "location": "127km NNE of Lawksawk, Myanmar",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-20 06:28:01|25.441,95.274",
+      "magnitude": 3.3,
+      "origin_time": "2026-12-20 06:28:01",
+      "latitude": 25.441,
+      "longitude": 95.274,
+      "depth_km": 92.0,
+      "region": "Myanmar",
+      "location": "92km ENE of Shirui, Manipur, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-20 05:32:37|36.290,71.087",
       "magnitude": 3.2,
@@ -1617,39 +1650,6 @@
       "depth_km": 15.0,
       "region": "Tibet",
       "location": "250km N of Tawang, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-05 14:08:41|29.423,92.333",
-      "magnitude": 4.0,
-      "origin_time": "2026-12-05 14:08:41",
-      "latitude": 29.423,
-      "longitude": 92.333,
-      "depth_km": 15.0,
-      "region": "Tibet",
-      "location": "210km NNE of Tawang, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-05 12:52:14|16.750,80.667",
-      "magnitude": 3.6,
-      "origin_time": "2026-12-05 12:52:14",
-      "latitude": 16.75,
-      "longitude": 80.667,
-      "depth_km": 5.0,
-      "region": "NTR, Andhra Pradesh",
-      "location": "55km NNE of Guntur, Andhra Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-05 07:31:34|30.164,92.406",
-      "magnitude": 4.1,
-      "origin_time": "2026-12-05 07:31:34",
-      "latitude": 30.164,
-      "longitude": 92.406,
-      "depth_km": 10.0,
-      "region": "Tibet",
-      "location": "292km N of Tawang, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     }
   ]
