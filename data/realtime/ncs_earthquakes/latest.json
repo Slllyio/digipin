@@ -1,7 +1,51 @@
 {
-  "generated_at_iso": "2026-12-20T19:02:33Z",
+  "generated_at_iso": "2026-12-20T22:22:44Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-21 00:52:42|23.245,93.988",
+      "magnitude": 3.7,
+      "origin_time": "2026-12-21 00:52:42",
+      "latitude": 23.245,
+      "longitude": 93.988,
+      "depth_km": 80.0,
+      "region": "Myanmar",
+      "location": "71km ESE of Champhai, Mizoram, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-21 00:45:23|36.317,71.212",
+      "magnitude": 3.9,
+      "origin_time": "2026-12-21 00:45:23",
+      "latitude": 36.317,
+      "longitude": 71.212,
+      "depth_km": 90.0,
+      "region": "Afghanistan",
+      "location": "105km SE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-20 23:15:52|24.870,93.517",
+      "magnitude": 3.3,
+      "origin_time": "2026-12-20 23:15:52",
+      "latitude": 24.87,
+      "longitude": 93.517,
+      "depth_km": 10.0,
+      "region": "Tamenglong, Manipur",
+      "location": "36km NW of Bishnupur, Manipur, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-20 23:03:18|31.294,76.949",
+      "magnitude": 2.6,
+      "origin_time": "2026-12-20 23:03:18",
+      "latitude": 31.294,
+      "longitude": 76.949,
+      "depth_km": 5.0,
+      "region": "Solan, Himachal Pradesh",
+      "location": "30km NW of Shimla, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-20 20:07:39|27.354,89.637",
       "magnitude": 2.2,
@@ -1606,50 +1650,6 @@
       "depth_km": 65.0,
       "region": "Afghanistan",
       "location": "98km SE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-06 04:25:02|26.241,96.043",
-      "magnitude": 4.0,
-      "origin_time": "2026-12-06 04:25:02",
-      "latitude": 26.241,
-      "longitude": 96.043,
-      "depth_km": 7.0,
-      "region": "Myanmar",
-      "location": "152km E of Mokokchung, Nagaland, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-06 00:09:43|36.660,71.294",
-      "magnitude": 4.2,
-      "origin_time": "2026-12-06 00:09:43",
-      "latitude": 36.66,
-      "longitude": 71.294,
-      "depth_km": 161.0,
-      "region": "Afghanistan",
-      "location": "82km SE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-05 21:36:47|29.187,93.900",
-      "magnitude": 3.4,
-      "origin_time": "2026-12-05 21:36:47",
-      "latitude": 29.187,
-      "longitude": 93.9,
-      "depth_km": 10.0,
-      "region": "Tibet",
-      "location": "154km NNW of Basar, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-05 20:34:01|37.169,71.634",
-      "magnitude": 3.7,
-      "origin_time": "2026-12-05 20:34:01",
-      "latitude": 37.169,
-      "longitude": 71.634,
-      "depth_km": 128.0,
-      "region": "Tajikistan",
-      "location": "96km E of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]

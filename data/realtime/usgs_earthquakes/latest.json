@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-20T19:02:32Z",
-  "count": 17,
+  "generated_at_iso": "2026-12-20T22:22:41Z",
+  "count": 15,
   "records": [
+    {
+      "id": "us7000u7fm",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-20T14:41:03.591000+00:00",
+      "latitude": -23.2648,
+      "longitude": -66.6695,
+      "depth_km": 203.268,
+      "place": "101 km W of El Aguilar, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fm",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u7fl",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-20T14:37:03.001000+00:00",
+      "latitude": 28.2863,
+      "longitude": 57.2327,
+      "depth_km": 10.0,
+      "place": "117 km SSE of Kūh Sefīd, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl",
+      "tsunami": 0,
+      "significance": 326
+    },
     {
       "id": "us7000u7f6",
       "magnitude": 5.2,
@@ -157,54 +181,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cg",
       "tsunami": 0,
       "significance": 356
-    },
-    {
-      "id": "us7000u7bx",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-19T22:17:53.262000+00:00",
-      "latitude": -18.1242,
-      "longitude": 167.9554,
-      "depth_km": 35.0,
-      "place": "57 km SW of Port-Vila, Vanuatu",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bx",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us7000u7bu",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-19T21:56:15.341000+00:00",
-      "latitude": -11.6288,
-      "longitude": 166.0975,
-      "depth_km": 74.967,
-      "place": "105 km SSE of Lata, Solomon Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bu",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u7bn",
-      "magnitude": 5.8,
-      "origin_time_utc": "2026-12-19T21:36:22.332000+00:00",
-      "latitude": 38.91,
-      "longitude": 43.7259,
-      "depth_km": 10.0,
-      "place": "34 km ESE of Erciş, Turkey",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
-      "tsunami": 0,
-      "significance": 656
-    },
-    {
-      "id": "us7000u7bi",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-19T20:53:19.061000+00:00",
-      "latitude": 49.1678,
-      "longitude": 155.1675,
-      "depth_km": 61.97,
-      "place": "181 km SSW of Severo-Kuril’sk, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi",
-      "tsunami": 0,
-      "significance": 340
     }
   ]
 }
