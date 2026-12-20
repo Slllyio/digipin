@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-20T14:51:53Z",
-  "count": 18,
+  "generated_at_iso": "2026-12-20T19:02:32Z",
+  "count": 17,
   "records": [
     {
       "id": "us7000u7f6",
@@ -192,7 +192,7 @@
       "place": "34 km ESE of Erciş, Turkey",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
       "tsunami": 0,
-      "significance": 655
+      "significance": 656
     },
     {
       "id": "us7000u7bi",
@@ -205,18 +205,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi",
       "tsunami": 0,
       "significance": 340
-    },
-    {
-      "id": "us7000u7b4",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-19T18:29:59.491000+00:00",
-      "latitude": -29.0162,
-      "longitude": -178.6966,
-      "depth_km": 213.822,
-      "place": "Kermadec Islands, New Zealand",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4",
-      "tsunami": 0,
-      "significance": 312
     }
   ]
 }

@@ -1,7 +1,18 @@
 {
-  "generated_at_iso": "2026-12-20T14:51:55Z",
+  "generated_at_iso": "2026-12-20T19:02:33Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-20 20:07:39|27.354,89.637",
+      "magnitude": 2.2,
+      "origin_time": "2026-12-20 20:07:39",
+      "latitude": 27.354,
+      "longitude": 89.637,
+      "depth_km": 10.0,
+      "region": "Bhutan",
+      "location": "13km S of Thimphu, Bhutan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-20 16:05:03|15.078,77.711",
       "magnitude": 2.4,
@@ -1639,17 +1650,6 @@
       "depth_km": 128.0,
       "region": "Tajikistan",
       "location": "96km E of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-05 15:02:47|26.440,90.024",
-      "magnitude": 3.0,
-      "origin_time": "2026-12-05 15:02:47",
-      "latitude": 26.44,
-      "longitude": 90.024,
-      "depth_km": 15.0,
-      "region": "Kokrajhar, Assam",
-      "location": "104km N of Tura, Meghalaya, India",
       "review_status": "Reviewed"
     }
   ]
