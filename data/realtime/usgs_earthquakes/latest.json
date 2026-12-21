@@ -1,7 +1,43 @@
 {
-  "generated_at_iso": "2026-12-21T17:15:35Z",
-  "count": 8,
+  "generated_at_iso": "2026-12-21T23:44:21Z",
+  "count": 11,
   "records": [
+    {
+      "id": "us7000u7qu",
+      "magnitude": 5.5,
+      "origin_time_utc": "2026-12-21T20:47:04.311000+00:00",
+      "latitude": 52.2169,
+      "longitude": -174.9995,
+      "depth_km": 118.503,
+      "place": "54 km W of Atka, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
+      "tsunami": 1,
+      "significance": 465
+    },
+    {
+      "id": "us7000u7pn",
+      "magnitude": 5.1,
+      "origin_time_utc": "2026-12-21T18:55:31.717000+00:00",
+      "latitude": 29.1149,
+      "longitude": 141.4622,
+      "depth_km": 54.115,
+      "place": "Izu Islands, Japan region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn",
+      "tsunami": 0,
+      "significance": 400
+    },
+    {
+      "id": "us7000u7nf",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-21T16:56:42.307000+00:00",
+      "latitude": -9.4352,
+      "longitude": 112.8761,
+      "depth_km": 35.0,
+      "place": "136 km S of Dampit, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf",
+      "tsunami": 0,
+      "significance": 326
+    },
     {
       "id": "us7000u7n8",
       "magnitude": 4.9,
@@ -48,7 +84,7 @@
       "place": "8 km NE of La Cocha, Argentina",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb",
       "tsunami": 0,
-      "significance": 385
+      "significance": 386
     },
     {
       "id": "us7000u7k7",
