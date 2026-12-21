@@ -1,15 +1,39 @@
 {
-  "generated_at_iso": "2026-12-21T01:28:27Z",
-  "count": 14,
+  "generated_at_iso": "2026-12-21T07:45:10Z",
+  "count": 11,
   "records": [
+    {
+      "id": "us7000u7j0",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-21T04:11:00.728000+00:00",
+      "latitude": -7.2934,
+      "longitude": 147.6117,
+      "depth_km": 46.888,
+      "place": "85 km SSW of Finschhafen, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7j0",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u7ir",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-21T01:48:45.915000+00:00",
+      "latitude": -17.842,
+      "longitude": -174.9116,
+      "depth_km": 205.106,
+      "place": "132 km NW of Neiafu, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ir",
+      "tsunami": 0,
+      "significance": 369
+    },
     {
       "id": "us7000u7ic",
       "magnitude": 4.8,
-      "origin_time_utc": "2026-12-21T00:06:19.993000+00:00",
-      "latitude": -0.1152,
-      "longitude": -92.0143,
+      "origin_time_utc": "2026-12-21T00:06:19.742000+00:00",
+      "latitude": -0.0743,
+      "longitude": -92.0008,
       "depth_km": 10.0,
-      "place": "149 km NW of Puerto Villamil, Ecuador",
+      "place": "150 km NW of Puerto Villamil, Ecuador",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic",
       "tsunami": 0,
       "significance": 354
@@ -109,66 +133,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2",
       "tsunami": 0,
       "significance": 369
-    },
-    {
-      "id": "us7000u7dn",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-20T05:48:14.452000+00:00",
-      "latitude": 12.4815,
-      "longitude": -87.1141,
-      "depth_km": 123.393,
-      "place": "6 km E of Corinto, Nicaragua",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dn",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us7000u7df",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-20T04:49:09.350000+00:00",
-      "latitude": -5.3676,
-      "longitude": 130.3766,
-      "depth_km": 73.315,
-      "place": "264 km W of Tual, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7df",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u7db",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-20T04:03:16.056000+00:00",
-      "latitude": -31.17,
-      "longitude": 58.5184,
-      "depth_km": 10.0,
-      "place": "Southwest Indian Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7db",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us7000u7da",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-20T04:01:03.646000+00:00",
-      "latitude": -31.247,
-      "longitude": 58.4951,
-      "depth_km": 10.0,
-      "place": "Southwest Indian Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7da",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us7000u7d7",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-20T03:54:51.634000+00:00",
-      "latitude": 32.0558,
-      "longitude": 48.2911,
-      "depth_km": 10.0,
-      "place": "15 km SSE of Shūsh, Iran",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d7",
-      "tsunami": 0,
-      "significance": 312
     }
   ]
 }
