@@ -1,7 +1,51 @@
 {
-  "generated_at_iso": "2026-12-21T07:45:15Z",
+  "generated_at_iso": "2026-12-21T17:15:35Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-21 20:59:58|30.056,92.339",
+      "magnitude": 4.0,
+      "origin_time": "2026-12-21 20:59:58",
+      "latitude": 30.056,
+      "longitude": 92.339,
+      "depth_km": 10.0,
+      "region": "Tibet",
+      "location": "279km N of Tawang, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-21 20:48:59|17.422,93.893",
+      "magnitude": 4.1,
+      "origin_time": "2026-12-21 20:48:59",
+      "latitude": 17.422,
+      "longitude": 93.893,
+      "depth_km": 30.0,
+      "region": "Bay of Bengal",
+      "location": "250km WNW of Yangon, Myanmar",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-21 20:48:09|36.501,71.080",
+      "magnitude": 3.7,
+      "origin_time": "2026-12-21 20:48:09",
+      "latitude": 36.501,
+      "longitude": 71.08,
+      "depth_km": 144.0,
+      "region": "Afghanistan",
+      "location": "81km SE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-21 17:11:50|25.898,90.359",
+      "magnitude": 3.0,
+      "origin_time": "2026-12-21 17:11:50",
+      "latitude": 25.898,
+      "longitude": 90.359,
+      "depth_km": 10.0,
+      "region": "West Garo Hills, Meghalaya",
+      "location": "45km NNE of Tura, Meghalaya, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-21 12:05:24|36.088,70.977",
       "magnitude": 4.2,
@@ -1606,50 +1650,6 @@
       "depth_km": 5.0,
       "region": "Satara, Maharashtra",
       "location": "84km NW of Kolhapur, Maharashtra, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-06 19:50:57|25.299,94.082",
-      "magnitude": 2.8,
-      "origin_time": "2026-12-06 19:50:57",
-      "latitude": 25.299,
-      "longitude": 94.082,
-      "depth_km": 37.0,
-      "region": "Senapati, Manipur",
-      "location": "38km WNW of Shirui, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-06 18:24:50|23.362,93.962",
-      "magnitude": 3.7,
-      "origin_time": "2026-12-06 18:24:50",
-      "latitude": 23.362,
-      "longitude": 93.962,
-      "depth_km": 128.0,
-      "region": "Myanmar",
-      "location": "65km E of Champhai, Mizoram, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-06 17:18:53|26.539,89.340",
-      "magnitude": 3.5,
-      "origin_time": "2026-12-06 17:18:53",
-      "latitude": 26.539,
-      "longitude": 89.34,
-      "depth_km": 7.0,
-      "region": "Alipurduar, West Bengal",
-      "location": "96km ESE of Siliguri, West Bengal, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-06 14:31:42|26.264,96.358",
-      "magnitude": 3.6,
-      "origin_time": "2026-12-06 14:31:42",
-      "latitude": 26.264,
-      "longitude": 96.358,
-      "depth_km": 139.0,
-      "region": "Myanmar",
-      "location": "166km S of Changlang, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     }
   ]

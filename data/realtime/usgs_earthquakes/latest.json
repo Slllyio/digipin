@@ -1,7 +1,67 @@
 {
-  "generated_at_iso": "2026-12-21T07:45:10Z",
-  "count": 11,
+  "generated_at_iso": "2026-12-21T17:15:35Z",
+  "count": 8,
   "records": [
+    {
+      "id": "us7000u7n8",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-21T16:53:05.186000+00:00",
+      "latitude": -11.1023,
+      "longitude": 34.3729,
+      "depth_km": 10.0,
+      "place": "28 km W of Liuli, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u7lr",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-21T13:15:54.068000+00:00",
+      "latitude": 38.9596,
+      "longitude": 141.9074,
+      "depth_km": 56.682,
+      "place": "20 km SE of Ōfunato, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lr",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u7lg",
+      "magnitude": 5.3,
+      "origin_time_utc": "2026-12-21T12:40:37.432000+00:00",
+      "latitude": 38.866,
+      "longitude": 43.6766,
+      "depth_km": 10.0,
+      "place": "32 km ESE of Erciş, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg",
+      "tsunami": 0,
+      "significance": 432
+    },
+    {
+      "id": "us7000u7kb",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-21T07:23:11.957000+00:00",
+      "latitude": -27.7143,
+      "longitude": -65.5325,
+      "depth_km": 10.0,
+      "place": "8 km NE of La Cocha, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us7000u7k7",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-21T06:54:06.166000+00:00",
+      "latitude": 36.1702,
+      "longitude": 140.5808,
+      "depth_km": 40.166,
+      "place": "15 km S of Ōarai, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k7",
+      "tsunami": 0,
+      "significance": 326
+    },
     {
       "id": "us7000u7j0",
       "magnitude": 4.5,
@@ -37,102 +97,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic",
       "tsunami": 0,
       "significance": 354
-    },
-    {
-      "id": "us7000u7fm",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-20T14:41:03.591000+00:00",
-      "latitude": -23.2648,
-      "longitude": -66.6695,
-      "depth_km": 203.268,
-      "place": "101 km W of El Aguilar, Argentina",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fm",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u7fl",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-20T14:37:03.001000+00:00",
-      "latitude": 28.2863,
-      "longitude": 57.2327,
-      "depth_km": 10.0,
-      "place": "117 km SSE of Kūh Sefīd, Iran",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u7f6",
-      "magnitude": 5.2,
-      "origin_time_utc": "2026-12-20T13:09:25.881000+00:00",
-      "latitude": -17.6194,
-      "longitude": -172.5998,
-      "depth_km": 10.0,
-      "place": "185 km NE of Neiafu, Tonga",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f6",
-      "tsunami": 0,
-      "significance": 416
-    },
-    {
-      "id": "us7000u7ep",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-20T10:40:22.785000+00:00",
-      "latitude": -5.2479,
-      "longitude": 146.3345,
-      "depth_km": 143.923,
-      "place": "60 km E of Madang, Papua New Guinea",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ep",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us7000u7eh",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-20T09:44:15.524000+00:00",
-      "latitude": -43.9571,
-      "longitude": -16.2558,
-      "depth_km": 10.0,
-      "place": "southern Mid-Atlantic Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7eh",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us7000u7ea",
-      "magnitude": 5.4,
-      "origin_time_utc": "2026-12-20T08:56:45.246000+00:00",
-      "latitude": 45.951,
-      "longitude": -27.619,
-      "depth_km": 10.0,
-      "place": "northern Mid-Atlantic Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ea",
-      "tsunami": 0,
-      "significance": 449
-    },
-    {
-      "id": "us7000u7e5",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-20T08:16:55.179000+00:00",
-      "latitude": 0.5122,
-      "longitude": 126.098,
-      "depth_km": 35.0,
-      "place": "146 km WSW of Ternate, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us7000u7e2",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-20T08:01:10.839000+00:00",
-      "latitude": -36.1957,
-      "longitude": -100.3591,
-      "depth_km": 10.0,
-      "place": "southeast of Easter Island",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2",
-      "tsunami": 0,
-      "significance": 369
     }
   ]
 }
