@@ -1,7 +1,19 @@
 {
-  "generated_at_iso": "2026-12-20T22:22:41Z",
-  "count": 15,
+  "generated_at_iso": "2026-12-21T01:28:27Z",
+  "count": 14,
   "records": [
+    {
+      "id": "us7000u7ic",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-21T00:06:19.993000+00:00",
+      "latitude": -0.1152,
+      "longitude": -92.0143,
+      "depth_km": 10.0,
+      "place": "149 km NW of Puerto Villamil, Ecuador",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic",
+      "tsunami": 0,
+      "significance": 354
+    },
     {
       "id": "us7000u7fm",
       "magnitude": 4.5,
@@ -157,30 +169,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d7",
       "tsunami": 0,
       "significance": 312
-    },
-    {
-      "id": "us7000u7ci",
-      "magnitude": 5.8,
-      "origin_time_utc": "2026-12-20T01:00:18.662000+00:00",
-      "latitude": -60.9289,
-      "longitude": -23.2279,
-      "depth_km": 10.0,
-      "place": "South Sandwich Islands region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ci",
-      "tsunami": 0,
-      "significance": 518
-    },
-    {
-      "id": "us7000u7cg",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-20T00:32:44.682000+00:00",
-      "latitude": 19.8674,
-      "longitude": -76.6138,
-      "depth_km": 10.0,
-      "place": "43 km S of Guisa, Cuba",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cg",
-      "tsunami": 0,
-      "significance": 356
     }
   ]
 }
