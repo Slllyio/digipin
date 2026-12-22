@@ -1,7 +1,51 @@
 {
-  "generated_at_iso": "2026-12-21T23:44:25Z",
+  "generated_at_iso": "2026-12-22T04:19:35Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-22 09:32:03|37.924,75.406",
+      "magnitude": 4.4,
+      "origin_time": "2026-12-22 09:32:03",
+      "latitude": 37.924,
+      "longitude": 75.406,
+      "depth_km": 119.0,
+      "region": "Xinjiang",
+      "location": "380km N of Kargil, Laddakh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-22 07:20:21|12.926,75.550",
+      "magnitude": 4.0,
+      "origin_time": "2026-12-22 07:20:21",
+      "latitude": 12.926,
+      "longitude": 75.55,
+      "depth_km": 5.0,
+      "region": "Dakshina Kannada, Karnataka",
+      "location": "75km E of Mangalore, Karnataka, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-22 06:20:58|36.411,70.186",
+      "magnitude": 3.7,
+      "origin_time": "2026-12-22 06:20:58",
+      "latitude": 36.411,
+      "longitude": 70.186,
+      "depth_km": 14.0,
+      "region": "Afghanistan",
+      "location": "83km SSW of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-22 05:43:26|31.587,93.658",
+      "magnitude": 4.1,
+      "origin_time": "2026-12-22 05:43:26",
+      "latitude": 31.587,
+      "longitude": 93.658,
+      "depth_km": 230.0,
+      "region": "Tibet",
+      "location": "413km NNW of Basar, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-21 20:59:58|30.056,92.339",
       "magnitude": 4.0,
@@ -1606,50 +1650,6 @@
       "depth_km": 10.0,
       "region": "Tibet",
       "location": "86km NE of Tawang, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-07 00:54:05|28.163,92.582",
-      "magnitude": 3.1,
-      "origin_time": "2026-12-07 00:54:05",
-      "latitude": 28.163,
-      "longitude": 92.582,
-      "depth_km": 10.0,
-      "region": "Tibet",
-      "location": "95km NE of Tawang, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-06 23:50:01|36.563,70.988",
-      "magnitude": 3.7,
-      "origin_time": "2026-12-06 23:50:01",
-      "latitude": 36.563,
-      "longitude": 70.988,
-      "depth_km": 195.0,
-      "region": "Afghanistan",
-      "location": "71km SE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-06 22:07:20|38.477,69.642",
-      "magnitude": 4.0,
-      "origin_time": "2026-12-06 22:07:20",
-      "latitude": 38.477,
-      "longitude": 69.642,
-      "depth_km": 42.0,
-      "region": "Tajikistan",
-      "location": "75km E of Dushanbe, Tajikistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-06 20:43:22|17.327,73.791",
-      "magnitude": 2.6,
-      "origin_time": "2026-12-06 20:43:22",
-      "latitude": 17.327,
-      "longitude": 73.791,
-      "depth_km": 5.0,
-      "region": "Satara, Maharashtra",
-      "location": "84km NW of Kolhapur, Maharashtra, India",
       "review_status": "Reviewed"
     }
   ]

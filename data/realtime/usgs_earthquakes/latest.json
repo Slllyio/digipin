@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-21T23:44:21Z",
-  "count": 11,
+  "generated_at_iso": "2026-12-22T04:19:33Z",
+  "count": 10,
   "records": [
+    {
+      "id": "us7000u7u1",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-22T03:46:50.062000+00:00",
+      "latitude": -18.7536,
+      "longitude": -173.463,
+      "depth_km": 10.0,
+      "place": "56 km ESE of Neiafu, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u1",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us7000u7tf",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-22T01:16:19.029000+00:00",
+      "latitude": 51.8132,
+      "longitude": 160.2466,
+      "depth_km": 23.278,
+      "place": "176 km SE of Vilyuchinsk, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tf",
+      "tsunami": 0,
+      "significance": 369
+    },
     {
       "id": "us7000u7qu",
       "magnitude": 5.5,
@@ -97,42 +121,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k7",
       "tsunami": 0,
       "significance": 326
-    },
-    {
-      "id": "us7000u7j0",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-21T04:11:00.728000+00:00",
-      "latitude": -7.2934,
-      "longitude": 147.6117,
-      "depth_km": 46.888,
-      "place": "85 km SSW of Finschhafen, Papua New Guinea",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7j0",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u7ir",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-21T01:48:45.915000+00:00",
-      "latitude": -17.842,
-      "longitude": -174.9116,
-      "depth_km": 205.106,
-      "place": "132 km NW of Neiafu, Tonga",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ir",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us7000u7ic",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-21T00:06:19.742000+00:00",
-      "latitude": -0.0743,
-      "longitude": -92.0008,
-      "depth_km": 10.0,
-      "place": "150 km NW of Puerto Villamil, Ecuador",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic",
-      "tsunami": 0,
-      "significance": 354
     }
   ]
 }
