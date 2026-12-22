@@ -1,7 +1,67 @@
 {
-  "generated_at_iso": "2026-12-22T11:57:07Z",
-  "count": 11,
+  "generated_at_iso": "2026-12-22T18:55:17Z",
+  "count": 12,
   "records": [
+    {
+      "id": "us7000u7xj",
+      "magnitude": 5.4,
+      "origin_time_utc": "2026-12-22T17:43:31.332000+00:00",
+      "latitude": 64.6137,
+      "longitude": -17.7905,
+      "depth_km": 10.0,
+      "place": "120 km S of Akureyri, Iceland",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
+      "tsunami": 0,
+      "significance": 449
+    },
+    {
+      "id": "us7000u7x8",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-22T16:37:59.594000+00:00",
+      "latitude": -1.3491,
+      "longitude": 67.6018,
+      "depth_km": 10.0,
+      "place": "Carlsberg Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u7x6",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-22T16:32:35.699000+00:00",
+      "latitude": 37.0406,
+      "longitude": -3.8537,
+      "depth_km": 7.412,
+      "place": "2 km WNW of Agrón, Spain",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
+      "tsunami": 0,
+      "significance": 358
+    },
+    {
+      "id": "us7000u7w9",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-22T15:00:29.682000+00:00",
+      "latitude": -6.5535,
+      "longitude": 149.3026,
+      "depth_km": 68.056,
+      "place": "46 km SW of Kandrian, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7w9",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u7vj",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-22T11:33:18.465000+00:00",
+      "latitude": 55.5117,
+      "longitude": 165.4691,
+      "depth_km": 10.0,
+      "place": "203 km ESE of Ust’-Kamchatsk Staryy, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vj",
+      "tsunami": 0,
+      "significance": 312
+    },
     {
       "id": "us7000u7v7",
       "magnitude": 5.0,
@@ -85,54 +145,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn",
       "tsunami": 0,
       "significance": 400
-    },
-    {
-      "id": "us7000u7nf",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-21T16:56:42.307000+00:00",
-      "latitude": -9.4352,
-      "longitude": 112.8761,
-      "depth_km": 35.0,
-      "place": "136 km S of Dampit, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u7n8",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-21T16:53:05.186000+00:00",
-      "latitude": -11.1023,
-      "longitude": 34.3729,
-      "depth_km": 10.0,
-      "place": "28 km W of Liuli, Tanzania",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us7000u7lr",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-21T13:15:54.068000+00:00",
-      "latitude": 38.9596,
-      "longitude": 141.9074,
-      "depth_km": 56.682,
-      "place": "20 km SE of Ōfunato, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lr",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u7lg",
-      "magnitude": 5.3,
-      "origin_time_utc": "2026-12-21T12:40:37.432000+00:00",
-      "latitude": 38.866,
-      "longitude": 43.6766,
-      "depth_km": 10.0,
-      "place": "32 km ESE of Erciş, Turkey",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg",
-      "tsunami": 0,
-      "significance": 432
     }
   ]
 }

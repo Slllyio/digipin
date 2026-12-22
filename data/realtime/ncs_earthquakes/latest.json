@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-12-22T11:57:17Z",
+  "generated_at_iso": "2026-12-22T18:55:18Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-22 21:56:12|36.492,69.665",
+      "magnitude": 3.8,
+      "origin_time": "2026-12-22 21:56:12",
+      "latitude": 36.492,
+      "longitude": 69.665,
+      "depth_km": 25.0,
+      "region": "Afghanistan",
+      "location": "103km SW of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-22 21:20:00|37.135,71.918",
+      "magnitude": 3.8,
+      "origin_time": "2026-12-22 21:20:00",
+      "latitude": 37.135,
+      "longitude": 71.918,
+      "depth_km": 180.0,
+      "region": "Tajikistan",
+      "location": "121km E of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-22 18:17:15|13.698,92.492",
+      "magnitude": 4.2,
+      "origin_time": "2026-12-22 18:17:15",
+      "latitude": 13.698,
+      "longitude": 92.492,
+      "depth_km": 10.0,
+      "region": "Bay of Bengal",
+      "location": "71km NW of Diglipur, Andaman and Nicobar island, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-22 14:43:39|26.311,95.710",
       "magnitude": 3.9,
@@ -1617,39 +1650,6 @@
       "depth_km": 93.0,
       "region": "Afghanistan",
       "location": "80km S of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-07 12:15:44|33.333,76.646",
-      "magnitude": 2.8,
-      "origin_time": "2026-12-07 12:15:44",
-      "latitude": 33.333,
-      "longitude": 76.646,
-      "depth_km": 5.0,
-      "region": "Kishtwar,  Jammu and Kashmir",
-      "location": "109km SSW of Alchi(Leh),Ladakh,India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-07 09:02:37|34.240,79.264",
-      "magnitude": 3.7,
-      "origin_time": "2026-12-07 09:02:37",
-      "latitude": 34.24,
-      "longitude": 79.264,
-      "depth_km": 10.0,
-      "region": "Leh, Ladakh",
-      "location": "155km E of Leh, Laddakh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-07 07:08:22|37.460,72.116",
-      "magnitude": 3.5,
-      "origin_time": "2026-12-07 07:08:22",
-      "latitude": 37.46,
-      "longitude": 72.116,
-      "depth_km": 212.0,
-      "region": "Tajikistan",
-      "location": "144km ENE of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]
