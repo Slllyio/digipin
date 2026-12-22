@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-22T18:55:17Z",
-  "count": 12,
+  "generated_at_iso": "2026-12-22T23:39:47Z",
+  "count": 13,
   "records": [
+    {
+      "id": "us7000u7y7",
+      "magnitude": 5.2,
+      "origin_time_utc": "2026-12-22T20:21:08.767000+00:00",
+      "latitude": -17.2391,
+      "longitude": -172.1082,
+      "depth_km": 10.0,
+      "place": "229 km SE of Hihifo, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7",
+      "tsunami": 0,
+      "significance": 416
+    },
+    {
+      "id": "us7000u7y1",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-22T19:55:01.062000+00:00",
+      "latitude": 3.902,
+      "longitude": -78.6952,
+      "depth_km": 10.0,
+      "place": "152 km WSW of Santa Genoveva de Docordó, Colombia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1",
+      "tsunami": 0,
+      "significance": 340
+    },
     {
       "id": "us7000u7xj",
       "magnitude": 5.4,
@@ -36,7 +60,7 @@
       "place": "2 km WNW of Agrón, Spain",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
       "tsunami": 0,
-      "significance": 358
+      "significance": 367
     },
     {
       "id": "us7000u7w9",
@@ -123,28 +147,16 @@
       "significance": 369
     },
     {
-      "id": "us7000u7qu",
-      "magnitude": 5.5,
-      "origin_time_utc": "2026-12-21T20:47:04.311000+00:00",
-      "latitude": 52.2169,
-      "longitude": -174.9995,
-      "depth_km": 118.503,
-      "place": "54 km W of Atka, Alaska",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
-      "tsunami": 1,
-      "significance": 465
-    },
-    {
-      "id": "us7000u7pn",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-12-21T18:55:31.717000+00:00",
-      "latitude": 29.1149,
-      "longitude": 141.4622,
-      "depth_km": 54.115,
-      "place": "Izu Islands, Japan region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn",
+      "id": "us7000u7t6",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-22T00:13:16.262000+00:00",
+      "latitude": 32.3849,
+      "longitude": 93.6104,
+      "depth_km": 10.0,
+      "place": "178 km NE of Nagqu, China",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7t6",
       "tsunami": 0,
-      "significance": 400
+      "significance": 312
     }
   ]
 }
