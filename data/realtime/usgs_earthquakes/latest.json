@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-22T04:19:33Z",
-  "count": 10,
+  "generated_at_iso": "2026-12-22T11:57:07Z",
+  "count": 11,
   "records": [
+    {
+      "id": "us7000u7v7",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-22T09:30:13.456000+00:00",
+      "latitude": -6.0516,
+      "longitude": 104.4741,
+      "depth_km": 30.82,
+      "place": "111 km SW of Bandar Lampung, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v7",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us7000u7uc",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-22T05:42:50.246000+00:00",
+      "latitude": -38.9123,
+      "longitude": -73.5616,
+      "depth_km": 34.867,
+      "place": "41 km WSW of Carahue, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc",
+      "tsunami": 0,
+      "significance": 369
+    },
     {
       "id": "us7000u7u1",
       "magnitude": 4.7,
@@ -13,6 +37,18 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u1",
       "tsunami": 0,
       "significance": 340
+    },
+    {
+      "id": "us7000u7tr",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-22T02:20:41.181000+00:00",
+      "latitude": -38.8972,
+      "longitude": -73.7341,
+      "depth_km": 32.091,
+      "place": "53 km WSW of Carahue, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tr",
+      "tsunami": 0,
+      "significance": 312
     },
     {
       "id": "us7000u7tf",
@@ -97,30 +133,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg",
       "tsunami": 0,
       "significance": 432
-    },
-    {
-      "id": "us7000u7kb",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-21T07:23:11.957000+00:00",
-      "latitude": -27.7143,
-      "longitude": -65.5325,
-      "depth_km": 10.0,
-      "place": "8 km NE of La Cocha, Argentina",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb",
-      "tsunami": 0,
-      "significance": 386
-    },
-    {
-      "id": "us7000u7k7",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-21T06:54:06.166000+00:00",
-      "latitude": 36.1702,
-      "longitude": 140.5808,
-      "depth_km": 40.166,
-      "place": "15 km S of Ōarai, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k7",
-      "tsunami": 0,
-      "significance": 326
     }
   ]
 }

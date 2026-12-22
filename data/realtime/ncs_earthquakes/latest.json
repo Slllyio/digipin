@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-12-22T04:19:35Z",
+  "generated_at_iso": "2026-12-22T11:57:17Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-22 14:43:39|26.311,95.710",
+      "magnitude": 3.9,
+      "origin_time": "2026-12-22 14:43:39",
+      "latitude": 26.311,
+      "longitude": 95.71,
+      "depth_km": 130.0,
+      "region": "Myanmar",
+      "location": "119km E of Mokokchung, Nagaland, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-22 13:56:01|24.205,93.552",
+      "magnitude": 3.6,
+      "origin_time": "2026-12-22 13:56:01",
+      "latitude": 24.205,
+      "longitude": 93.552,
+      "depth_km": 57.0,
+      "region": "Churachandpur, Manipur",
+      "location": "39km SW of Moirang, Manipur, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-22 10:17:58|29.904,83.745",
+      "magnitude": 4.1,
+      "origin_time": "2026-12-22 10:17:58",
+      "latitude": 29.904,
+      "longitude": 83.745,
+      "depth_km": 30.0,
+      "region": "Tibet",
+      "location": "287km NNW of Kathmandu, Nepal",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-22 09:32:03|37.924,75.406",
       "magnitude": 4.4,
@@ -11,6 +44,28 @@
       "depth_km": 119.0,
       "region": "Xinjiang",
       "location": "380km N of Kargil, Laddakh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-22 08:24:48|29.570,80.594",
+      "magnitude": 2.9,
+      "origin_time": "2026-12-22 08:24:48",
+      "latitude": 29.57,
+      "longitude": 80.594,
+      "depth_km": 9.0,
+      "region": "Nepal",
+      "location": "36km E of Pithoragarh, Uttarakhand, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-22 08:13:24|29.296,81.042",
+      "magnitude": 3.5,
+      "origin_time": "2026-12-22 08:13:24",
+      "latitude": 29.296,
+      "longitude": 81.042,
+      "depth_km": 10.0,
+      "region": "Nepal",
+      "location": "86km ESE of Pithoragarh, Uttarakhand, India",
       "review_status": "Reviewed"
     },
     {
@@ -1595,61 +1650,6 @@
       "depth_km": 212.0,
       "region": "Tajikistan",
       "location": "144km ENE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-07 06:25:16|39.172,73.711",
-      "magnitude": 3.2,
-      "origin_time": "2026-12-07 06:25:16",
-      "latitude": 39.172,
-      "longitude": 73.711,
-      "depth_km": 10.0,
-      "region": "Xinjiang",
-      "location": "359km NE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-07 05:52:02|33.039,76.192",
-      "magnitude": 2.8,
-      "origin_time": "2026-12-07 05:52:02",
-      "latitude": 33.039,
-      "longitude": 76.192,
-      "depth_km": 5.0,
-      "region": "Doda, Jammu and Kashmir",
-      "location": "92km N of Dharamshala, Himachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-07 03:26:03|37.769,72.378",
-      "magnitude": 3.1,
-      "origin_time": "2026-12-07 03:26:03",
-      "latitude": 37.769,
-      "longitude": 72.378,
-      "depth_km": 150.0,
-      "region": "Tajikistan",
-      "location": "177km ENE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-07 02:22:36|23.644,93.833",
-      "magnitude": 3.8,
-      "origin_time": "2026-12-07 02:22:36",
-      "latitude": 23.644,
-      "longitude": 93.833,
-      "depth_km": 10.0,
-      "region": "Myanmar",
-      "location": "55km ENE of Champhai, Mizoram, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-07 01:02:51|28.016,92.604",
-      "magnitude": 4.1,
-      "origin_time": "2026-12-07 01:02:51",
-      "latitude": 28.016,
-      "longitude": 92.604,
-      "depth_km": 10.0,
-      "region": "Tibet",
-      "location": "86km NE of Tawang, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     }
   ]
