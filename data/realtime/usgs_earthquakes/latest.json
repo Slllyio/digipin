@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-23T17:45:44Z",
+  "generated_at_iso": "2026-12-23T22:35:01Z",
   "count": 12,
   "records": [
+    {
+      "id": "us7000u87a",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-23T21:58:43.595000+00:00",
+      "latitude": -30.1158,
+      "longitude": -178.4153,
+      "depth_km": 10.0,
+      "place": "Kermadec Islands, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87a",
+      "tsunami": 0,
+      "significance": 354
+    },
+    {
+      "id": "us7000u85u",
+      "magnitude": 5.1,
+      "origin_time_utc": "2026-12-23T20:12:15.246000+00:00",
+      "latitude": -5.4651,
+      "longitude": 152.2608,
+      "depth_km": 10.0,
+      "place": "124 km S of Kokopo, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u",
+      "tsunami": 0,
+      "significance": 400
+    },
     {
       "id": "us7000u83r",
       "magnitude": 5.3,
@@ -119,30 +143,6 @@
       "depth_km": 266.679,
       "place": "62 km NW of Abra Pampa, Argentina",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us7000u7y7",
-      "magnitude": 5.2,
-      "origin_time_utc": "2026-12-22T20:21:08.767000+00:00",
-      "latitude": -17.2391,
-      "longitude": -172.1082,
-      "depth_km": 10.0,
-      "place": "229 km SE of Hihifo, Tonga",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7",
-      "tsunami": 0,
-      "significance": 416
-    },
-    {
-      "id": "us7000u7y1",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-22T19:55:01.062000+00:00",
-      "latitude": 3.902,
-      "longitude": -78.6952,
-      "depth_km": 10.0,
-      "place": "152 km WSW of Santa Genoveva de Docordó, Colombia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1",
       "tsunami": 0,
       "significance": 340
     }

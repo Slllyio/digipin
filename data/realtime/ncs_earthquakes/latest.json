@@ -1,7 +1,18 @@
 {
-  "generated_at_iso": "2026-12-23T17:45:31Z",
+  "generated_at_iso": "2026-12-23T22:35:04Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-23 23:50:12|36.691,71.274",
+      "magnitude": 3.7,
+      "origin_time": "2026-12-23 23:50:12",
+      "latitude": 36.691,
+      "longitude": 71.274,
+      "depth_km": 200.0,
+      "region": "Afghanistan",
+      "location": "78km SE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-23 11:45:22|33.342,70.183",
       "magnitude": 3.9,
@@ -1639,17 +1650,6 @@
       "depth_km": 143.0,
       "region": "Tajikistan",
       "location": "113km E of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-08 01:34:13|36.308,71.229",
-      "magnitude": 4.0,
-      "origin_time": "2026-12-08 01:34:13",
-      "latitude": 36.308,
-      "longitude": 71.229,
-      "depth_km": 106.0,
-      "region": "Afghanistan",
-      "location": "106km SE of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]
