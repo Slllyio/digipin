@@ -1,7 +1,55 @@
 {
-  "generated_at_iso": "2026-12-23T03:40:02Z",
-  "count": 10,
+  "generated_at_iso": "2026-12-23T10:56:12Z",
+  "count": 11,
   "records": [
+    {
+      "id": "us7000u820",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-23T09:11:12.351000+00:00",
+      "latitude": -20.3034,
+      "longitude": -68.7062,
+      "depth_km": 122.837,
+      "place": "99 km E of La Tirana, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u81e",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-23T07:10:52.179000+00:00",
+      "latitude": -23.7772,
+      "longitude": 179.9064,
+      "depth_km": 521.751,
+      "place": "south of the Fiji Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u804",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-23T00:45:13.918000+00:00",
+      "latitude": 7.406,
+      "longitude": -80.3572,
+      "depth_km": 10.0,
+      "place": "7 km SE of El Cacao, Panama",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us7000u7zv",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-23T00:05:05.160000+00:00",
+      "latitude": -22.3661,
+      "longitude": -66.1691,
+      "depth_km": 266.679,
+      "place": "62 km NW of Abra Pampa, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv",
+      "tsunami": 0,
+      "significance": 340
+    },
     {
       "id": "us7000u7y7",
       "magnitude": 5.2,
@@ -85,42 +133,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vj",
       "tsunami": 0,
       "significance": 312
-    },
-    {
-      "id": "us7000u7v7",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-22T09:30:13.456000+00:00",
-      "latitude": -6.0516,
-      "longitude": 104.4741,
-      "depth_km": 30.82,
-      "place": "111 km SW of Bandar Lampung, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v7",
-      "tsunami": 0,
-      "significance": 385
-    },
-    {
-      "id": "us7000u7uc",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-22T05:42:50.246000+00:00",
-      "latitude": -38.9123,
-      "longitude": -73.5616,
-      "depth_km": 34.867,
-      "place": "41 km WSW of Carahue, Chile",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us7000u7u1",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-22T03:46:50.062000+00:00",
-      "latitude": -18.7536,
-      "longitude": -173.463,
-      "depth_km": 10.0,
-      "place": "56 km ESE of Neiafu, Tonga",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u1",
-      "tsunami": 0,
-      "significance": 340
     }
   ]
 }
