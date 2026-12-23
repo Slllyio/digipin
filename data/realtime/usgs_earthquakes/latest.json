@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-22T23:39:47Z",
-  "count": 13,
+  "generated_at_iso": "2026-12-23T03:40:02Z",
+  "count": 10,
   "records": [
     {
       "id": "us7000u7y7",
@@ -60,7 +60,7 @@
       "place": "2 km WNW of Agrón, Spain",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
       "tsunami": 0,
-      "significance": 367
+      "significance": 369
     },
     {
       "id": "us7000u7w9",
@@ -121,42 +121,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u1",
       "tsunami": 0,
       "significance": 340
-    },
-    {
-      "id": "us7000u7tr",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-22T02:20:41.181000+00:00",
-      "latitude": -38.8972,
-      "longitude": -73.7341,
-      "depth_km": 32.091,
-      "place": "53 km WSW of Carahue, Chile",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tr",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u7tf",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-22T01:16:19.029000+00:00",
-      "latitude": 51.8132,
-      "longitude": 160.2466,
-      "depth_km": 23.278,
-      "place": "176 km SE of Vilyuchinsk, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tf",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us7000u7t6",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-22T00:13:16.262000+00:00",
-      "latitude": 32.3849,
-      "longitude": 93.6104,
-      "depth_km": 10.0,
-      "place": "178 km NE of Nagqu, China",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7t6",
-      "tsunami": 0,
-      "significance": 312
     }
   ]
 }

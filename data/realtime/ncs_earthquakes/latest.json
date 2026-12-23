@@ -1,7 +1,18 @@
 {
-  "generated_at_iso": "2026-12-22T23:39:49Z",
+  "generated_at_iso": "2026-12-23T03:40:04Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-23 06:55:19|36.122,70.585",
+      "magnitude": 3.2,
+      "origin_time": "2026-12-23 06:55:19",
+      "latitude": 36.122,
+      "longitude": 70.585,
+      "depth_km": 110.0,
+      "region": "Afghanistan",
+      "location": "108km S of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-23 01:40:34|36.428,70.870",
       "magnitude": 4.3,
@@ -1639,17 +1650,6 @@
       "depth_km": 5.0,
       "region": "Tibet",
       "location": "94km ENE of Tawang, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-07 18:59:31|30.466,79.226",
-      "magnitude": 3.4,
-      "origin_time": "2026-12-07 18:59:31",
-      "latitude": 30.466,
-      "longitude": 79.226,
-      "depth_km": 10.0,
-      "region": "Chamoli, Uttarakhand",
-      "location": "33km WSW of Joshimath, Uttarakhand , India",
       "review_status": "Reviewed"
     }
   ]
