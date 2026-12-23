@@ -1,7 +1,79 @@
 {
-  "generated_at_iso": "2026-12-23T10:56:12Z",
-  "count": 11,
+  "generated_at_iso": "2026-12-23T17:45:44Z",
+  "count": 12,
   "records": [
+    {
+      "id": "us7000u83r",
+      "magnitude": 5.3,
+      "origin_time_utc": "2026-12-23T16:21:55.041000+00:00",
+      "latitude": -57.7781,
+      "longitude": -25.2217,
+      "depth_km": 35.0,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r",
+      "tsunami": 0,
+      "significance": 432
+    },
+    {
+      "id": "us7000u83i",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-23T15:57:04.809000+00:00",
+      "latitude": -27.9537,
+      "longitude": -70.026,
+      "depth_km": 89.38,
+      "place": "71 km SSE of Copiapó, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u837",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-23T14:38:22.906000+00:00",
+      "latitude": -31.2604,
+      "longitude": 58.4561,
+      "depth_km": 10.0,
+      "place": "Southwest Indian Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us7000u82x",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-23T13:13:45.094000+00:00",
+      "latitude": -26.1277,
+      "longitude": 178.5877,
+      "depth_km": 649.734,
+      "place": "south of the Fiji Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82x",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u82u",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-23T13:06:54.991000+00:00",
+      "latitude": 86.0119,
+      "longitude": 29.3635,
+      "depth_km": 10.0,
+      "place": "north of Svalbard",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82u",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us7000u82k",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-23T12:02:52.275000+00:00",
+      "latitude": 59.5424,
+      "longitude": 143.6868,
+      "depth_km": 10.0,
+      "place": "33 km NE of Okhotsk, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82k",
+      "tsunami": 0,
+      "significance": 312
+    },
     {
       "id": "us7000u820",
       "magnitude": 4.6,
@@ -73,66 +145,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1",
       "tsunami": 0,
       "significance": 340
-    },
-    {
-      "id": "us7000u7xj",
-      "magnitude": 5.4,
-      "origin_time_utc": "2026-12-22T17:43:31.332000+00:00",
-      "latitude": 64.6137,
-      "longitude": -17.7905,
-      "depth_km": 10.0,
-      "place": "120 km S of Akureyri, Iceland",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
-      "tsunami": 0,
-      "significance": 449
-    },
-    {
-      "id": "us7000u7x8",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-22T16:37:59.594000+00:00",
-      "latitude": -1.3491,
-      "longitude": 67.6018,
-      "depth_km": 10.0,
-      "place": "Carlsberg Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u7x6",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-22T16:32:35.699000+00:00",
-      "latitude": 37.0406,
-      "longitude": -3.8537,
-      "depth_km": 7.412,
-      "place": "2 km WNW of Agrón, Spain",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
-      "tsunami": 0,
-      "significance": 369
-    },
-    {
-      "id": "us7000u7w9",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-22T15:00:29.682000+00:00",
-      "latitude": -6.5535,
-      "longitude": 149.3026,
-      "depth_km": 68.056,
-      "place": "46 km SW of Kandrian, Papua New Guinea",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7w9",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u7vj",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-22T11:33:18.465000+00:00",
-      "latitude": 55.5117,
-      "longitude": 165.4691,
-      "depth_km": 10.0,
-      "place": "203 km ESE of Ust’-Kamchatsk Staryy, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vj",
-      "tsunami": 0,
-      "significance": 312
     }
   ]
 }
