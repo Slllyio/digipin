@@ -1,7 +1,18 @@
 {
-  "generated_at_iso": "2026-12-24T09:52:22Z",
+  "generated_at_iso": "2026-12-24T17:01:27Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-24 21:53:54|32.340,76.285",
+      "magnitude": 4.8,
+      "origin_time": "2026-12-24 21:53:54",
+      "latitude": 32.34,
+      "longitude": 76.285,
+      "depth_km": 5.0,
+      "region": "Kangra, Himachal Pradesh",
+      "location": "13km NNW of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-24 10:53:16|24.937,90.538",
       "magnitude": 5.1,
@@ -1639,17 +1650,6 @@
       "depth_km": 9.0,
       "region": "West Khasi Hills, Meghalaya",
       "location": "58km WSW of Nongpoh, Meghalaya, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-08 04:41:11|36.969,71.569",
-      "magnitude": 3.3,
-      "origin_time": "2026-12-08 04:41:11",
-      "latitude": 36.969,
-      "longitude": 71.569,
-      "depth_km": 43.0,
-      "region": "Tajikistan",
-      "location": "91km E of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]
