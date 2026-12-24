@@ -1,7 +1,67 @@
 {
-  "generated_at_iso": "2026-12-24T02:55:34Z",
-  "count": 13,
+  "generated_at_iso": "2026-12-24T09:52:21Z",
+  "count": 16,
   "records": [
+    {
+      "id": "us7000u8ac",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-24T07:40:46.161000+00:00",
+      "latitude": -10.7401,
+      "longitude": -73.6635,
+      "depth_km": 121.268,
+      "place": "83 km ENE of Puerto Ocopa, Peru",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ac",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u8a6",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-24T07:03:57.071000+00:00",
+      "latitude": 16.228,
+      "longitude": -98.5026,
+      "depth_km": 10.0,
+      "place": "13 km SSW of Santiago Tepextla, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8a6",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us7000u89z",
+      "magnitude": 5.4,
+      "origin_time_utc": "2026-12-24T05:55:15.373000+00:00",
+      "latitude": -56.6385,
+      "longitude": -141.7883,
+      "depth_km": 10.0,
+      "place": "Pacific-Antarctic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z",
+      "tsunami": 0,
+      "significance": 449
+    },
+    {
+      "id": "us7000u89s",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-24T05:23:15.754000+00:00",
+      "latitude": 25.0111,
+      "longitude": 90.7791,
+      "depth_km": 10.0,
+      "place": "15 km NNE of Netrakona, Bangladesh",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89s",
+      "tsunami": 0,
+      "significance": 377
+    },
+    {
+      "id": "us7000u89g",
+      "magnitude": 5.1,
+      "origin_time_utc": "2026-12-24T04:06:29.632000+00:00",
+      "latitude": 34.6553,
+      "longitude": 141.0788,
+      "depth_km": 42.351,
+      "place": "88 km SE of Shinmachi, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89g",
+      "tsunami": 0,
+      "significance": 400
+    },
     {
       "id": "us7000u890",
       "magnitude": 4.6,
@@ -133,30 +193,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82k",
       "tsunami": 0,
       "significance": 312
-    },
-    {
-      "id": "us7000u820",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-23T09:11:12.351000+00:00",
-      "latitude": -20.3034,
-      "longitude": -68.7062,
-      "depth_km": 122.837,
-      "place": "99 km E of La Tirana, Chile",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u81e",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-23T07:10:52.179000+00:00",
-      "latitude": -23.7772,
-      "longitude": 179.9064,
-      "depth_km": 521.751,
-      "place": "south of the Fiji Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e",
-      "tsunami": 0,
-      "significance": 369
     }
   ]
 }
