@@ -1,13 +1,49 @@
 {
-  "generated_at_iso": "2026-12-23T22:35:01Z",
-  "count": 12,
+  "generated_at_iso": "2026-12-24T02:55:34Z",
+  "count": 13,
   "records": [
+    {
+      "id": "us7000u890",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-24T02:04:11.887000+00:00",
+      "latitude": -5.4834,
+      "longitude": 129.7653,
+      "depth_km": 187.454,
+      "place": "254 km SSE of Amahai, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u890",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u88z",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-24T01:55:45.185000+00:00",
+      "latitude": 33.5463,
+      "longitude": 132.461,
+      "depth_km": 48.282,
+      "place": "9 km WNW of Ōzu, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u88z",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u87h",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-23T22:20:50.416000+00:00",
+      "latitude": -14.7592,
+      "longitude": 167.0599,
+      "depth_km": 76.413,
+      "place": "31 km N of Port-Olry, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87h",
+      "tsunami": 0,
+      "significance": 385
+    },
     {
       "id": "us7000u87a",
       "magnitude": 4.8,
-      "origin_time_utc": "2026-12-23T21:58:43.595000+00:00",
-      "latitude": -30.1158,
-      "longitude": -178.4153,
+      "origin_time_utc": "2026-12-23T21:58:43.146000+00:00",
+      "latitude": -30.1154,
+      "longitude": -178.4209,
       "depth_km": 10.0,
       "place": "Kermadec Islands, New Zealand",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87a",
@@ -121,30 +157,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e",
       "tsunami": 0,
       "significance": 369
-    },
-    {
-      "id": "us7000u804",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-23T00:45:13.918000+00:00",
-      "latitude": 7.406,
-      "longitude": -80.3572,
-      "depth_km": 10.0,
-      "place": "7 km SE of El Cacao, Panama",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us7000u7zv",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-23T00:05:05.160000+00:00",
-      "latitude": -22.3661,
-      "longitude": -66.1691,
-      "depth_km": 266.679,
-      "place": "62 km NW of Abra Pampa, Argentina",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv",
-      "tsunami": 0,
-      "significance": 340
     }
   ]
 }
