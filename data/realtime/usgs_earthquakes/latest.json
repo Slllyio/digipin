@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-25T16:44:39Z",
-  "count": 8,
+  "generated_at_iso": "2026-12-25T21:39:19Z",
+  "count": 7,
   "records": [
     {
       "id": "us7000u8i2",
@@ -13,6 +13,18 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
       "tsunami": 0,
       "significance": 369
+    },
+    {
+      "id": "us7000u8hq",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-25T14:46:42.817000+00:00",
+      "latitude": 39.5516,
+      "longitude": 73.1362,
+      "depth_km": 10.0,
+      "place": "74 km E of Kyzyl-Eshme, Kyrgyzstan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq",
+      "tsunami": 0,
+      "significance": 312
     },
     {
       "id": "us7000u8gw",
@@ -73,30 +85,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl",
       "tsunami": 0,
       "significance": 358
-    },
-    {
-      "id": "us7000u8cg",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-24T17:35:11.036000+00:00",
-      "latitude": -31.2808,
-      "longitude": 58.4175,
-      "depth_km": 10.0,
-      "place": "Southwest Indian Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cg",
-      "tsunami": 0,
-      "significance": 385
-    },
-    {
-      "id": "us7000u8cb",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-12-24T16:59:57.192000+00:00",
-      "latitude": -5.5214,
-      "longitude": 152.1982,
-      "depth_km": 10.0,
-      "place": "130 km S of Kokopo, Papua New Guinea",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb",
-      "tsunami": 0,
-      "significance": 400
     }
   ]
 }
