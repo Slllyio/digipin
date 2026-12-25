@@ -1,7 +1,51 @@
 {
-  "generated_at_iso": "2026-12-24T21:59:08Z",
+  "generated_at_iso": "2026-12-25T02:21:36Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-25 07:29:14|36.154,70.584",
+      "magnitude": 3.6,
+      "origin_time": "2026-12-25 07:29:14",
+      "latitude": 36.154,
+      "longitude": 70.584,
+      "depth_km": 100.0,
+      "region": "Afghanistan",
+      "location": "105km S of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-25 06:45:55|23.130,94.121",
+      "magnitude": 3.5,
+      "origin_time": "2026-12-25 06:45:55",
+      "latitude": 23.13,
+      "longitude": 94.121,
+      "depth_km": 127.0,
+      "region": "Myanmar",
+      "location": "88km ESE of Champhai, Mizoram, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-25 04:29:26|11.636,93.233",
+      "magnitude": 3.6,
+      "origin_time": "2026-12-25 04:29:26",
+      "latitude": 11.636,
+      "longitude": 93.233,
+      "depth_km": 15.0,
+      "region": "Andaman Sea",
+      "location": "55km E of Portblair, Andaman and Nicobar island, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-25 03:34:41|25.012,90.558",
+      "magnitude": 2.8,
+      "origin_time": "2026-12-25 03:34:41",
+      "latitude": 25.012,
+      "longitude": 90.558,
+      "depth_km": 5.0,
+      "region": "Bangladesh",
+      "location": "66km SSE of Tura, Meghalaya, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-25 00:48:13|38.342,74.532",
       "magnitude": 4.1,
@@ -1606,50 +1650,6 @@
       "depth_km": 5.0,
       "region": "Goalpara, Assam",
       "location": "73km NE of Tura, Meghalaya, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-09 01:57:06|26.502,92.285",
-      "magnitude": 2.2,
-      "origin_time": "2026-12-09 01:57:06",
-      "latitude": 26.502,
-      "longitude": 92.285,
-      "depth_km": 10.0,
-      "region": "Darrang, Assam",
-      "location": "53km WSW of Tezpur, Assam, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-09 01:16:53|28.798,95.687",
-      "magnitude": 2.9,
-      "origin_time": "2026-12-09 01:16:53",
-      "latitude": 28.798,
-      "longitude": 95.687,
-      "depth_km": 10.0,
-      "region": "Dibang Valley, Arunachal Pradesh",
-      "location": "83km NNE of Pangin, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-08 18:41:35|20.014,72.980",
-      "magnitude": 2.8,
-      "origin_time": "2026-12-08 18:41:35",
-      "latitude": 20.014,
-      "longitude": 72.98,
-      "depth_km": 5.0,
-      "region": "Palghar, Maharashtra",
-      "location": "84km W of Nashik, Maharashtra, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-08 16:20:01|37.350,72.404",
-      "magnitude": 4.2,
-      "origin_time": "2026-12-08 16:20:01",
-      "latitude": 37.35,
-      "longitude": 72.404,
-      "depth_km": 182.0,
-      "region": "Tajikistan",
-      "location": "166km E of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]
