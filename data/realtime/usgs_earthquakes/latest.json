@@ -1,7 +1,43 @@
 {
-  "generated_at_iso": "2026-12-25T09:19:49Z",
-  "count": 11,
+  "generated_at_iso": "2026-12-25T16:44:39Z",
+  "count": 8,
   "records": [
+    {
+      "id": "us7000u8i2",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-25T15:18:16.354000+00:00",
+      "latitude": 13.787,
+      "longitude": -93.2365,
+      "depth_km": 10.0,
+      "place": "135 km SW of Puerto Madero, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u8gw",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-25T11:45:56.417000+00:00",
+      "latitude": -56.0527,
+      "longitude": -27.7758,
+      "depth_km": 114.591,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us7000u8fv",
+      "magnitude": 5.1,
+      "origin_time_utc": "2026-12-25T09:16:36.739000+00:00",
+      "latitude": -8.9773,
+      "longitude": 158.1527,
+      "depth_km": 10.0,
+      "place": "173 km ESE of Gizo, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
+      "tsunami": 0,
+      "significance": 400
+    },
     {
       "id": "us7000u8ep",
       "magnitude": 4.5,
@@ -24,7 +60,7 @@
       "place": "17 km WSW of Orkney, South Africa",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek",
       "tsunami": 0,
-      "significance": 358
+      "significance": 361
     },
     {
       "id": "us7000u8dl",
@@ -36,7 +72,7 @@
       "place": "2 km S of Yamato, Japan",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl",
       "tsunami": 0,
-      "significance": 357
+      "significance": 358
     },
     {
       "id": "us7000u8cg",
@@ -61,78 +97,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb",
       "tsunami": 0,
       "significance": 400
-    },
-    {
-      "id": "us7000u8c3",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-24T16:23:53.844000+00:00",
-      "latitude": 32.3667,
-      "longitude": 76.39,
-      "depth_km": 10.0,
-      "place": "17 km NNE of Dharamsala, India",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8c3",
-      "tsunami": 0,
-      "significance": 403
-    },
-    {
-      "id": "us7000u8bu",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-24T15:25:17.666000+00:00",
-      "latitude": -49.758,
-      "longitude": 125.5391,
-      "depth_km": 10.0,
-      "place": "western Indian-Antarctic Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bu",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u8bl",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-24T14:41:51.035000+00:00",
-      "latitude": -35.4832,
-      "longitude": -71.3057,
-      "depth_km": 93.186,
-      "place": "17 km ENE of San Clemente, Chile",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u8bk",
-      "magnitude": 5.3,
-      "origin_time_utc": "2026-12-24T14:37:12.397000+00:00",
-      "latitude": 5.6923,
-      "longitude": 126.344,
-      "depth_km": 114.925,
-      "place": "76 km SSE of Pondaguitan, Philippines",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk",
-      "tsunami": 0,
-      "significance": 435
-    },
-    {
-      "id": "us7000u8bi",
-      "magnitude": 5.2,
-      "origin_time_utc": "2026-12-24T14:22:39.831000+00:00",
-      "latitude": -2.1893,
-      "longitude": 98.8987,
-      "depth_km": 10.0,
-      "place": "78 km WSW of Tuapejat, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi",
-      "tsunami": 0,
-      "significance": 416
-    },
-    {
-      "id": "us7000u8b6",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-24T12:47:37.365000+00:00",
-      "latitude": -25.8638,
-      "longitude": 179.2782,
-      "depth_km": 530.803,
-      "place": "south of the Fiji Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8b6",
-      "tsunami": 0,
-      "significance": 385
     }
   ]
 }

@@ -1,7 +1,29 @@
 {
-  "generated_at_iso": "2026-12-25T09:19:57Z",
+  "generated_at_iso": "2026-12-25T16:44:53Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-25 20:16:44|39.374,73.249",
+      "magnitude": 4.2,
+      "origin_time": "2026-12-25 20:16:44",
+      "latitude": 39.374,
+      "longitude": 73.249,
+      "depth_km": 10.0,
+      "region": "Tajikistan",
+      "location": "345km NE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-25 17:45:04|36.268,69.872",
+      "magnitude": 3.7,
+      "origin_time": "2026-12-25 17:45:04",
+      "latitude": 36.268,
+      "longitude": 69.872,
+      "depth_km": 85.0,
+      "region": "Afghanistan",
+      "location": "110km SSW of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-25 11:34:41|26.301,93.099",
       "magnitude": 2.8,
@@ -1628,28 +1650,6 @@
       "depth_km": 79.0,
       "region": "Chandel, Manipur",
       "location": "71km SSE of Moirang, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-09 16:40:08|38.290,75.321",
-      "magnitude": 4.7,
-      "origin_time": "2026-12-09 16:40:08",
-      "latitude": 38.29,
-      "longitude": 75.321,
-      "depth_km": 164.0,
-      "region": "China",
-      "location": "421km N of Kargil, Laddakh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-09 16:07:52|31.079,93.107",
-      "magnitude": 3.6,
-      "origin_time": "2026-12-09 16:07:52",
-      "latitude": 31.079,
-      "longitude": 93.107,
-      "depth_km": 30.0,
-      "region": "Tibet",
-      "location": "377km NNW of Basar, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     }
   ]
