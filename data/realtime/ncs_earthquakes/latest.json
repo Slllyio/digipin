@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-12-25T02:21:36Z",
+  "generated_at_iso": "2026-12-25T09:19:57Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-25 11:34:41|26.301,93.099",
+      "magnitude": 2.8,
+      "origin_time": "2026-12-25 11:34:41",
+      "latitude": 26.301,
+      "longitude": 93.099,
+      "depth_km": 24.0,
+      "region": "Karbi Anglong, Assam",
+      "location": "49km SE of Tezpur, Assam, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-25 09:35:57|24.319,93.970",
+      "magnitude": 3.3,
+      "origin_time": "2026-12-25 09:35:57",
+      "latitude": 24.319,
+      "longitude": 93.97,
+      "depth_km": 68.0,
+      "region": "Chandel, Manipur",
+      "location": "27km SE of Moirang, Manipur, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-25 07:43:00|24.626,93.489",
+      "magnitude": 2.7,
+      "origin_time": "2026-12-25 07:43:00",
+      "latitude": 24.626,
+      "longitude": 93.489,
+      "depth_km": 23.0,
+      "region": "Noney, Manipur",
+      "location": "27km W of Bishnupur, Manipur, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-25 07:29:14|36.154,70.584",
       "magnitude": 3.6,
@@ -55,6 +88,17 @@
       "depth_km": 140.0,
       "region": "Tajikistan",
       "location": "376km ENE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-25 00:47:51|27.870,94.087",
+      "magnitude": 2.5,
+      "origin_time": "2026-12-25 00:47:51",
+      "latitude": 27.87,
+      "longitude": 94.087,
+      "depth_km": 7.0,
+      "region": "Upper Subansiri, Arunachal Pradesh",
+      "location": "60km WSW of Basar, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     },
     {
@@ -1606,50 +1650,6 @@
       "depth_km": 30.0,
       "region": "Tibet",
       "location": "377km NNW of Basar, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-09 13:58:42|26.202,93.470",
-      "magnitude": 3.6,
-      "origin_time": "2026-12-09 13:58:42",
-      "latitude": 26.202,
-      "longitude": 93.47,
-      "depth_km": 25.0,
-      "region": "Karbi Anglong, Assam",
-      "location": "41km NW of Dimapur, Nagaland, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-09 10:27:36|29.690,92.227",
-      "magnitude": 3.3,
-      "origin_time": "2026-12-09 10:27:36",
-      "latitude": 29.69,
-      "longitude": 92.227,
-      "depth_km": 14.0,
-      "region": "Tibet",
-      "location": "237km N of Tawang, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-09 06:19:58|36.199,69.152",
-      "magnitude": 4.0,
-      "origin_time": "2026-12-09 06:19:58",
-      "latitude": 36.199,
-      "longitude": 69.152,
-      "depth_km": 154.0,
-      "region": "Afghanistan",
-      "location": "160km SW of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-09 05:47:48|26.017,90.677",
-      "magnitude": 2.5,
-      "origin_time": "2026-12-09 05:47:48",
-      "latitude": 26.017,
-      "longitude": 90.677,
-      "depth_km": 5.0,
-      "region": "Goalpara, Assam",
-      "location": "73km NE of Tura, Meghalaya, India",
       "review_status": "Reviewed"
     }
   ]
