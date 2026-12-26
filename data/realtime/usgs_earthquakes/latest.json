@@ -1,7 +1,19 @@
 {
-  "generated_at_iso": "2026-12-25T21:39:19Z",
+  "generated_at_iso": "2026-12-26T01:47:07Z",
   "count": 7,
   "records": [
+    {
+      "id": "us7000u8jv",
+      "magnitude": 5.5,
+      "origin_time_utc": "2026-12-25T21:52:23.612000+00:00",
+      "latitude": 0.8933,
+      "longitude": 119.93,
+      "depth_km": 35.0,
+      "place": "199 km N of Palu, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
+      "tsunami": 0,
+      "significance": 465
+    },
     {
       "id": "us7000u8i2",
       "magnitude": 4.9,
@@ -73,18 +85,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek",
       "tsunami": 0,
       "significance": 361
-    },
-    {
-      "id": "us7000u8dl",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-24T23:00:23.005000+00:00",
-      "latitude": 35.4465,
-      "longitude": 139.4503,
-      "depth_km": 106.938,
-      "place": "2 km S of Yamato, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl",
-      "tsunami": 0,
-      "significance": 358
     }
   ]
 }
