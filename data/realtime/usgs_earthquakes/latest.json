@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-26T19:16:01Z",
-  "count": 7,
+  "generated_at_iso": "2026-12-26T22:55:47Z",
+  "count": 8,
   "records": [
+    {
+      "id": "us7000u8pv",
+      "magnitude": 5.3,
+      "origin_time_utc": "2026-12-26T21:29:20.884000+00:00",
+      "latitude": -58.7072,
+      "longitude": -25.5328,
+      "depth_km": 116.606,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pv",
+      "tsunami": 0,
+      "significance": 432
+    },
+    {
+      "id": "us7000u8pf",
+      "magnitude": 5.5,
+      "origin_time_utc": "2026-12-26T21:08:37.510000+00:00",
+      "latitude": -6.9537,
+      "longitude": 123.4662,
+      "depth_km": 639.433,
+      "place": "190 km SSE of Baubau, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf",
+      "tsunami": 0,
+      "significance": 465
+    },
     {
       "id": "us7000u8nl",
       "magnitude": 5.0,
@@ -73,18 +97,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1",
       "tsunami": 0,
       "significance": 326
-    },
-    {
-      "id": "us7000u8jv",
-      "magnitude": 5.5,
-      "origin_time_utc": "2026-12-25T21:52:23.612000+00:00",
-      "latitude": 0.8933,
-      "longitude": 119.93,
-      "depth_km": 35.0,
-      "place": "199 km N of Palu, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
-      "tsunami": 0,
-      "significance": 465
     }
   ]
 }

@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-12-26T19:16:02Z",
+  "generated_at_iso": "2026-12-26T22:56:03Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-27 04:13:15|36.347,70.987",
+      "magnitude": 4.3,
+      "origin_time": "2026-12-27 04:13:15",
+      "latitude": 36.347,
+      "longitude": 70.987,
+      "depth_km": 138.0,
+      "region": "Afghanistan",
+      "location": "92km SSE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-27 03:55:35|26.413,90.973",
+      "magnitude": 2.4,
+      "origin_time": "2026-12-27 03:55:35",
+      "latitude": 26.413,
+      "longitude": 90.973,
+      "depth_km": 5.0,
+      "region": "Barpeta, Assam",
+      "location": "81km WNW of Guwahati, Assam, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-26 23:08:45|28.673,94.500",
+      "magnitude": 3.0,
+      "origin_time": "2026-12-26 23:08:45",
+      "latitude": 28.673,
+      "longitude": 94.5,
+      "depth_km": 5.0,
+      "region": "Siang, Arunachal Pradesh",
+      "location": "79km NNW of Basar, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-26 14:26:06|32.919,76.072",
       "magnitude": 3.8,
@@ -1617,39 +1650,6 @@
       "depth_km": 5.0,
       "region": "Shi Yomi, Arunachal Pradesh",
       "location": "65km NNW of Basar, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-11 09:58:48|28.728,76.734",
-      "magnitude": 1.9,
-      "origin_time": "2026-12-11 09:58:48",
-      "latitude": 28.728,
-      "longitude": 76.734,
-      "depth_km": 10.0,
-      "region": "Jhajjar, Haryana",
-      "location": "15km NNE of Jhajjar, Haryana",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-11 08:10:52|25.607,91.847",
-      "magnitude": 3.5,
-      "origin_time": "2026-12-11 08:10:52",
-      "latitude": 25.607,
-      "longitude": 91.847,
-      "depth_km": 5.0,
-      "region": "East Khasi Hills, Meghalaya",
-      "location": "5km NW of Shillong, Meghalaya, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-11 04:12:38|37.804,76.714",
-      "magnitude": 4.3,
-      "origin_time": "2026-12-11 04:12:38",
-      "latitude": 37.804,
-      "longitude": 76.714,
-      "depth_km": 150.0,
-      "region": "China",
-      "location": "365km N of Kargil, Laddakh, India",
       "review_status": "Reviewed"
     }
   ]
