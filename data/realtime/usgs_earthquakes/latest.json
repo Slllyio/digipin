@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-26T08:10:28Z",
-  "count": 8,
+  "generated_at_iso": "2026-12-26T14:54:15Z",
+  "count": 7,
   "records": [
+    {
+      "id": "us7000u8mq",
+      "magnitude": 5.1,
+      "origin_time_utc": "2026-12-26T08:58:07.116000+00:00",
+      "latitude": 29.0843,
+      "longitude": 105.6369,
+      "depth_km": 10.0,
+      "place": "0 km WNW of Yunjin, China",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq",
+      "tsunami": 0,
+      "significance": 401
+    },
+    {
+      "id": "us7000u8mn",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-26T08:56:05.974000+00:00",
+      "latitude": 32.9365,
+      "longitude": 76.4055,
+      "depth_km": 21.843,
+      "place": "49 km NNE of Chamba, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mn",
+      "tsunami": 0,
+      "significance": 326
+    },
     {
       "id": "us7000u8mi",
       "magnitude": 4.9,
@@ -61,42 +85,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
       "tsunami": 0,
       "significance": 369
-    },
-    {
-      "id": "us7000u8hq",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-25T14:46:42.817000+00:00",
-      "latitude": 39.5516,
-      "longitude": 73.1362,
-      "depth_km": 10.0,
-      "place": "74 km E of Kyzyl-Eshme, Kyrgyzstan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u8gw",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-25T11:45:56.417000+00:00",
-      "latitude": -56.0527,
-      "longitude": -27.7758,
-      "depth_km": 114.591,
-      "place": "South Sandwich Islands region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw",
-      "tsunami": 0,
-      "significance": 385
-    },
-    {
-      "id": "us7000u8fv",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-12-25T09:16:36.739000+00:00",
-      "latitude": -8.9773,
-      "longitude": 158.1527,
-      "depth_km": 10.0,
-      "place": "173 km ESE of Gizo, Solomon Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
-      "tsunami": 0,
-      "significance": 400
     }
   ]
 }
