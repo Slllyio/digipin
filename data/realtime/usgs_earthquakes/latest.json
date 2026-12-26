@@ -1,7 +1,19 @@
 {
-  "generated_at_iso": "2026-12-26T14:54:15Z",
+  "generated_at_iso": "2026-12-26T19:16:01Z",
   "count": 7,
   "records": [
+    {
+      "id": "us7000u8nl",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-26T14:57:32.650000+00:00",
+      "latitude": -26.248,
+      "longitude": -70.8028,
+      "depth_km": 34.676,
+      "place": "77 km WNW of Diego de Almagro, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl",
+      "tsunami": 0,
+      "significance": 385
+    },
     {
       "id": "us7000u8mq",
       "magnitude": 5.1,
@@ -73,18 +85,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
       "tsunami": 0,
       "significance": 465
-    },
-    {
-      "id": "us7000u8i2",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-25T15:18:16.354000+00:00",
-      "latitude": 13.787,
-      "longitude": -93.2365,
-      "depth_km": 10.0,
-      "place": "135 km SW of Puerto Madero, Mexico",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
-      "tsunami": 0,
-      "significance": 369
     }
   ]
 }
