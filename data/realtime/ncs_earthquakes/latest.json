@@ -1,7 +1,18 @@
 {
-  "generated_at_iso": "2026-12-26T01:47:03Z",
+  "generated_at_iso": "2026-12-26T08:10:29Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-26 09:07:21|26.907,92.665",
+      "magnitude": 2.6,
+      "origin_time": "2026-12-26 09:07:21",
+      "latitude": 26.907,
+      "longitude": 92.665,
+      "depth_km": 16.0,
+      "region": "Sonitpur, Assam",
+      "location": "31km NNW of Tezpur, Assam, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-26 07:00:30|32.346,76.339",
       "magnitude": 3.3,
@@ -1639,17 +1650,6 @@
       "depth_km": 6.0,
       "region": "Nepal",
       "location": "29km E of Pithoragarh, Uttarakhand, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-10 13:34:37|29.715,80.506",
-      "magnitude": 4.5,
-      "origin_time": "2026-12-10 13:34:37",
-      "latitude": 29.715,
-      "longitude": 80.506,
-      "depth_km": 9.0,
-      "region": "Nepal",
-      "location": "31km ENE of Pithoragarh, Uttarakhand, India",
       "review_status": "Reviewed"
     }
   ]

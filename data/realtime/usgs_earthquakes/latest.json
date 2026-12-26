@@ -1,7 +1,43 @@
 {
-  "generated_at_iso": "2026-12-26T01:47:07Z",
-  "count": 7,
+  "generated_at_iso": "2026-12-26T08:10:28Z",
+  "count": 8,
   "records": [
+    {
+      "id": "us7000u8mi",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-26T07:41:39.381000+00:00",
+      "latitude": -28.5982,
+      "longitude": 74.3125,
+      "depth_km": 10.0,
+      "place": "Mid-Indian Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mi",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u8ly",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-26T05:05:02.791000+00:00",
+      "latitude": -9.2832,
+      "longitude": 158.0181,
+      "depth_km": 10.0,
+      "place": "183 km SE of Gizo, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ly",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u8l1",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-26T01:53:56.838000+00:00",
+      "latitude": 31.3369,
+      "longitude": 131.4107,
+      "depth_km": 48.744,
+      "place": "23 km SE of Kushima, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1",
+      "tsunami": 0,
+      "significance": 326
+    },
     {
       "id": "us7000u8jv",
       "magnitude": 5.5,
@@ -61,30 +97,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
       "tsunami": 0,
       "significance": 400
-    },
-    {
-      "id": "us7000u8ep",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-25T03:29:13.181000+00:00",
-      "latitude": -21.6658,
-      "longitude": -66.6767,
-      "depth_km": 236.364,
-      "place": "93 km SSW of Atocha, Bolivia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u8ek",
-      "magnitude": 4.8,
-      "origin_time_utc": "2026-12-25T02:47:09.136000+00:00",
-      "latitude": -27.0567,
-      "longitude": 26.5181,
-      "depth_km": 10.0,
-      "place": "17 km WSW of Orkney, South Africa",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek",
-      "tsunami": 0,
-      "significance": 361
     }
   ]
 }
