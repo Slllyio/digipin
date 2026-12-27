@@ -1,5 +1,5 @@
 {
-  "generated_at_iso": "2026-12-26T22:56:03Z",
+  "generated_at_iso": "2026-12-27T02:16:21Z",
   "count": 150,
   "records": [
     {
@@ -22,6 +22,28 @@
       "depth_km": 5.0,
       "region": "Barpeta, Assam",
       "location": "81km WNW of Guwahati, Assam, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-27 03:35:26|27.383,88.838",
+      "magnitude": 2.3,
+      "origin_time": "2026-12-27 03:35:26",
+      "latitude": 27.383,
+      "longitude": 88.838,
+      "depth_km": 13.0,
+      "region": "Tibet",
+      "location": "23km ENE of Gangtok, Sikkim",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-27 03:33:05|33.029,76.308",
+      "magnitude": 2.1,
+      "origin_time": "2026-12-27 03:33:05",
+      "latitude": 33.029,
+      "longitude": 76.308,
+      "depth_km": 5.0,
+      "region": "Chamba, Himachal Pradesh",
+      "location": "90km N of Dharamshala, Himachal Pradesh, India",
       "review_status": "Reviewed"
     },
     {
@@ -1628,28 +1650,6 @@
       "depth_km": 9.0,
       "region": "Shi Yomi, Arunachal Pradesh",
       "location": "81km NNW of Basar, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-11 11:38:42|25.971,90.699",
-      "magnitude": 2.9,
-      "origin_time": "2026-12-11 11:38:42",
-      "latitude": 25.971,
-      "longitude": 90.699,
-      "depth_km": 5.0,
-      "region": "Goalpara, Assam",
-      "location": "71km NE of Tura, Meghalaya, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-11 11:16:55|28.528,94.454",
-      "magnitude": 4.8,
-      "origin_time": "2026-12-11 11:16:55",
-      "latitude": 28.528,
-      "longitude": 94.454,
-      "depth_km": 5.0,
-      "region": "Shi Yomi, Arunachal Pradesh",
-      "location": "65km NNW of Basar, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     }
   ]

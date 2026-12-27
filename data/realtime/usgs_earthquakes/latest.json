@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-26T22:55:47Z",
-  "count": 8,
+  "generated_at_iso": "2026-12-27T02:16:20Z",
+  "count": 7,
   "records": [
     {
       "id": "us7000u8pv",
@@ -83,18 +83,6 @@
       "depth_km": 10.0,
       "place": "183 km SE of Gizo, Solomon Islands",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ly",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u8l1",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-26T01:53:56.838000+00:00",
-      "latitude": 31.3369,
-      "longitude": 131.4107,
-      "depth_km": 48.744,
-      "place": "23 km SE of Kushima, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1",
       "tsunami": 0,
       "significance": 326
     }
