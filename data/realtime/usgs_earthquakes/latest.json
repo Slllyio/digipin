@@ -1,5 +1,5 @@
 {
-  "generated_at_iso": "2026-12-27T16:12:19Z",
+  "generated_at_iso": "2026-12-27T20:40:59Z",
   "count": 13,
   "records": [
     {
@@ -24,7 +24,7 @@
       "place": "47 km NNE of Chamba, India",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tp",
       "tsunami": 0,
-      "significance": 372
+      "significance": 373
     },
     {
       "id": "us7000u8tj",

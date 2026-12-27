@@ -1,7 +1,29 @@
 {
-  "generated_at_iso": "2026-12-27T16:12:22Z",
+  "generated_at_iso": "2026-12-27T20:41:05Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-27 23:41:40|25.452,90.656",
+      "magnitude": 3.5,
+      "origin_time": "2026-12-27 23:41:40",
+      "latitude": 25.452,
+      "longitude": 90.656,
+      "depth_km": 10.0,
+      "region": "East Garo Hills, Meghalaya",
+      "location": "46km E of Tura, Meghalaya, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-27 23:18:58|32.963,76.176",
+      "magnitude": 2.2,
+      "origin_time": "2026-12-27 23:18:58",
+      "latitude": 32.963,
+      "longitude": 76.176,
+      "depth_km": 10.0,
+      "region": "Chamba, Himachal Pradesh",
+      "location": "83km N of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-27 20:18:34|32.983,76.017",
       "magnitude": 3.1,
@@ -1628,28 +1650,6 @@
       "depth_km": 5.0,
       "region": "Nepal",
       "location": "50km ESE of Pithoragarh, Uttarakhand, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-13 17:49:00|22.939,95.897",
-      "magnitude": 4.1,
-      "origin_time": "2026-12-13 17:49:00",
-      "latitude": 22.939,
-      "longitude": 95.897,
-      "depth_km": 15.0,
-      "region": "Myanmar",
-      "location": "114km N of Burma, Myanmar",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-13 17:28:03|29.867,95.382",
-      "magnitude": 4.0,
-      "origin_time": "2026-12-13 17:28:03",
-      "latitude": 29.867,
-      "longitude": 95.382,
-      "depth_km": 10.0,
-      "region": "Tibet",
-      "location": "192km N of Pangin, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     }
   ]
