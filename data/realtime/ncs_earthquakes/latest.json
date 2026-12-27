@@ -1,7 +1,106 @@
 {
-  "generated_at_iso": "2026-12-27T09:12:09Z",
+  "generated_at_iso": "2026-12-27T16:12:22Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-27 20:18:34|32.983,76.017",
+      "magnitude": 3.1,
+      "origin_time": "2026-12-27 20:18:34",
+      "latitude": 32.983,
+      "longitude": 76.017,
+      "depth_km": 10.0,
+      "region": "Doda, Jammu and Kashmir",
+      "location": "89km NNW of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-27 18:22:12|32.913,76.105",
+      "magnitude": 2.5,
+      "origin_time": "2026-12-27 18:22:12",
+      "latitude": 32.913,
+      "longitude": 76.105,
+      "depth_km": 8.0,
+      "region": "Chamba, Himachal Pradesh",
+      "location": "79km NNW of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-27 18:16:29|32.896,76.026",
+      "magnitude": 2.7,
+      "origin_time": "2026-12-27 18:16:29",
+      "latitude": 32.896,
+      "longitude": 76.026,
+      "depth_km": 7.0,
+      "region": "Chamba, Himachal Pradesh",
+      "location": "80km NNW of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-27 17:59:05|32.899,76.076",
+      "magnitude": 4.3,
+      "origin_time": "2026-12-27 17:59:05",
+      "latitude": 32.899,
+      "longitude": 76.076,
+      "depth_km": 7.0,
+      "region": "Chamba, Himachal Pradesh",
+      "location": "79km NNW of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-27 17:55:26|32.878,76.133",
+      "magnitude": 2.9,
+      "origin_time": "2026-12-27 17:55:26",
+      "latitude": 32.878,
+      "longitude": 76.133,
+      "depth_km": 7.0,
+      "region": "Chamba, Himachal Pradesh",
+      "location": "75km NNW of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-27 17:13:18|37.337,72.099",
+      "magnitude": 3.6,
+      "origin_time": "2026-12-27 17:13:18",
+      "latitude": 37.337,
+      "longitude": 72.099,
+      "depth_km": 210.0,
+      "region": "Tajikistan",
+      "location": "139km ENE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-27 17:12:13|27.421,95.747",
+      "magnitude": 3.4,
+      "origin_time": "2026-12-27 17:12:13",
+      "latitude": 27.421,
+      "longitude": 95.747,
+      "depth_km": 8.0,
+      "region": "Tinsukia, Assam",
+      "location": "82km E of Dibrugarh, Assam, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-27 15:11:24|26.164,92.960",
+      "magnitude": 2.8,
+      "origin_time": "2026-12-27 15:11:24",
+      "latitude": 26.164,
+      "longitude": 92.96,
+      "depth_km": 15.0,
+      "region": "Karbi Anglong, Assam",
+      "location": "56km SSE of Tezpur, Assam, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-27 14:44:20|36.577,70.910",
+      "magnitude": 3.6,
+      "origin_time": "2026-12-27 14:44:20",
+      "latitude": 36.577,
+      "longitude": 70.91,
+      "depth_km": 177.0,
+      "region": "Afghanistan",
+      "location": "66km SSE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-27 11:03:35|38.197,74.182",
       "magnitude": 4.4,
@@ -1551,105 +1650,6 @@
       "depth_km": 10.0,
       "region": "Tibet",
       "location": "192km N of Pangin, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-13 12:20:22|36.835,71.295",
-      "magnitude": 3.8,
-      "origin_time": "2026-12-13 12:20:22",
-      "latitude": 36.835,
-      "longitude": 71.295,
-      "depth_km": 165.0,
-      "region": "Afghanistan",
-      "location": "72km ESE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-13 12:03:03|25.492,72.487",
-      "magnitude": 3.0,
-      "origin_time": "2026-12-13 12:03:03",
-      "latitude": 25.492,
-      "longitude": 72.487,
-      "depth_km": 10.0,
-      "region": "Balotra, Rajasthan",
-      "location": "98km SSW of Jodhpur, Rajasthan, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-13 10:58:28|24.991,93.566",
-      "magnitude": 2.9,
-      "origin_time": "2026-12-13 10:58:28",
-      "latitude": 24.991,
-      "longitude": 93.566,
-      "depth_km": 57.0,
-      "region": "Tamenglong, Manipur",
-      "location": "42km WNW of Imphal, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-13 02:03:37|17.249,73.715",
-      "magnitude": 2.8,
-      "origin_time": "2026-12-13 02:03:37",
-      "latitude": 17.249,
-      "longitude": 73.715,
-      "depth_km": 5.0,
-      "region": "Satara, Maharashtra",
-      "location": "82km NW of Kolhapur, Maharashtra, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-13 01:23:37|19.918,96.318",
-      "magnitude": 3.7,
-      "origin_time": "2026-12-13 01:23:37",
-      "latitude": 19.918,
-      "longitude": 96.318,
-      "depth_km": 15.0,
-      "region": "Myanmar",
-      "location": "138km S of Ywangan, Myanmar",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-12 22:09:49|36.212,71.145",
-      "magnitude": 3.5,
-      "origin_time": "2026-12-12 22:09:49",
-      "latitude": 36.212,
-      "longitude": 71.145,
-      "depth_km": 10.0,
-      "region": "Afghanistan",
-      "location": "112km SSE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-12 21:00:43|29.516,71.331",
-      "magnitude": 4.0,
-      "origin_time": "2026-12-12 21:00:43",
-      "latitude": 29.516,
-      "longitude": 71.331,
-      "depth_km": 10.0,
-      "region": "Pakistan",
-      "location": "254km NW of Bikaner, Rajasthan, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-12 08:41:29|21.297,70.605",
-      "magnitude": 3.3,
-      "origin_time": "2026-12-12 08:41:29",
-      "latitude": 21.297,
-      "longitude": 70.605,
-      "depth_km": 10.0,
-      "region": "Junagadh, Gujarat",
-      "location": "113km S of Rajkot, Gujarat, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-12 05:27:03|27.381,91.959",
-      "magnitude": 2.1,
-      "origin_time": "2026-12-12 05:27:03",
-      "latitude": 27.381,
-      "longitude": 91.959,
-      "depth_km": 5.0,
-      "region": "Bhutan",
-      "location": "23km SSE of Tawang, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     }
   ]

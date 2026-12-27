@@ -1,7 +1,55 @@
 {
-  "generated_at_iso": "2026-12-27T09:12:05Z",
-  "count": 10,
+  "generated_at_iso": "2026-12-27T16:12:19Z",
+  "count": 13,
   "records": [
+    {
+      "id": "us7000u8uh",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-27T13:59:07.547000+00:00",
+      "latitude": 49.5963,
+      "longitude": 85.1826,
+      "depth_km": 29.806,
+      "place": "68 km ESE of Maleyevsk, Kazakhstan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8uh",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u8tp",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-27T12:29:03.508000+00:00",
+      "latitude": 32.9329,
+      "longitude": 76.3612,
+      "depth_km": 10.0,
+      "place": "47 km NNE of Chamba, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tp",
+      "tsunami": 0,
+      "significance": 372
+    },
+    {
+      "id": "us7000u8tj",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-27T11:47:22.498000+00:00",
+      "latitude": 57.7208,
+      "longitude": -32.7721,
+      "depth_km": 10.0,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tj",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us7000u8tg",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-27T11:27:48.593000+00:00",
+      "latitude": 57.8537,
+      "longitude": -32.8488,
+      "depth_km": 10.0,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tg",
+      "tsunami": 0,
+      "significance": 340
+    },
     {
       "id": "us7000u8sg",
       "magnitude": 5.0,
@@ -48,7 +96,7 @@
       "place": "30 km SE of Camiña, Chile",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj",
       "tsunami": 0,
-      "significance": 340
+      "significance": 341
     },
     {
       "id": "us7000u8ra",
@@ -109,18 +157,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf",
       "tsunami": 0,
       "significance": 465
-    },
-    {
-      "id": "us7000u8nl",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-26T14:57:32.650000+00:00",
-      "latitude": -26.248,
-      "longitude": -70.8028,
-      "depth_km": 34.676,
-      "place": "77 km WNW of Diego de Almagro, Chile",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl",
-      "tsunami": 0,
-      "significance": 385
     }
   ]
 }
