@@ -1,7 +1,18 @@
 {
-  "generated_at_iso": "2026-12-27T20:41:05Z",
+  "generated_at_iso": "2026-12-28T00:18:10Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-28 03:41:39|36.417,71.170",
+      "magnitude": 5.3,
+      "origin_time": "2026-12-28 03:41:39",
+      "latitude": 36.417,
+      "longitude": 71.17,
+      "depth_km": 199.0,
+      "region": "Afghanistan",
+      "location": "93km SE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-27 23:41:40|25.452,90.656",
       "magnitude": 3.5,
@@ -1639,17 +1650,6 @@
       "depth_km": 135.0,
       "region": "Myanmar",
       "location": "186km E of Ukhrul, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-13 23:02:11|29.381,80.680",
-      "magnitude": 2.8,
-      "origin_time": "2026-12-13 23:02:11",
-      "latitude": 29.381,
-      "longitude": 80.68,
-      "depth_km": 5.0,
-      "region": "Nepal",
-      "location": "50km ESE of Pithoragarh, Uttarakhand, India",
       "review_status": "Reviewed"
     }
   ]
