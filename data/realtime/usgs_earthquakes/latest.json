@@ -1,30 +1,66 @@
 {
-  "generated_at_iso": "2026-12-28T00:18:07Z",
-  "count": 17,
+  "generated_at_iso": "2026-12-28T07:11:28Z",
+  "count": 15,
   "records": [
+    {
+      "id": "us7000u8y8",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-28T02:10:39.402000+00:00",
+      "latitude": -14.0998,
+      "longitude": -74.1448,
+      "depth_km": 84.579,
+      "place": "24 km WSW of Apongo, Peru",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y8",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u8y2",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-28T01:37:14.901000+00:00",
+      "latitude": -5.3502,
+      "longitude": 68.7262,
+      "depth_km": 10.0,
+      "place": "Chagos Archipelago region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y2",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u8ww",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-27T22:30:36.739000+00:00",
+      "latitude": 35.527,
+      "longitude": 26.6068,
+      "depth_km": 10.0,
+      "place": "31 km WNW of Fry, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ww",
+      "tsunami": 0,
+      "significance": 369
+    },
     {
       "id": "us7000u8wt",
       "magnitude": 5.0,
-      "origin_time_utc": "2026-12-27T22:11:39.725000+00:00",
-      "latitude": 36.5121,
-      "longitude": 71.2692,
-      "depth_km": 232.071,
-      "place": "30 km SW of Ashkāsham, Afghanistan",
+      "origin_time_utc": "2026-12-27T22:11:38.834000+00:00",
+      "latitude": 36.5095,
+      "longitude": 71.2612,
+      "depth_km": 223.919,
+      "place": "31 km SW of Ashkāsham, Afghanistan",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wt",
       "tsunami": 0,
-      "significance": 385
+      "significance": 386
     },
     {
       "id": "us7000u8wr",
       "magnitude": 5.3,
-      "origin_time_utc": "2026-12-27T22:04:06.753000+00:00",
-      "latitude": 35.6289,
-      "longitude": 26.5764,
+      "origin_time_utc": "2026-12-27T22:04:06.382000+00:00",
+      "latitude": 35.644,
+      "longitude": 26.53,
       "depth_km": 10.0,
-      "place": "39 km NW of Fry, Greece",
+      "place": "43 km NW of Fry, Greece",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr",
       "tsunami": 0,
-      "significance": 432
+      "significance": 433
     },
     {
       "id": "us7000u8wl",
@@ -145,66 +181,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8sg",
       "tsunami": 0,
       "significance": 385
-    },
-    {
-      "id": "us7000u8ry",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-27T04:49:56.998000+00:00",
-      "latitude": -6.1334,
-      "longitude": 130.6849,
-      "depth_km": 118.62,
-      "place": "235 km WSW of Tual, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ry",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u8rs",
-      "magnitude": 5.4,
-      "origin_time_utc": "2026-12-27T04:03:08.377000+00:00",
-      "latitude": -3.1129,
-      "longitude": 127.2231,
-      "depth_km": 10.0,
-      "place": "124 km WNW of Ambon, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs",
-      "tsunami": 0,
-      "significance": 449
-    },
-    {
-      "id": "us7000u8rj",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-27T03:28:22.772000+00:00",
-      "latitude": -19.471,
-      "longitude": -69.1896,
-      "depth_km": 112.964,
-      "place": "30 km SE of Camiña, Chile",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj",
-      "tsunami": 0,
-      "significance": 341
-    },
-    {
-      "id": "us7000u8ra",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-12-27T02:30:34.799000+00:00",
-      "latitude": 5.326,
-      "longitude": 126.5033,
-      "depth_km": 96.612,
-      "place": "115 km E of Sarangani, Philippines",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra",
-      "tsunami": 0,
-      "significance": 400
-    },
-    {
-      "id": "us7000u8r8",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-27T01:59:25.597000+00:00",
-      "latitude": -7.3514,
-      "longitude": 127.6472,
-      "depth_km": 10.0,
-      "place": "147 km NNE of Lospalos, Timor Leste",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8r8",
-      "tsunami": 0,
-      "significance": 312
     }
   ]
 }

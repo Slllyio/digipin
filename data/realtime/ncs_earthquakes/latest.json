@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-12-28T00:18:10Z",
+  "generated_at_iso": "2026-12-28T07:11:30Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-28 06:51:15|36.303,69.696",
+      "magnitude": 4.0,
+      "origin_time": "2026-12-28 06:51:15",
+      "latitude": 36.303,
+      "longitude": 69.696,
+      "depth_km": 139.0,
+      "region": "Afghanistan",
+      "location": "116km SW of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-28 06:49:16|26.593,92.561",
+      "magnitude": 3.3,
+      "origin_time": "2026-12-28 06:49:16",
+      "latitude": 26.593,
+      "longitude": 92.561,
+      "depth_km": 15.0,
+      "region": "Sonitpur, Assam",
+      "location": "24km WSW of Tezpur, Assam, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-28 06:39:52|27.997,92.747",
+      "magnitude": 4.0,
+      "origin_time": "2026-12-28 06:39:52",
+      "latitude": 27.997,
+      "longitude": 92.747,
+      "depth_km": 10.0,
+      "region": "Kurung Kumey, Arunachal Pradesh",
+      "location": "97km ENE of Tawang, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-28 03:41:39|36.417,71.170",
       "magnitude": 5.3,
@@ -1617,39 +1650,6 @@
       "depth_km": 150.0,
       "region": "Tibet",
       "location": "328km NNW of Basar, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-14 03:08:22|37.048,71.456",
-      "magnitude": 3.2,
-      "origin_time": "2026-12-14 03:08:22",
-      "latitude": 37.048,
-      "longitude": 71.456,
-      "depth_km": 98.0,
-      "region": "Tajikistan",
-      "location": "80km E of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-14 01:46:55|26.170,93.598",
-      "magnitude": 3.4,
-      "origin_time": "2026-12-14 01:46:55",
-      "latitude": 26.17,
-      "longitude": 93.598,
-      "depth_km": 25.0,
-      "region": "Karbi Anglong, Assam",
-      "location": "31km NNW of Dimapur, Nagaland, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-14 00:55:46|25.136,96.321",
-      "magnitude": 3.3,
-      "origin_time": "2026-12-14 00:55:46",
-      "latitude": 25.136,
-      "longitude": 96.321,
-      "depth_km": 135.0,
-      "region": "Myanmar",
-      "location": "186km E of Ukhrul, Manipur, India",
       "review_status": "Reviewed"
     }
   ]
