@@ -1,7 +1,79 @@
 {
-  "generated_at_iso": "2026-12-28T07:11:28Z",
-  "count": 15,
+  "generated_at_iso": "2026-12-28T17:50:36Z",
+  "count": 16,
   "records": [
+    {
+      "id": "us7000u90m",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-28T14:25:23.613000+00:00",
+      "latitude": -21.0791,
+      "longitude": -178.5066,
+      "depth_km": 535.469,
+      "place": "Fiji region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u90m",
+      "tsunami": 0,
+      "significance": 369
+    },
+    {
+      "id": "us7000u8zz",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-28T11:26:32.865000+00:00",
+      "latitude": 35.4687,
+      "longitude": 26.6019,
+      "depth_km": 10.0,
+      "place": "29 km W of Fry, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zz",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us7000u8zy",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-28T11:03:54.130000+00:00",
+      "latitude": 51.5955,
+      "longitude": 176.8934,
+      "depth_km": 10.0,
+      "place": "289 km ESE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zy",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u8zv",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-28T10:27:14.919000+00:00",
+      "latitude": 35.572,
+      "longitude": 26.5551,
+      "depth_km": 10.0,
+      "place": "37 km WNW of Fry, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zv",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us7000u8z2",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-28T07:21:05.135000+00:00",
+      "latitude": -29.7404,
+      "longitude": -71.4942,
+      "depth_km": 50.372,
+      "place": "27 km NNW of Coquimbo, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z2",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u8z1",
+      "magnitude": 5.6,
+      "origin_time_utc": "2026-12-28T07:08:44.591000+00:00",
+      "latitude": -17.9939,
+      "longitude": -177.8961,
+      "depth_km": 618.708,
+      "place": "295 km E of Levuka, Fiji",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z1",
+      "tsunami": 0,
+      "significance": 482
+    },
     {
       "id": "us7000u8y8",
       "magnitude": 4.6,
@@ -64,7 +136,7 @@
     },
     {
       "id": "us7000u8wl",
-      "magnitude": 5.8,
+      "magnitude": 5.7,
       "origin_time_utc": "2026-12-27T21:43:33.640000+00:00",
       "latitude": -3.5039,
       "longitude": 148.8987,
@@ -72,7 +144,7 @@
       "place": "234 km WSW of Kavieng, Papua New Guinea",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl",
       "tsunami": 0,
-      "significance": 518
+      "significance": 500
     },
     {
       "id": "us7000u8wk",
@@ -89,11 +161,11 @@
     {
       "id": "us7000u8wj",
       "magnitude": 5.8,
-      "origin_time_utc": "2026-12-27T21:29:19.544000+00:00",
-      "latitude": -3.3174,
-      "longitude": 148.6842,
+      "origin_time_utc": "2026-12-27T21:29:19.461000+00:00",
+      "latitude": -3.3242,
+      "longitude": 148.7332,
       "depth_km": 10.0,
-      "place": "211 km SE of Lorengau, Papua New Guinea",
+      "place": "216 km SE of Lorengau, Papua New Guinea",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj",
       "tsunami": 0,
       "significance": 518
@@ -121,66 +193,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wa",
       "tsunami": 0,
       "significance": 340
-    },
-    {
-      "id": "us7000u8uh",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-27T13:59:07.547000+00:00",
-      "latitude": 49.5963,
-      "longitude": 85.1826,
-      "depth_km": 29.806,
-      "place": "68 km ESE of Maleyevsk, Kazakhstan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8uh",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u8tp",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-27T12:29:03.508000+00:00",
-      "latitude": 32.9329,
-      "longitude": 76.3612,
-      "depth_km": 10.0,
-      "place": "47 km NNE of Chamba, India",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tp",
-      "tsunami": 0,
-      "significance": 373
-    },
-    {
-      "id": "us7000u8tj",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-27T11:47:22.498000+00:00",
-      "latitude": 57.7208,
-      "longitude": -32.7721,
-      "depth_km": 10.0,
-      "place": "Reykjanes Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tj",
-      "tsunami": 0,
-      "significance": 385
-    },
-    {
-      "id": "us7000u8tg",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-27T11:27:48.593000+00:00",
-      "latitude": 57.8537,
-      "longitude": -32.8488,
-      "depth_km": 10.0,
-      "place": "Reykjanes Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tg",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us7000u8sg",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-27T08:41:30.972000+00:00",
-      "latitude": -60.0381,
-      "longitude": -27.9694,
-      "depth_km": 149.949,
-      "place": "South Sandwich Islands region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8sg",
-      "tsunami": 0,
-      "significance": 385
     }
   ]
 }

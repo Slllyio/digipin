@@ -1,7 +1,95 @@
 {
-  "generated_at_iso": "2026-12-28T07:11:30Z",
+  "generated_at_iso": "2026-12-28T17:50:38Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-28 19:36:39|22.822,94.455",
+      "magnitude": 3.6,
+      "origin_time": "2026-12-28 19:36:39",
+      "latitude": 22.822,
+      "longitude": 94.455,
+      "depth_km": 82.0,
+      "region": "Myanmar",
+      "location": "135km ESE of Champhai, Mizoram, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-28 18:30:50|14.621,74.078",
+      "magnitude": 3.8,
+      "origin_time": "2026-12-28 18:30:50",
+      "latitude": 14.621,
+      "longitude": 74.078,
+      "depth_km": 14.0,
+      "region": "Arabian Sea",
+      "location": "74km S of Margao, Goa, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-28 15:30:22|26.463,92.352",
+      "magnitude": 2.6,
+      "origin_time": "2026-12-28 15:30:22",
+      "latitude": 26.463,
+      "longitude": 92.352,
+      "depth_km": 20.0,
+      "region": "Morigaon, Assam",
+      "location": "48km WSW of Tezpur, Assam, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-28 15:24:21|26.717,92.335",
+      "magnitude": 3.0,
+      "origin_time": "2026-12-28 15:24:21",
+      "latitude": 26.717,
+      "longitude": 92.335,
+      "depth_km": 9.0,
+      "region": "Udalguri, Assam",
+      "location": "46km W of Tezpur, Assam, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-28 15:09:42|32.577,94.028",
+      "magnitude": 4.5,
+      "origin_time": "2026-12-28 15:09:42",
+      "latitude": 32.577,
+      "longitude": 94.028,
+      "depth_km": 80.0,
+      "region": "China",
+      "location": "507km NNW of Pangin, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-28 14:37:21|32.891,76.131",
+      "magnitude": 2.0,
+      "origin_time": "2026-12-28 14:37:21",
+      "latitude": 32.891,
+      "longitude": 76.131,
+      "depth_km": 5.0,
+      "region": "Chamba, Himachal Pradesh",
+      "location": "76km NNW of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-28 14:35:36|32.914,76.014",
+      "magnitude": 2.6,
+      "origin_time": "2026-12-28 14:35:36",
+      "latitude": 32.914,
+      "longitude": 76.014,
+      "depth_km": 5.0,
+      "region": "Doda, Jammu and Kashmir",
+      "location": "82km NNW of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-28 13:23:44|36.160,69.292",
+      "magnitude": 4.3,
+      "origin_time": "2026-12-28 13:23:44",
+      "latitude": 36.16,
+      "longitude": 69.292,
+      "depth_km": 112.0,
+      "region": "Afghanistan",
+      "location": "153km SW of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-28 06:51:15|36.303,69.696",
       "magnitude": 4.0,
@@ -1562,94 +1650,6 @@
       "depth_km": 184.0,
       "region": "Afghanistan",
       "location": "96km SSW of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-14 17:25:46|37.418,75.995",
-      "magnitude": 4.1,
-      "origin_time": "2026-12-14 17:25:46",
-      "latitude": 37.418,
-      "longitude": 75.995,
-      "depth_km": 130.0,
-      "region": "Xinjiang",
-      "location": "318km N of Kargil, Laddakh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-14 14:30:37|0.182,67.282",
-      "magnitude": 4.7,
-      "origin_time": "2026-12-14 14:30:37",
-      "latitude": 0.182,
-      "longitude": 67.282,
-      "depth_km": 10.0,
-      "region": "Indian Ocean",
-      "location": "822km WSW of Male, Maldives",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-14 14:09:31|36.245,71.150",
-      "magnitude": 4.1,
-      "origin_time": "2026-12-14 14:09:31",
-      "latitude": 36.245,
-      "longitude": 71.15,
-      "depth_km": 74.0,
-      "region": "Afghanistan",
-      "location": "109km SSE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-14 10:22:07|37.292,73.182",
-      "magnitude": 4.0,
-      "origin_time": "2026-12-14 10:22:07",
-      "latitude": 37.292,
-      "longitude": 73.182,
-      "depth_km": 125.0,
-      "region": "Afghanistan",
-      "location": "234km E of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-14 09:30:54|38.716,72.134",
-      "magnitude": 3.7,
-      "origin_time": "2026-12-14 09:30:54",
-      "latitude": 38.716,
-      "longitude": 72.134,
-      "depth_km": 12.0,
-      "region": "Tajikistan",
-      "location": "227km NE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-14 05:23:37|24.747,94.780",
-      "magnitude": 2.8,
-      "origin_time": "2026-12-14 05:23:37",
-      "latitude": 24.747,
-      "longitude": 94.78,
-      "depth_km": 150.0,
-      "region": "Myanmar",
-      "location": "36km SE of Ukhrul, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-14 04:52:53|27.868,94.195",
-      "magnitude": 2.6,
-      "origin_time": "2026-12-14 04:52:53",
-      "latitude": 27.868,
-      "longitude": 94.195,
-      "depth_km": 7.0,
-      "region": "Upper Subansiri, Arunachal Pradesh",
-      "location": "50km WSW of Basar, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-14 04:30:38|30.643,93.228",
-      "magnitude": 3.8,
-      "origin_time": "2026-12-14 04:30:38",
-      "latitude": 30.643,
-      "longitude": 93.228,
-      "depth_km": 150.0,
-      "region": "Tibet",
-      "location": "328km NNW of Basar, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     }
   ]
