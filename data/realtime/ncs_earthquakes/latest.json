@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-12-29T08:47:07Z",
+  "generated_at_iso": "2026-12-29T16:57:15Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-29 21:33:02|32.897,75.994",
+      "magnitude": 2.0,
+      "origin_time": "2026-12-29 21:33:02",
+      "latitude": 32.897,
+      "longitude": 75.994,
+      "depth_km": 5.0,
+      "region": "Doda, Jammu and Kashmir",
+      "location": "81km NNW of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-29 16:19:29|38.483,69.873",
+      "magnitude": 3.4,
+      "origin_time": "2026-12-29 16:19:29",
+      "latitude": 38.483,
+      "longitude": 69.873,
+      "depth_km": 10.0,
+      "region": "Tajikistan",
+      "location": "94km E of Dushanbe, Tajikistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-29 14:19:48|19.985,70.935",
+      "magnitude": 3.9,
+      "origin_time": "2026-12-29 14:19:48",
+      "latitude": 19.985,
+      "longitude": 70.935,
+      "depth_km": 10.0,
+      "region": "Arabian Sea",
+      "location": "227km WNW of Mumbai, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-29 09:22:24|35.630,77.389",
       "magnitude": 3.1,
@@ -1617,39 +1650,6 @@
       "depth_km": 10.0,
       "region": "Tibet",
       "location": "286km N of Tawang, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-16 15:05:42|36.886,69.884",
-      "magnitude": 3.1,
-      "origin_time": "2026-12-16 15:05:42",
-      "latitude": 36.886,
-      "longitude": 69.884,
-      "depth_km": 185.0,
-      "region": "Afghanistan",
-      "location": "63km WSW of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-16 14:38:24|18.436,73.834",
-      "magnitude": 2.3,
-      "origin_time": "2026-12-16 14:38:24",
-      "latitude": 18.436,
-      "longitude": 73.834,
-      "depth_km": 10.0,
-      "region": "Pune, Maharashtra",
-      "location": "9km SSW of Pune, Maharashtra, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-16 10:36:19|36.579,71.390",
-      "magnitude": 4.0,
-      "origin_time": "2026-12-16 10:36:19",
-      "latitude": 36.579,
-      "longitude": 71.39,
-      "depth_km": 140.0,
-      "region": "Afghanistan",
-      "location": "94km SE of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]
