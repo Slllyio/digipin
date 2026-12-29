@@ -1,7 +1,51 @@
 {
-  "generated_at_iso": "2026-12-29T01:29:34Z",
+  "generated_at_iso": "2026-12-29T08:47:07Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-29 09:22:24|35.630,77.389",
+      "magnitude": 3.1,
+      "origin_time": "2026-12-29 09:22:24",
+      "latitude": 35.63,
+      "longitude": 77.389,
+      "depth_km": 10.0,
+      "region": "Leh, Ladakh",
+      "location": "158km N of Alchi(Leh),Ladakh,India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-29 09:12:51|26.778,92.246",
+      "magnitude": 2.8,
+      "origin_time": "2026-12-29 09:12:51",
+      "latitude": 26.778,
+      "longitude": 92.246,
+      "depth_km": 13.0,
+      "region": "Udalguri, Assam",
+      "location": "56km WNW of Tezpur, Assam, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-29 09:04:08|32.936,76.107",
+      "magnitude": 2.5,
+      "origin_time": "2026-12-29 09:04:08",
+      "latitude": 32.936,
+      "longitude": 76.107,
+      "depth_km": 5.0,
+      "region": "Chamba, Himachal Pradesh",
+      "location": "82km NNW of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-29 08:24:28|32.740,94.079",
+      "magnitude": 4.2,
+      "origin_time": "2026-12-29 08:24:28",
+      "latitude": 32.74,
+      "longitude": 94.079,
+      "depth_km": 10.0,
+      "region": "China",
+      "location": "524km NNW of Pangin, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-29 05:35:23|37.238,71.715",
       "magnitude": 4.5,
@@ -22,6 +66,17 @@
       "depth_km": 90.0,
       "region": "Afghanistan",
       "location": "118km S of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-29 05:02:49|16.548,76.155",
+      "magnitude": 3.0,
+      "origin_time": "2026-12-29 05:02:49",
+      "latitude": 16.548,
+      "longitude": 76.155,
+      "depth_km": 5.0,
+      "region": "Vijayapura, Karnataka",
+      "location": "138km NNW of Hampi, Karnataka, India",
       "review_status": "Reviewed"
     },
     {
@@ -176,6 +231,17 @@
       "depth_km": 15.0,
       "region": "Sonitpur, Assam",
       "location": "24km WSW of Tezpur, Assam, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-28 06:48:52|12.340,75.161",
+      "magnitude": 3.2,
+      "origin_time": "2026-12-28 06:48:52",
+      "latitude": 12.34,
+      "longitude": 75.161,
+      "depth_km": 5.0,
+      "region": "Kasargod, Keralam",
+      "location": "56km NNW of Kannur, Kerala, India",
       "review_status": "Reviewed"
     },
     {
@@ -1584,72 +1650,6 @@
       "depth_km": 140.0,
       "region": "Afghanistan",
       "location": "94km SE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-16 00:24:14|39.584,74.105",
-      "magnitude": 4.9,
-      "origin_time": "2026-12-16 00:24:14",
-      "latitude": 39.584,
-      "longitude": 74.105,
-      "depth_km": 10.0,
-      "region": "Xinjiang",
-      "location": "368km S of Bishkek, Kyrgyzstan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-15 23:58:28|25.034,94.875",
-      "magnitude": 3.6,
-      "origin_time": "2026-12-15 23:58:28",
-      "latitude": 25.034,
-      "longitude": 94.875,
-      "depth_km": 115.0,
-      "region": "Myanmar",
-      "location": "41km ENE of Ukhrul, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-15 22:32:18|35.174,73.882",
-      "magnitude": 3.8,
-      "origin_time": "2026-12-15 22:32:18",
-      "latitude": 35.174,
-      "longitude": 73.882,
-      "depth_km": 115.0,
-      "region": "Pakistan",
-      "location": "133km NNW of Gulmarg, Jammu and Kashmir, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-15 22:28:45|36.987,71.644",
-      "magnitude": 3.6,
-      "origin_time": "2026-12-15 22:28:45",
-      "latitude": 36.987,
-      "longitude": 71.644,
-      "depth_km": 124.0,
-      "region": "Tajikistan",
-      "location": "97km E of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-15 19:53:06|36.587,77.186",
-      "magnitude": 3.8,
-      "origin_time": "2026-12-15 19:53:06",
-      "latitude": 36.587,
-      "longitude": 77.186,
-      "depth_km": 158.0,
-      "region": "Xinjiang",
-      "location": "245km NNE of Kargil, Laddakh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-15 14:07:58|33.012,75.831",
-      "magnitude": 3.2,
-      "origin_time": "2026-12-15 14:07:58",
-      "latitude": 33.012,
-      "longitude": 75.831,
-      "depth_km": 5.0,
-      "region": "Doda, Jammu & Kashmir",
-      "location": "83km E of Katra, Jammu and Kashmir, India",
       "review_status": "Reviewed"
     }
   ]

@@ -1,7 +1,19 @@
 {
-  "generated_at_iso": "2026-12-29T01:29:39Z",
-  "count": 13,
+  "generated_at_iso": "2026-12-29T08:47:20Z",
+  "count": 10,
   "records": [
+    {
+      "id": "us7000u94w",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-29T04:46:17.367000+00:00",
+      "latitude": -14.2084,
+      "longitude": -13.7961,
+      "depth_km": 10.0,
+      "place": "southern Mid-Atlantic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w",
+      "tsunami": 0,
+      "significance": 385
+    },
     {
       "id": "us7000u93a",
       "magnitude": 4.7,
@@ -109,54 +121,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zv",
       "tsunami": 0,
       "significance": 385
-    },
-    {
-      "id": "us7000u8z2",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-28T07:21:05.135000+00:00",
-      "latitude": -29.7404,
-      "longitude": -71.4942,
-      "depth_km": 50.372,
-      "place": "27 km NNW of Coquimbo, Chile",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z2",
-      "tsunami": 0,
-      "significance": 313
-    },
-    {
-      "id": "us7000u8z1",
-      "magnitude": 5.6,
-      "origin_time_utc": "2026-12-28T07:08:44.591000+00:00",
-      "latitude": -17.9939,
-      "longitude": -177.8961,
-      "depth_km": 618.708,
-      "place": "295 km E of Levuka, Fiji",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z1",
-      "tsunami": 0,
-      "significance": 482
-    },
-    {
-      "id": "us7000u8y8",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-28T02:10:39.402000+00:00",
-      "latitude": -14.0998,
-      "longitude": -74.1448,
-      "depth_km": 84.579,
-      "place": "24 km WSW of Apongo, Peru",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y8",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u8y2",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-28T01:37:14.901000+00:00",
-      "latitude": -5.3502,
-      "longitude": 68.7262,
-      "depth_km": 10.0,
-      "place": "Chagos Archipelago region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y2",
-      "tsunami": 0,
-      "significance": 326
     }
   ]
 }
