@@ -1,7 +1,67 @@
 {
-  "generated_at_iso": "2026-12-30T18:06:06Z",
-  "count": 7,
+  "generated_at_iso": "2026-12-30T23:37:36Z",
+  "count": 11,
   "records": [
+    {
+      "id": "us7000u9fv",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-30T21:24:59.949000+00:00",
+      "latitude": -0.1716,
+      "longitude": -18.1903,
+      "depth_km": 10.0,
+      "place": "central Mid-Atlantic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fv",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u9fb",
+      "magnitude": 4.5,
+      "origin_time_utc": "2026-12-30T20:41:46.170000+00:00",
+      "latitude": 18.0594,
+      "longitude": -99.496,
+      "depth_km": 72.831,
+      "place": "5 km N of Ahuehuepan, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fb",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u9f6",
+      "magnitude": 5.4,
+      "origin_time_utc": "2026-12-30T20:25:18.091000+00:00",
+      "latitude": -15.3972,
+      "longitude": -173.6792,
+      "depth_km": 105.919,
+      "place": "62 km NNE of Hihifo, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6",
+      "tsunami": 0,
+      "significance": 449
+    },
+    {
+      "id": "us7000u9ey",
+      "magnitude": 5.1,
+      "origin_time_utc": "2026-12-30T19:56:50.098000+00:00",
+      "latitude": -12.6749,
+      "longitude": 88.2862,
+      "depth_km": 10.0,
+      "place": "South Indian Ocean",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey",
+      "tsunami": 0,
+      "significance": 400
+    },
+    {
+      "id": "us7000u9ec",
+      "magnitude": 4.8,
+      "origin_time_utc": "2026-12-30T18:23:02.959000+00:00",
+      "latitude": -17.577,
+      "longitude": -172.0961,
+      "depth_km": 10.0,
+      "place": "232 km ENE of Neiafu, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ec",
+      "tsunami": 0,
+      "significance": 354
+    },
     {
       "id": "us7000u9df",
       "magnitude": 4.6,
@@ -73,18 +133,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah",
       "tsunami": 0,
       "significance": 400
-    },
-    {
-      "id": "us7000u99t",
-      "magnitude": 4.9,
-      "origin_time_utc": "2026-12-29T23:12:44.433000+00:00",
-      "latitude": -60.7182,
-      "longitude": -25.9346,
-      "depth_km": 10.0,
-      "place": "South Sandwich Islands region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u99t",
-      "tsunami": 0,
-      "significance": 369
     }
   ]
 }

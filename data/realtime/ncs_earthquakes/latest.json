@@ -1,7 +1,51 @@
 {
-  "generated_at_iso": "2026-12-30T18:06:12Z",
+  "generated_at_iso": "2026-12-30T23:38:20Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-31 04:43:12|36.145,70.116",
+      "magnitude": 4.0,
+      "origin_time": "2026-12-31 04:43:12",
+      "latitude": 36.145,
+      "longitude": 70.116,
+      "depth_km": 118.0,
+      "region": "Afghanistan",
+      "location": "113km SSW of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-31 01:49:01|27.323,90.087",
+      "magnitude": 2.8,
+      "origin_time": "2026-12-31 01:49:01",
+      "latitude": 27.323,
+      "longitude": 90.087,
+      "depth_km": 5.0,
+      "region": "Bhutan",
+      "location": "47km ESE of Thimphu, Bhutan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-31 01:20:30|27.424,88.384",
+      "magnitude": 2.9,
+      "origin_time": "2026-12-31 01:20:30",
+      "latitude": 27.424,
+      "longitude": 88.384,
+      "depth_km": 5.0,
+      "region": "Namchi, Sikkim",
+      "location": "13km N of Ravangla, Sikkim, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-30 23:47:24|28.752,76.665",
+      "magnitude": 2.0,
+      "origin_time": "2026-12-30 23:47:24",
+      "latitude": 28.752,
+      "longitude": 76.665,
+      "depth_km": 9.0,
+      "region": "Jhajjar, Haryana",
+      "location": "16km N of Jhajjar, Haryana",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-30 19:47:10|37.213,71.836",
       "magnitude": 4.5,
@@ -1606,50 +1650,6 @@
       "depth_km": 188.0,
       "region": "Afghanistan",
       "location": "52km SSE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 04:06:02|36.043,73.774",
-      "magnitude": 4.3,
-      "origin_time": "2026-12-18 04:06:02",
-      "latitude": 36.043,
-      "longitude": 73.774,
-      "depth_km": 119.0,
-      "region": "Leh, Ladakh",
-      "location": "228km NNW of Gulmarg, Jammu and Kashmir, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 03:17:28|23.437,93.927",
-      "magnitude": 3.2,
-      "origin_time": "2026-12-18 03:17:28",
-      "latitude": 23.437,
-      "longitude": 93.927,
-      "depth_km": 104.0,
-      "region": "Myanmar",
-      "location": "61km E of Champhai, Mizoram, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 03:11:38|37.131,71.759",
-      "magnitude": 3.3,
-      "origin_time": "2026-12-18 03:11:38",
-      "latitude": 37.131,
-      "longitude": 71.759,
-      "depth_km": 140.0,
-      "region": "Tajikistan",
-      "location": "107km E of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 02:00:49|25.703,90.604",
-      "magnitude": 2.3,
-      "origin_time": "2026-12-18 02:00:49",
-      "latitude": 25.703,
-      "longitude": 90.604,
-      "depth_km": 5.0,
-      "region": "East Garo Hills, Meghalaya",
-      "location": "45km ENE of Tura, Meghalaya, India",
       "review_status": "Reviewed"
     }
   ]
