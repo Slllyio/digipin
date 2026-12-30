@@ -1,7 +1,43 @@
 {
-  "generated_at_iso": "2026-12-30T10:43:29Z",
+  "generated_at_iso": "2026-12-30T18:06:06Z",
   "count": 7,
   "records": [
+    {
+      "id": "us7000u9df",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-30T15:26:58.186000+00:00",
+      "latitude": 34.9781,
+      "longitude": 23.6644,
+      "depth_km": 52.553,
+      "place": "28 km S of Palaióchora, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9df",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u9d9",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-30T14:11:07.320000+00:00",
+      "latitude": 9.3879,
+      "longitude": 126.1867,
+      "depth_km": 78.414,
+      "place": "11 km N of Cortes, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d9",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u9d2",
+      "magnitude": 6.0,
+      "origin_time_utc": "2026-12-30T13:08:41.538000+00:00",
+      "latitude": -23.9806,
+      "longitude": -66.7402,
+      "depth_km": 186.875,
+      "place": "50 km WNW of San Antonio de los Cobres, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
+      "tsunami": 0,
+      "significance": 555
+    },
     {
       "id": "us7000u9ay",
       "magnitude": 5.1,
@@ -49,42 +85,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u99t",
       "tsunami": 0,
       "significance": 369
-    },
-    {
-      "id": "us7000u983",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-29T17:01:53.715000+00:00",
-      "latitude": -10.6589,
-      "longitude": 164.8563,
-      "depth_km": 77.242,
-      "place": "103 km W of Lata, Solomon Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u983",
-      "tsunami": 0,
-      "significance": 385
-    },
-    {
-      "id": "us7000u97x",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-29T16:03:36.896000+00:00",
-      "latitude": 27.4162,
-      "longitude": 142.87,
-      "depth_km": 10.0,
-      "place": "Bonin Islands, Japan region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97x",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u97g",
-      "magnitude": 5.3,
-      "origin_time_utc": "2026-12-29T13:17:41.976000+00:00",
-      "latitude": -21.3759,
-      "longitude": -174.4942,
-      "depth_km": 10.0,
-      "place": "48 km E of ‘Ohonua, Tonga",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g",
-      "tsunami": 0,
-      "significance": 432
     }
   ]
 }

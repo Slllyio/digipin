@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-12-30T10:43:33Z",
+  "generated_at_iso": "2026-12-30T18:06:12Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-30 19:47:10|37.213,71.836",
+      "magnitude": 4.5,
+      "origin_time": "2026-12-30 19:47:10",
+      "latitude": 37.213,
+      "longitude": 71.836,
+      "depth_km": 138.0,
+      "region": "Tajikistan",
+      "location": "114km E of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-30 18:02:49|33.065,76.486",
+      "magnitude": 3.0,
+      "origin_time": "2026-12-30 18:02:49",
+      "latitude": 33.065,
+      "longitude": 76.486,
+      "depth_km": 10.0,
+      "region": "Chamba, Himachal Pradesh",
+      "location": "95km N of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-30 17:21:53|23.931,92.972",
+      "magnitude": 3.4,
+      "origin_time": "2026-12-30 17:21:53",
+      "latitude": 23.931,
+      "longitude": 92.972,
+      "depth_km": 10.0,
+      "region": "Aizawl, Mizoram",
+      "location": "24km W of Ngopa, Mizoram, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-30 07:30:47|33.080,76.054",
       "magnitude": 2.6,
@@ -1617,39 +1650,6 @@
       "depth_km": 5.0,
       "region": "East Garo Hills, Meghalaya",
       "location": "45km ENE of Tura, Meghalaya, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 01:38:08|37.253,71.091",
-      "magnitude": 3.0,
-      "origin_time": "2026-12-18 01:38:08",
-      "latitude": 37.253,
-      "longitude": 71.091,
-      "depth_km": 86.0,
-      "region": "Afghanistan",
-      "location": "50km ENE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-17 17:47:35|37.561,95.114",
-      "magnitude": 4.2,
-      "origin_time": "2026-12-17 17:47:35",
-      "latitude": 37.561,
-      "longitude": 95.114,
-      "depth_km": 10.0,
-      "region": "China",
-      "location": "1047km N of Pangin, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-17 16:46:50|27.100,91.337",
-      "magnitude": 2.2,
-      "origin_time": "2026-12-17 16:46:50",
-      "latitude": 27.1,
-      "longitude": 91.337,
-      "depth_km": 10.0,
-      "region": "Bhutan",
-      "location": "75km SW of Tawang, Arunachal Pradesh, India",
       "review_status": "Reviewed"
     }
   ]
