@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-29T22:36:34Z",
-  "count": 7,
+  "generated_at_iso": "2026-12-30T03:01:26Z",
+  "count": 8,
   "records": [
+    {
+      "id": "us7000u9ah",
+      "magnitude": 5.1,
+      "origin_time_utc": "2026-12-30T02:14:09.215000+00:00",
+      "latitude": 40.7188,
+      "longitude": 140.8193,
+      "depth_km": 10.321,
+      "place": "13 km SSE of Aomori, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah",
+      "tsunami": 0,
+      "significance": 400
+    },
+    {
+      "id": "us7000u99t",
+      "magnitude": 4.9,
+      "origin_time_utc": "2026-12-29T23:12:44.433000+00:00",
+      "latitude": -60.7182,
+      "longitude": -25.9346,
+      "depth_km": 10.0,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u99t",
+      "tsunami": 0,
+      "significance": 369
+    },
     {
       "id": "us7000u983",
       "magnitude": 5.0,
@@ -73,18 +97,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w",
       "tsunami": 0,
       "significance": 385
-    },
-    {
-      "id": "us7000u93a",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-29T01:08:14.392000+00:00",
-      "latitude": -31.2929,
-      "longitude": 58.3322,
-      "depth_km": 10.0,
-      "place": "Southwest Indian Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u93a",
-      "tsunami": 0,
-      "significance": 340
     }
   ]
 }
