@@ -1,7 +1,18 @@
 {
-  "generated_at_iso": "2026-12-30T03:01:08Z",
+  "generated_at_iso": "2026-12-30T10:43:33Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-30 07:30:47|33.080,76.054",
+      "magnitude": 2.6,
+      "origin_time": "2026-12-30 07:30:47",
+      "latitude": 33.08,
+      "longitude": 76.054,
+      "depth_km": 5.0,
+      "region": "Doda, Jammu and Kashmir",
+      "location": "99km NNW of Dharamshala, Himachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-30 05:03:14|32.351,76.326",
       "magnitude": 2.5,
@@ -1639,17 +1650,6 @@
       "depth_km": 10.0,
       "region": "Bhutan",
       "location": "75km SW of Tawang, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-17 07:57:54|36.521,71.385",
-      "magnitude": 4.5,
-      "origin_time": "2026-12-17 07:57:54",
-      "latitude": 36.521,
-      "longitude": 71.385,
-      "depth_km": 126.0,
-      "region": "Afghanistan",
-      "location": "98km SE of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]

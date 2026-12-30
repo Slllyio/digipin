@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-30T03:01:26Z",
-  "count": 8,
+  "generated_at_iso": "2026-12-30T10:43:29Z",
+  "count": 7,
   "records": [
+    {
+      "id": "us7000u9ay",
+      "magnitude": 5.1,
+      "origin_time_utc": "2026-12-30T04:22:47.732000+00:00",
+      "latitude": -11.523,
+      "longitude": 165.6935,
+      "depth_km": 10.0,
+      "place": "88 km S of Lata, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay",
+      "tsunami": 0,
+      "significance": 400
+    },
+    {
+      "id": "us7000u9an",
+      "magnitude": 5.0,
+      "origin_time_utc": "2026-12-30T03:48:10.847000+00:00",
+      "latitude": -40.9735,
+      "longitude": -86.1878,
+      "depth_km": 10.0,
+      "place": "West Chile Rise",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an",
+      "tsunami": 0,
+      "significance": 385
+    },
     {
       "id": "us7000u9ah",
       "magnitude": 5.1,
@@ -61,42 +85,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g",
       "tsunami": 0,
       "significance": 432
-    },
-    {
-      "id": "us7000u96k",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-29T08:59:11.106000+00:00",
-      "latitude": 49.2113,
-      "longitude": 155.5883,
-      "depth_km": 35.0,
-      "place": "167 km SSW of Severo-Kuril’sk, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96k",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u96g",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-29T08:50:21.234000+00:00",
-      "latitude": 6.8046,
-      "longitude": -72.9947,
-      "depth_km": 142.952,
-      "place": "6 km NNW of Cepitá, Colombia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96g",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u94w",
-      "magnitude": 5.0,
-      "origin_time_utc": "2026-12-29T04:46:17.367000+00:00",
-      "latitude": -14.2084,
-      "longitude": -13.7961,
-      "depth_km": 10.0,
-      "place": "southern Mid-Atlantic Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w",
-      "tsunami": 0,
-      "significance": 385
     }
   ]
 }
