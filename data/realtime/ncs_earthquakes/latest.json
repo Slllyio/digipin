@@ -1,7 +1,29 @@
 {
-  "generated_at_iso": "2026-12-31T03:53:49Z",
+  "generated_at_iso": "2026-12-31T11:56:04Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-31 13:32:34|24.998,92.192",
+      "magnitude": 2.9,
+      "origin_time": "2026-12-31 13:32:34",
+      "latitude": 24.998,
+      "longitude": 92.192,
+      "depth_km": 14.0,
+      "region": "Bangladesh",
+      "location": "55km ESE of Cherrapunjee, Meghalaya, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-31 11:08:06|20.122,72.912",
+      "magnitude": 2.7,
+      "origin_time": "2026-12-31 11:08:06",
+      "latitude": 20.122,
+      "longitude": 72.912,
+      "depth_km": 5.0,
+      "region": "Palghar, Maharashtra",
+      "location": "92km W of Nashik, Maharashtra, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-31 09:00:33|27.414,88.540",
       "magnitude": 2.8,
@@ -11,6 +33,17 @@
       "depth_km": 5.0,
       "region": "Mangan, Sikkim",
       "location": "10km NW of Gangtok, Sikkim, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-31 08:08:14|29.372,80.798",
+      "magnitude": 3.2,
+      "origin_time": "2026-12-31 08:08:14",
+      "latitude": 29.372,
+      "longitude": 80.798,
+      "depth_km": 10.0,
+      "region": "Nepal",
+      "location": "60km ESE of Pithoragarh, Uttarakhand, India",
       "review_status": "Reviewed"
     },
     {
@@ -1617,39 +1650,6 @@
       "depth_km": 10.0,
       "region": "Alipurduar, West Bengal",
       "location": "84km S of Thimphu, Bhutan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 17:54:25|23.557,93.656",
-      "magnitude": 3.4,
-      "origin_time": "2026-12-18 17:54:25",
-      "latitude": 23.557,
-      "longitude": 93.656,
-      "depth_km": 45.0,
-      "region": "Myanmar",
-      "location": "35km ENE of Champhai, Mizoram, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 10:22:08|23.083,93.790",
-      "magnitude": 3.4,
-      "origin_time": "2026-12-18 10:22:08",
-      "latitude": 23.083,
-      "longitude": 93.79,
-      "depth_km": 88.0,
-      "region": "Myanmar",
-      "location": "62km SE of Champhai, Mizoram, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 08:41:36|34.682,73.129",
-      "magnitude": 3.6,
-      "origin_time": "2026-12-18 08:41:36",
-      "latitude": 34.682,
-      "longitude": 73.129,
-      "depth_km": 125.0,
-      "region": "Pakistan",
-      "location": "111km N of Islamabad, Pakistan",
       "review_status": "Reviewed"
     }
   ]

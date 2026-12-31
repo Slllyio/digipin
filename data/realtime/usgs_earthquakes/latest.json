@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2026-12-31T03:53:39Z",
-  "count": 12,
+  "generated_at_iso": "2026-12-31T11:56:01Z",
+  "count": 13,
   "records": [
+    {
+      "id": "us7000u9k0",
+      "magnitude": 4.7,
+      "origin_time_utc": "2026-12-31T06:44:19.787000+00:00",
+      "latitude": 16.0463,
+      "longitude": -90.2528,
+      "depth_km": 10.0,
+      "place": "23 km ESE of Flor de Cacao, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0",
+      "tsunami": 0,
+      "significance": 340
+    },
+    {
+      "id": "us7000u9jb",
+      "magnitude": 4.6,
+      "origin_time_utc": "2026-12-31T04:49:38.826000+00:00",
+      "latitude": 36.693,
+      "longitude": 21.6329,
+      "depth_km": 10.0,
+      "place": "15 km SSW of Methóni, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jb",
+      "tsunami": 0,
+      "significance": 326
+    },
     {
       "id": "us7000u9hv",
       "magnitude": 6.0,
@@ -12,7 +36,7 @@
       "place": "144 km S of Boyolangu, Indonesia",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
       "tsunami": 0,
-      "significance": 570
+      "significance": 577
     },
     {
       "id": "us7000u9hu",
@@ -133,18 +157,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
       "tsunami": 0,
       "significance": 555
-    },
-    {
-      "id": "us7000u9ay",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-12-30T04:22:47.732000+00:00",
-      "latitude": -11.523,
-      "longitude": 165.6935,
-      "depth_km": 10.0,
-      "place": "88 km S of Lata, Solomon Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay",
-      "tsunami": 0,
-      "significance": 400
     }
   ]
 }
