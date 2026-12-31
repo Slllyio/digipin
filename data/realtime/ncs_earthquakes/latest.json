@@ -1,7 +1,29 @@
 {
-  "generated_at_iso": "2026-12-30T23:38:20Z",
+  "generated_at_iso": "2026-12-31T03:53:49Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-31 09:00:33|27.414,88.540",
+      "magnitude": 2.8,
+      "origin_time": "2026-12-31 09:00:33",
+      "latitude": 27.414,
+      "longitude": 88.54,
+      "depth_km": 5.0,
+      "region": "Mangan, Sikkim",
+      "location": "10km NW of Gangtok, Sikkim, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-31 05:17:33|27.404,88.358",
+      "magnitude": 3.0,
+      "origin_time": "2026-12-31 05:17:33",
+      "latitude": 27.404,
+      "longitude": 88.358,
+      "depth_km": 5.0,
+      "region": "Namchi, Sikkim",
+      "location": "10km N of Ravangla, Sikkim, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-31 04:43:12|36.145,70.116",
       "magnitude": 4.0,
@@ -1628,28 +1650,6 @@
       "depth_km": 125.0,
       "region": "Pakistan",
       "location": "111km N of Islamabad, Pakistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 08:31:51|39.524,74.042",
-      "magnitude": 4.1,
-      "origin_time": "2026-12-18 08:31:51",
-      "latitude": 39.524,
-      "longitude": 74.042,
-      "depth_km": 15.0,
-      "region": "Xinjiang",
-      "location": "375km S of Bishkek, Kyrgyzstan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 06:02:26|36.670,70.793",
-      "magnitude": 2.6,
-      "origin_time": "2026-12-18 06:02:26",
-      "latitude": 36.67,
-      "longitude": 70.793,
-      "depth_km": 188.0,
-      "region": "Afghanistan",
-      "location": "52km SSE of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]
