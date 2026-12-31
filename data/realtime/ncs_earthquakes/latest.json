@@ -1,7 +1,62 @@
 {
-  "generated_at_iso": "2026-12-31T11:56:04Z",
+  "generated_at_iso": "2026-12-31T19:34:44Z",
   "count": 150,
   "records": [
+    {
+      "id": "2026-12-31 23:08:51|23.218,93.820",
+      "magnitude": 3.1,
+      "origin_time": "2026-12-31 23:08:51",
+      "latitude": 23.218,
+      "longitude": 93.82,
+      "depth_km": 105.0,
+      "region": "Myanmar",
+      "location": "56km ESE of Champhai, Mizoram, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-31 21:26:17|22.909,94.316",
+      "magnitude": 4.1,
+      "origin_time": "2026-12-31 21:26:17",
+      "latitude": 22.909,
+      "longitude": 94.316,
+      "depth_km": 129.0,
+      "region": "Myanmar",
+      "location": "117km ESE of Champhai, Mizoram, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-31 20:33:08|25.836,90.695",
+      "magnitude": 2.6,
+      "origin_time": "2026-12-31 20:33:08",
+      "latitude": 25.836,
+      "longitude": 90.695,
+      "depth_km": 5.0,
+      "region": "East Garo Hills, Meghalaya",
+      "location": "60km NE of Tura, Meghalaya, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-31 17:58:36|18.453,73.802",
+      "magnitude": 2.4,
+      "origin_time": "2026-12-31 17:58:36",
+      "latitude": 18.453,
+      "longitude": 73.802,
+      "depth_km": 9.0,
+      "region": "Pune, Maharashtra",
+      "location": "9km SW of Pune, Maharashtra, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-31 13:40:13|31.935,78.615",
+      "magnitude": 2.9,
+      "origin_time": "2026-12-31 13:40:13",
+      "latitude": 31.935,
+      "longitude": 78.615,
+      "depth_km": 10.0,
+      "region": "Kinnaur, Himachal Pradesh",
+      "location": "89km SSW of Hanley, Jammu & Kashmir, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-31 13:32:34|24.998,92.192",
       "magnitude": 2.9,
@@ -1595,61 +1650,6 @@
       "depth_km": 30.0,
       "region": "Karbi Anglong, Assam",
       "location": "51km SE of Tezpur, Assam, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 23:54:44|36.438,70.722",
-      "magnitude": 3.2,
-      "origin_time": "2026-12-18 23:54:44",
-      "latitude": 36.438,
-      "longitude": 70.722,
-      "depth_km": 200.0,
-      "region": "Afghanistan",
-      "location": "75km SSE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 22:00:23|29.784,80.511",
-      "magnitude": 2.5,
-      "origin_time": "2026-12-18 22:00:23",
-      "latitude": 29.784,
-      "longitude": 80.511,
-      "depth_km": 5.0,
-      "region": "Nepal",
-      "location": "36km NE of Pithoragarh, Uttarakhand, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 21:54:45|36.019,68.893",
-      "magnitude": 3.7,
-      "origin_time": "2026-12-18 21:54:45",
-      "latitude": 36.019,
-      "longitude": 68.893,
-      "depth_km": 10.0,
-      "region": "Afghanistan",
-      "location": "165km N of Kabul , Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 19:50:35|27.254,89.149",
-      "magnitude": 4.5,
-      "origin_time": "2026-12-18 19:50:35",
-      "latitude": 27.254,
-      "longitude": 89.149,
-      "depth_km": 10.0,
-      "region": "Bhutan",
-      "location": "53km WSW of Thimphu, Bhutan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-18 18:47:16|26.724,89.463",
-      "magnitude": 3.6,
-      "origin_time": "2026-12-18 18:47:16",
-      "latitude": 26.724,
-      "longitude": 89.463,
-      "depth_km": 10.0,
-      "region": "Alipurduar, West Bengal",
-      "location": "84km S of Thimphu, Bhutan",
       "review_status": "Reviewed"
     }
   ]
