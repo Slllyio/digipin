@@ -1,7 +1,55 @@
 {
-  "generated_at_iso": "2027-01-01T16:22:40Z",
-  "count": 5,
+  "generated_at_iso": "2027-01-01T22:23:34Z",
+  "count": 9,
   "records": [
+    {
+      "id": "us7000u9t0",
+      "magnitude": 5.2,
+      "origin_time_utc": "2027-01-01T20:35:32.406000+00:00",
+      "latitude": -20.7776,
+      "longitude": -173.8909,
+      "depth_km": 10.0,
+      "place": "117 km SSE of Pangai, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0",
+      "tsunami": 0,
+      "significance": 416
+    },
+    {
+      "id": "us7000u9sy",
+      "magnitude": 4.5,
+      "origin_time_utc": "2027-01-01T19:55:14.614000+00:00",
+      "latitude": -36.5458,
+      "longitude": -71.8433,
+      "depth_km": 82.156,
+      "place": "9 km N of Coihueco, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sy",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u9sx",
+      "magnitude": 4.5,
+      "origin_time_utc": "2027-01-01T19:43:41.417000+00:00",
+      "latitude": 52.2598,
+      "longitude": 159.2178,
+      "depth_km": 74.549,
+      "place": "92 km SE of Vilyuchinsk, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sx",
+      "tsunami": 0,
+      "significance": 312
+    },
+    {
+      "id": "us7000u9si",
+      "magnitude": 4.5,
+      "origin_time_utc": "2027-01-01T17:39:09.120000+00:00",
+      "latitude": -23.5374,
+      "longitude": 179.9625,
+      "depth_km": 543.112,
+      "place": "south of the Fiji Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9si",
+      "tsunami": 0,
+      "significance": 312
+    },
     {
       "id": "us7000u9qy",
       "magnitude": 4.6,

@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2027-01-01T16:22:44Z",
+  "generated_at_iso": "2027-01-01T22:23:34Z",
   "count": 150,
   "records": [
+    {
+      "id": "2027-01-02 03:18:19|33.876,98.117",
+      "magnitude": 4.6,
+      "origin_time": "2027-01-02 03:18:19",
+      "latitude": 33.876,
+      "longitude": 98.117,
+      "depth_km": 190.0,
+      "region": "China",
+      "location": "692km NNE of Pangin, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2027-01-02 01:26:41|12.632,75.639",
+      "magnitude": 2.9,
+      "origin_time": "2027-01-02 01:26:41",
+      "latitude": 12.632,
+      "longitude": 75.639,
+      "depth_km": 10.0,
+      "region": "Dakshina Kannada, Karnataka",
+      "location": "89km NNE of Kannur, Kerala, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2027-01-01 22:14:27|28.279,87.728",
+      "magnitude": 3.0,
+      "origin_time": "2027-01-01 22:14:27",
+      "latitude": 28.279,
+      "longitude": 87.728,
+      "depth_km": 10.0,
+      "region": "Tibet",
+      "location": "111km NNW of Yuksom, Sikkim, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2027-01-01 18:45:50|36.509,70.441",
       "magnitude": 3.5,
@@ -1617,39 +1650,6 @@
       "depth_km": 100.0,
       "region": "Afghanistan",
       "location": "102km SSE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-20 02:10:05|28.272,93.991",
-      "magnitude": 3.1,
-      "origin_time": "2026-12-20 02:10:05",
-      "latitude": 28.272,
-      "longitude": 93.991,
-      "depth_km": 10.0,
-      "region": "Upper Subansiri, Arunachal Pradesh",
-      "location": "75km WNW of Basar, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-19 21:59:22|36.463,71.364",
-      "magnitude": 3.5,
-      "origin_time": "2026-12-19 21:59:22",
-      "latitude": 36.463,
-      "longitude": 71.364,
-      "depth_km": 151.0,
-      "region": "Afghanistan",
-      "location": "101km SE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-19 21:45:22|31.264,77.897",
-      "magnitude": 3.5,
-      "origin_time": "2026-12-19 21:45:22",
-      "latitude": 31.264,
-      "longitude": 77.897,
-      "depth_km": 10.0,
-      "region": "Shimla, Himachal Pradesh",
-      "location": "71km ENE of Shimla, Himachal Pradesh, India",
       "review_status": "Reviewed"
     }
   ]
