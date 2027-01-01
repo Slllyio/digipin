@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2027-01-01T07:55:27Z",
+  "generated_at_iso": "2027-01-01T16:22:40Z",
   "count": 5,
   "records": [
+    {
+      "id": "us7000u9qy",
+      "magnitude": 4.6,
+      "origin_time_utc": "2027-01-01T08:21:52.777000+00:00",
+      "latitude": -20.3165,
+      "longitude": -177.6007,
+      "depth_km": 483.218,
+      "place": "257 km WNW of Houma, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u9qv",
+      "magnitude": 4.5,
+      "origin_time_utc": "2027-01-01T07:57:01.222000+00:00",
+      "latitude": -5.5896,
+      "longitude": 125.3039,
+      "depth_km": 9.654,
+      "place": "297 km ESE of Katobu, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv",
+      "tsunami": 0,
+      "significance": 312
+    },
     {
       "id": "us7000u9qi",
       "magnitude": 5.0,
@@ -37,30 +61,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8",
       "tsunami": 0,
       "significance": 354
-    },
-    {
-      "id": "us7000u9l8",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-31T13:02:45.928000+00:00",
-      "latitude": 37.7929,
-      "longitude": 19.781,
-      "depth_km": 10.0,
-      "place": "73 km SW of Lixoúri, Greece",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us7000u9kz",
-      "magnitude": 5.1,
-      "origin_time_utc": "2026-12-31T11:37:04.620000+00:00",
-      "latitude": -2.1748,
-      "longitude": 138.0829,
-      "depth_km": 25.572,
-      "place": "248 km ESE of Biak, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz",
-      "tsunami": 0,
-      "significance": 400
     }
   ]
 }

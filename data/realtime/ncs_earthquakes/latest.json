@@ -1,7 +1,51 @@
 {
-  "generated_at_iso": "2027-01-01T07:55:33Z",
+  "generated_at_iso": "2027-01-01T16:22:44Z",
   "count": 150,
   "records": [
+    {
+      "id": "2027-01-01 18:45:50|36.509,70.441",
+      "magnitude": 3.5,
+      "origin_time": "2027-01-01 18:45:50",
+      "latitude": 36.509,
+      "longitude": 70.441,
+      "depth_km": 140.0,
+      "region": "Afghanistan",
+      "location": "66km S of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2027-01-01 17:45:50|27.638,91.357",
+      "magnitude": 2.7,
+      "origin_time": "2027-01-01 17:45:50",
+      "latitude": 27.638,
+      "longitude": 91.357,
+      "depth_km": 10.0,
+      "region": "Bhutan",
+      "location": "51km W of Tawang, Arunachal Pradesh, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2027-01-01 14:50:59|20.916,79.325",
+      "magnitude": 2.5,
+      "origin_time": "2027-01-01 14:50:59",
+      "latitude": 20.916,
+      "longitude": 79.325,
+      "depth_km": 5.0,
+      "region": "Nagpur, Maharashtra",
+      "location": "35km SE of Nagpur, Maharashtra, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2027-01-01 14:40:33|25.101,86.293",
+      "magnitude": 3.7,
+      "origin_time": "2027-01-01 14:40:33",
+      "latitude": 25.101,
+      "longitude": 86.293,
+      "depth_km": 35.0,
+      "region": "Lakhisarai, Bihar",
+      "location": "78km E of Bihar Sharif, Bihar, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2027-01-01 10:33:03|25.630,89.543",
       "magnitude": 3.1,
@@ -209,6 +253,17 @@
       "depth_km": 5.0,
       "region": "Namchi, Sikkim",
       "location": "13km N of Ravangla, Sikkim, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-31 01:11:47|21.305,71.684",
+      "magnitude": 2.7,
+      "origin_time": "2026-12-31 01:11:47",
+      "latitude": 21.305,
+      "longitude": 71.684,
+      "depth_km": 5.0,
+      "region": "Bhavnagar, Gujarat",
+      "location": "119km W of Surat, Gujarat, India",
       "review_status": "Reviewed"
     },
     {
@@ -1595,61 +1650,6 @@
       "depth_km": 10.0,
       "region": "Shimla, Himachal Pradesh",
       "location": "71km ENE of Shimla, Himachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-19 19:43:57|36.359,70.944",
-      "magnitude": 4.8,
-      "origin_time": "2026-12-19 19:43:57",
-      "latitude": 36.359,
-      "longitude": 70.944,
-      "depth_km": 198.0,
-      "region": "Afghanistan",
-      "location": "89km SSE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-19 19:00:29|36.714,70.364",
-      "magnitude": 3.6,
-      "origin_time": "2026-12-19 19:00:29",
-      "latitude": 36.714,
-      "longitude": 70.364,
-      "depth_km": 183.0,
-      "region": "Afghanistan",
-      "location": "46km SSW of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-19 15:20:36|33.900,74.940",
-      "magnitude": 2.4,
-      "origin_time": "2026-12-19 15:20:36",
-      "latitude": 33.9,
-      "longitude": 74.94,
-      "depth_km": 6.0,
-      "region": "Pulwama, Jammu and Kashmir",
-      "location": "24km SSE of Srinagar, Jammu and Kashmir, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-19 13:41:04|15.081,76.506",
-      "magnitude": 2.7,
-      "origin_time": "2026-12-19 13:41:04",
-      "latitude": 15.081,
-      "longitude": 76.506,
-      "depth_km": 9.0,
-      "region": "Ballari, Karnataka",
-      "location": "28km S of Hampi, Karnataka, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-19 09:31:07|17.374,95.855",
-      "magnitude": 4.7,
-      "origin_time": "2026-12-19 09:31:07",
-      "latitude": 17.374,
-      "longitude": 95.855,
-      "depth_km": 10.0,
-      "region": "Myanmar",
-      "location": "67km NNW of Rangoon, Myanmar",
       "review_status": "Reviewed"
     }
   ]
