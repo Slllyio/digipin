@@ -1,7 +1,18 @@
 {
-  "generated_at_iso": "2027-01-01T00:56:36Z",
+  "generated_at_iso": "2027-01-01T07:55:33Z",
   "count": 150,
   "records": [
+    {
+      "id": "2027-01-01 10:33:03|25.630,89.543",
+      "magnitude": 3.1,
+      "origin_time": "2027-01-01 10:33:03",
+      "latitude": 25.63,
+      "longitude": 89.543,
+      "depth_km": 5.0,
+      "region": "Bangladesh",
+      "location": "67km W of Tura, Meghalaya, India",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2027-01-01 05:47:20|25.697,91.600",
       "magnitude": 3.1,
@@ -77,6 +88,28 @@
       "depth_km": 9.0,
       "region": "Pune, Maharashtra",
       "location": "9km SW of Pune, Maharashtra, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-31 15:32:43|20.836,79.237",
+      "magnitude": 2.1,
+      "origin_time": "2026-12-31 15:32:43",
+      "latitude": 20.836,
+      "longitude": 79.237,
+      "depth_km": 5.0,
+      "region": "Nagpur, Maharashtra",
+      "location": "37km SSE of Nagpur, Maharashtra, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2026-12-31 14:33:13|20.883,79.282",
+      "magnitude": 2.3,
+      "origin_time": "2026-12-31 14:33:13",
+      "latitude": 20.883,
+      "longitude": 79.282,
+      "depth_km": 5.0,
+      "region": "Nagpur, Maharashtra",
+      "location": "35km SE of Nagpur, Maharashtra, India",
       "review_status": "Reviewed"
     },
     {
@@ -1617,39 +1650,6 @@
       "depth_km": 10.0,
       "region": "Myanmar",
       "location": "67km NNW of Rangoon, Myanmar",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-19 08:07:10|37.228,72.173",
-      "magnitude": 4.5,
-      "origin_time": "2026-12-19 08:07:10",
-      "latitude": 37.228,
-      "longitude": 72.173,
-      "depth_km": 195.0,
-      "region": "Tajikistan",
-      "location": "144km E of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-19 05:43:14|37.475,72.176",
-      "magnitude": 3.6,
-      "origin_time": "2026-12-19 05:43:14",
-      "latitude": 37.475,
-      "longitude": 72.176,
-      "depth_km": 190.0,
-      "region": "Tajikistan",
-      "location": "149km ENE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-19 05:34:06|36.429,70.897",
-      "magnitude": 3.1,
-      "origin_time": "2026-12-19 05:34:06",
-      "latitude": 36.429,
-      "longitude": 70.897,
-      "depth_km": 155.0,
-      "region": "Afghanistan",
-      "location": "80km SSE of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]

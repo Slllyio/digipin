@@ -1,7 +1,31 @@
 {
-  "generated_at_iso": "2027-01-01T00:56:32Z",
-  "count": 7,
+  "generated_at_iso": "2027-01-01T07:55:27Z",
+  "count": 5,
   "records": [
+    {
+      "id": "us7000u9qi",
+      "magnitude": 5.0,
+      "origin_time_utc": "2027-01-01T06:54:15.215000+00:00",
+      "latitude": -22.9587,
+      "longitude": 172.7618,
+      "depth_km": 10.0,
+      "place": "southeast of the Loyalty Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi",
+      "tsunami": 0,
+      "significance": 385
+    },
+    {
+      "id": "us7000u9qg",
+      "magnitude": 5.1,
+      "origin_time_utc": "2027-01-01T06:44:49.406000+00:00",
+      "latitude": -57.3748,
+      "longitude": 157.412,
+      "depth_km": 10.0,
+      "place": "Macquarie Island region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg",
+      "tsunami": 0,
+      "significance": 400
+    },
     {
       "id": "us7000u9p8",
       "magnitude": 4.8,
@@ -37,54 +61,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz",
       "tsunami": 0,
       "significance": 400
-    },
-    {
-      "id": "us7000u9k0",
-      "magnitude": 4.7,
-      "origin_time_utc": "2026-12-31T06:44:19.787000+00:00",
-      "latitude": 16.0463,
-      "longitude": -90.2528,
-      "depth_km": 10.0,
-      "place": "23 km ESE of Flor de Cacao, Mexico",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0",
-      "tsunami": 0,
-      "significance": 340
-    },
-    {
-      "id": "us7000u9jb",
-      "magnitude": 4.6,
-      "origin_time_utc": "2026-12-31T04:49:38.826000+00:00",
-      "latitude": 36.693,
-      "longitude": 21.6329,
-      "depth_km": 10.0,
-      "place": "15 km SSW of Methóni, Greece",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jb",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u9hv",
-      "magnitude": 6.0,
-      "origin_time_utc": "2026-12-31T02:17:00.127000+00:00",
-      "latitude": -9.4194,
-      "longitude": 111.8264,
-      "depth_km": 67.0,
-      "place": "144 km S of Boyolangu, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
-      "tsunami": 0,
-      "significance": 578
-    },
-    {
-      "id": "us7000u9hu",
-      "magnitude": 4.5,
-      "origin_time_utc": "2026-12-31T02:06:04.773000+00:00",
-      "latitude": -31.2906,
-      "longitude": 58.3831,
-      "depth_km": 10.0,
-      "place": "Southwest Indian Ridge",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hu",
-      "tsunami": 0,
-      "significance": 312
     }
   ]
 }
