@@ -1,7 +1,40 @@
 {
-  "generated_at_iso": "2026-12-31T19:34:44Z",
+  "generated_at_iso": "2027-01-01T00:56:36Z",
   "count": 150,
   "records": [
+    {
+      "id": "2027-01-01 05:47:20|25.697,91.600",
+      "magnitude": 3.1,
+      "origin_time": "2027-01-01 05:47:20",
+      "latitude": 25.697,
+      "longitude": 91.6,
+      "depth_km": 18.0,
+      "region": "Eastern West Khasi Hills, Meghalaya",
+      "location": "30km SW of Nongpoh, Meghalaya, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2027-01-01 01:44:06|24.061,93.798",
+      "magnitude": 3.6,
+      "origin_time": "2027-01-01 01:44:06",
+      "latitude": 24.061,
+      "longitude": 93.798,
+      "depth_km": 66.0,
+      "region": "Chandel, Manipur",
+      "location": "48km S of Moirang, Manipur, India",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2027-01-01 01:19:43|37.479,71.942",
+      "magnitude": 3.6,
+      "origin_time": "2027-01-01 01:19:43",
+      "latitude": 37.479,
+      "longitude": 71.942,
+      "depth_km": 124.0,
+      "region": "Tajikistan",
+      "location": "130km ENE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2026-12-31 23:08:51|23.218,93.820",
       "magnitude": 3.1,
@@ -1617,39 +1650,6 @@
       "depth_km": 155.0,
       "region": "Afghanistan",
       "location": "80km SSE of Fayzabad, Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-19 04:51:37|34.836,69.152",
-      "magnitude": 4.9,
-      "origin_time": "2026-12-19 04:51:37",
-      "latitude": 34.836,
-      "longitude": 69.152,
-      "depth_km": 60.0,
-      "region": "Afghanistan",
-      "location": "31km N of Kabul , Afghanistan",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-19 04:26:03|28.098,92.631",
-      "magnitude": 2.7,
-      "origin_time": "2026-12-19 04:26:03",
-      "latitude": 28.098,
-      "longitude": 92.631,
-      "depth_km": 5.0,
-      "region": "Tibet",
-      "location": "94km NE of Tawang, Arunachal Pradesh, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-19 02:33:01|26.345,93.175",
-      "magnitude": 2.8,
-      "origin_time": "2026-12-19 02:33:01",
-      "latitude": 26.345,
-      "longitude": 93.175,
-      "depth_km": 30.0,
-      "region": "Karbi Anglong, Assam",
-      "location": "51km SE of Tezpur, Assam, India",
       "review_status": "Reviewed"
     }
   ]
