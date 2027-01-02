@@ -1,7 +1,29 @@
 {
-  "generated_at_iso": "2027-01-02T02:49:01Z",
+  "generated_at_iso": "2027-01-02T09:54:03Z",
   "count": 150,
   "records": [
+    {
+      "id": "2027-01-02 13:33:22|37.419,71.700",
+      "magnitude": 4.5,
+      "origin_time": "2027-01-02 13:33:22",
+      "latitude": 37.419,
+      "longitude": 71.7,
+      "depth_km": 124.0,
+      "region": "Tajikistan",
+      "location": "107km ENE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
+    {
+      "id": "2027-01-02 09:51:28|36.706,71.369",
+      "magnitude": 4.2,
+      "origin_time": "2027-01-02 09:51:28",
+      "latitude": 36.706,
+      "longitude": 71.369,
+      "depth_km": 180.0,
+      "region": "Afghanistan",
+      "location": "85km ESE of Fayzabad, Afghanistan",
+      "review_status": "Reviewed"
+    },
     {
       "id": "2027-01-02 03:18:19|33.876,98.117",
       "magnitude": 4.6,
@@ -1628,28 +1650,6 @@
       "depth_km": 20.0,
       "region": "Myanmar",
       "location": "127km NNE of Lawksawk, Myanmar",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-20 06:28:01|25.441,95.274",
-      "magnitude": 3.3,
-      "origin_time": "2026-12-20 06:28:01",
-      "latitude": 25.441,
-      "longitude": 95.274,
-      "depth_km": 92.0,
-      "region": "Myanmar",
-      "location": "92km ENE of Shirui, Manipur, India",
-      "review_status": "Reviewed"
-    },
-    {
-      "id": "2026-12-20 05:32:37|36.290,71.087",
-      "magnitude": 3.2,
-      "origin_time": "2026-12-20 05:32:37",
-      "latitude": 36.29,
-      "longitude": 71.087,
-      "depth_km": 100.0,
-      "region": "Afghanistan",
-      "location": "102km SSE of Fayzabad, Afghanistan",
       "review_status": "Reviewed"
     }
   ]

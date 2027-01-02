@@ -1,7 +1,67 @@
 {
-  "generated_at_iso": "2027-01-02T02:48:57Z",
-  "count": 12,
+  "generated_at_iso": "2027-01-02T09:54:13Z",
+  "count": 13,
   "records": [
+    {
+      "id": "us7000u9v6",
+      "magnitude": 4.9,
+      "origin_time_utc": "2027-01-02T08:59:41.927000+00:00",
+      "latitude": -14.1954,
+      "longitude": -72.7933,
+      "depth_km": 94.134,
+      "place": "13 km W of Pataypampa, Peru",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9v6",
+      "tsunami": 0,
+      "significance": 370
+    },
+    {
+      "id": "us7000u9v9",
+      "magnitude": 4.6,
+      "origin_time_utc": "2027-01-02T08:50:52.222000+00:00",
+      "latitude": -31.1721,
+      "longitude": 58.4873,
+      "depth_km": 10.0,
+      "place": "Southwest Indian Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9v9",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u9v2",
+      "magnitude": 4.6,
+      "origin_time_utc": "2027-01-02T08:48:07.479000+00:00",
+      "latitude": -31.1345,
+      "longitude": 58.4647,
+      "depth_km": 10.0,
+      "place": "Southwest Indian Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9v2",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u9ue",
+      "magnitude": 4.6,
+      "origin_time_utc": "2027-01-02T05:03:53.849000+00:00",
+      "latitude": 6.1973,
+      "longitude": -82.7056,
+      "depth_km": 10.0,
+      "place": "203 km S of Burica, Panama",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ue",
+      "tsunami": 0,
+      "significance": 326
+    },
+    {
+      "id": "us7000u9uc",
+      "magnitude": 5.1,
+      "origin_time_utc": "2027-01-02T04:35:58.015000+00:00",
+      "latitude": -31.2736,
+      "longitude": 58.4697,
+      "depth_km": 10.0,
+      "place": "Southwest Indian Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9uc",
+      "tsunami": 0,
+      "significance": 400
+    },
     {
       "id": "us7000u9tz",
       "magnitude": 4.9,
@@ -97,54 +157,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9si",
       "tsunami": 0,
       "significance": 312
-    },
-    {
-      "id": "us7000u9qy",
-      "magnitude": 4.6,
-      "origin_time_utc": "2027-01-01T08:21:52.777000+00:00",
-      "latitude": -20.3165,
-      "longitude": -177.6007,
-      "depth_km": 483.218,
-      "place": "257 km WNW of Houma, Tonga",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy",
-      "tsunami": 0,
-      "significance": 326
-    },
-    {
-      "id": "us7000u9qv",
-      "magnitude": 4.5,
-      "origin_time_utc": "2027-01-01T07:57:01.222000+00:00",
-      "latitude": -5.5896,
-      "longitude": 125.3039,
-      "depth_km": 9.654,
-      "place": "297 km ESE of Katobu, Indonesia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv",
-      "tsunami": 0,
-      "significance": 312
-    },
-    {
-      "id": "us7000u9qi",
-      "magnitude": 5.0,
-      "origin_time_utc": "2027-01-01T06:54:15.215000+00:00",
-      "latitude": -22.9587,
-      "longitude": 172.7618,
-      "depth_km": 10.0,
-      "place": "southeast of the Loyalty Islands",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi",
-      "tsunami": 0,
-      "significance": 385
-    },
-    {
-      "id": "us7000u9qg",
-      "magnitude": 5.1,
-      "origin_time_utc": "2027-01-01T06:44:49.406000+00:00",
-      "latitude": -57.3748,
-      "longitude": 157.412,
-      "depth_km": 10.0,
-      "place": "Macquarie Island region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg",
-      "tsunami": 0,
-      "significance": 400
     }
   ]
 }
